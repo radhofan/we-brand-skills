@@ -227,7 +227,8 @@ def main():
     with zipfile.ZipFile(OUT) as z:
         z.extractall(CHAT)
     manifest["name"] = CHAT_NAME
-    manifest["version"] = time.strftime("1.%Y%m%d.%H%M")
+    # UTC, so builds here and in GitHub Actions always count up; 2.x outranks the old local-time 1.x
+    manifest["version"] = time.strftime("2.%Y%m%d.%H%M%S", time.gmtime())
     (CHAT / ".claude-plugin" / "plugin.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print(f"wrote {CHAT.relative_to(ROOT)} version {manifest['version']}")
 
