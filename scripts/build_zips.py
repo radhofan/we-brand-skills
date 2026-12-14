@@ -35,9 +35,9 @@ ROUTERS = {"help-me", "im-lost", "list-skills"}
 # claude.ai's skill form caps descriptions at 200 characters
 DESC_LIMIT = 200
 WEB_DESCRIPTIONS = {
-    "help-me": "Finds and runs the right skill from the we-brand library of 7,000+ business skills. Use when the user says \"help me\" or asks which skill fits a task.",
+    "help-me": "Finds and runs the right skill from the we-brand library of {count} business skills. Use when the user says \"help me\" or asks which skill fits a task.",
     "im-lost": "Asks up to 3 quick questions, then picks and runs a we-brand skill. Use when the user is lost, unsure where to start, or vague.",
-    "list-skills": "Lists we-brand library skills by category or keyword. Use when the user asks what skills exist or wants to browse them.",
+    "list-skills": "Explains the we-brand library of {count} skills: a table of categories with counts and examples, or skills by keyword. Use when asked what we-brand is or what skills exist.",
 }
 # The 20,000-file cap is enforced by the upload form itself. Files never read when a
 # skill runs (licenses, benchmark output, eval and test fixtures, repo housekeeping)
@@ -98,6 +98,17 @@ def slug(s, limit=64):
     return s[:limit].strip("-") or "skill"
 
 
+WEB_OVERVIEW = """
+
+## How to answer "what is we-brand?" on claude.ai
+
+When the user asks what we-brand is, what skills it has, or anything about the library as a whole, answer with the **no-argument overview** from the steps above, built from `catalog.tsv`, never from the skills listed in this chat's context. Those are only the 3 router skills; the rest of the library is hidden from that list on purpose.
+
+1. One sentence: we-brand is a library of {count} business skills (the exact number is the row count of `catalog.tsv` minus the header), started with `/help-me`, `/im-lost` or `/list-skills`.
+2. A table with one row per category, sorted by count: category, number of skills, and a few words on typical uses drawn from that category's skill descriptions.
+3. Close with how to use it: `/help-me <task>`, `/im-lost`, `/list-skills <category or keyword>`, or type `/` and a skill name to run it directly.
+"""
+
 WEB_RUN_NOTE = """
 
 ## On claude.ai
@@ -106,12 +117,15 @@ Every skill in the catalog is also its own slash command here. To run the one yo
 """
 
 
-def web_router(name):
+def web_router(name, count):
     """Adapt a Claude Code router skill for claude.ai."""
     meta, body = split((SKILLS / name / "SKILL.md").read_text(encoding="utf-8"))
-    meta["description"] = WEB_DESCRIPTIONS[name]
+    meta["description"] = WEB_DESCRIPTIONS[name].format(count=count)
     body = re.sub(r"`find ~/.claude/plugins -path '\*we-brand/catalog.tsv' 2>/dev/null \| head -1`", FIND_CATALOG, body)
-    body = body.replace("/we-brand:", "/").rstrip() + WEB_RUN_NOTE
+    body = body.replace("/we-brand:", "/").replace("7,000+", count).rstrip()
+    if name == "list-skills":
+        body += WEB_OVERVIEW.format(count=count)
+    body += WEB_RUN_NOTE
     return join(meta, body)
 
 
@@ -133,7 +147,10 @@ def main():
     for old in OUT.parent.glob("*.zip"):
         old.unlink()
     manifest = json.loads((PLUGIN / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
-    manifest["description"] = "7,000+ business skills. Start with /help-me, /im-lost or /list-skills."
+    exclude_preview = {l.strip() for l in EXCLUDE_FILE.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")}
+    n_lib = sum(1 for d in SKILLS.iterdir() if d.is_dir() and d.name not in exclude_preview and d.name not in ROUTERS)
+    count = f"{n_lib // 100 * 100:,}+"  # e.g. "4,900+"
+    manifest["description"] = f"{count} business skills. Start with /help-me, /im-lost or /list-skills."
     exclude = {l.strip() for l in EXCLUDE_FILE.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")}
     skill_dirs = sorted(d for d in SKILLS.iterdir() if d.is_dir() and d.name not in exclude)
     used = {d.name for d in skill_dirs}
@@ -161,7 +178,7 @@ def main():
                 rel = new_rel[f]
                 arc = f"skills/{skill_dir.name}/{rel}"
                 if rel == "SKILL.md":
-                    text = web_router(skill_dir.name) if skill_dir.name in ROUTERS else web_skill_md(f.read_text(encoding="utf-8", errors="replace"), skill_dir.name)
+                    text = web_router(skill_dir.name, count) if skill_dir.name in ROUTERS else web_skill_md(f.read_text(encoding="utf-8", errors="replace"), skill_dir.name)
                 elif f.name == "SKILL.md":
                     # nested skills are validated too: give each a valid, unique name
                     sub = slug(f"{skill_dir.name}-{Path(rel).parent.as_posix()}")
