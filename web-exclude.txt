@@ -2198,3 +2198,11 @@ wshobson-unity-ecs-patterns
 wshobson-uv-package-manager
 wshobson-web3-testing
 wshobson-workflow-patterns
+kwp-build-zoom-bot
+kwp-build-zoom-contact-center-app
+kwp-build-zoom-meeting-app
+kwp-build-zoom-phone-integration
+kwp-build-zoom-team-chat-app
+kwp-plan-zoom-integration
+kwp-zoom-plugin-start
+kwp-zoom-rtms

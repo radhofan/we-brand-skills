@@ -171,6 +171,9 @@ def main():
                         i += 1
                     used.add(name)
                     text = web_skill_md(f.read_text(encoding="utf-8", errors="replace"), name)
+                    # nested sub-skills are reference pages for their parent: keep them out of
+                    # Claude's skill list, as the library skills are
+                    text = text.replace("\n---\n", "\ndisable-model-invocation: true\n---\n", 1)
                     fixed_nested += 1
                 elif swaps and f.suffix.lower() in TEXT_EXT:
                     text = f.read_text(encoding="utf-8", errors="replace")
