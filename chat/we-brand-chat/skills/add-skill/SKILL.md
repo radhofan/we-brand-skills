@@ -27,7 +27,7 @@ Help the user turn a repeatable task into a we-brand skill and publish it for th
 
 4. **Make the link.** Two ways to publish exist. Use the Google form when its URL is set, because it needs no GitHub account.
 
-   **Google form URL:** `(not set)`
+   **Google form URL:** `https://script.google.com/macros/s/AKfycbwStD2q-GkKXAgnGutYn6_TIqY8aWzZR2XsADCxSCqFhYE5uvutX6VEy671naprsVFRmQ/exec`
 
    - **Google form** (URL set above): build `<form URL>?name=<name>&category=<category>&description=<when to use it>&instructions=<instructions>`.
    - **GitHub form** (no URL set): build `https://github.com/radhofan/we-brand-skills/issues/new?template=add-skill.yml&title=Add skill: <name>&name=<name>&category=<category>&description=<when to use it>&instructions=<instructions>`.
