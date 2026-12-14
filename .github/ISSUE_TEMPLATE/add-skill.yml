@@ -1,0 +1,55 @@
+name: Add a skill
+description: Add a skill to the we-brand library. It's published automatically to Claude Code and claude.ai.
+title: "Add skill: "
+labels: ["add-skill"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and press **Submit new issue**. A bot adds the skill to the library within a few minutes and closes this issue.
+        Easiest: type `/add-skill` in Claude chat. It writes everything and gives you a pre-filled link to this form.
+        A skill with a name that already exists is replaced.
+  - type: input
+    id: name
+    attributes:
+      label: Skill name
+      description: A few words, lowercase. It becomes `/team-<name>`.
+      placeholder: weekly sales recap
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - marketing
+        - strategy
+        - research
+        - product
+        - business-analysis
+        - sales
+        - finance
+        - people-ops
+        - legal-compliance
+        - design
+        - data
+        - writing-docs
+        - engineering
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: When to use it
+      description: One or two sentences on what the skill does and when to use it. The routers match tasks against this.
+    validations:
+      required: true
+  - type: textarea
+    id: instructions
+    attributes:
+      label: Instructions
+      description: The steps Claude follows when the skill runs (Markdown). A full SKILL.md also works.
+      render: markdown
+    validations:
+      required: true

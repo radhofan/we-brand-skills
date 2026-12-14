@@ -59,6 +59,16 @@ claude.ai installs the `we-brand-chat` plugin from this repo as a marketplace an
 
 The same build also writes `dist/claude-ai/we-brand.zip` for **Upload a plugin**, if a marketplace can't be used. An uploaded zip does not update itself.
 
+## Add a skill (anyone on the team, no repo access)
+
+1. In Claude chat or Claude Code, type `/add-skill` and describe the skill. Claude writes it and gives a pre-filled link.
+2. Open the link, sign in to GitHub (a free account works), and press **Submit new issue**.
+3. A GitHub Action adds the skill as `team-<name>`, rebuilds both plugins, pushes, and closes the issue, usually within 5 minutes. Everyone gets it on their next sync or plugin update.
+
+Only GitHub usernames listed in [.github/skill-authors.txt](.github/skill-authors.txt) can add skills. The repo is public and every skill reaches everyone's Claude, so issues from anyone else are closed without changes. Submitting the same name again replaces that skill. Team skills live in [team-skills/](team-skills/).
+
+claude.ai allows 5,000 skills per plugin, and the chat plugin is close to that limit. When it's full, the Action fails and comments on the issue; make room by adding names to [web-exclude.txt](web-exclude.txt).
+
 ## claude.ai/code (cloud sessions)
 
 Cloud sessions run on a GitHub repo. To use these skills there, add this to that repo's `.claude/settings.json`:

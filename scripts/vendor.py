@@ -23,7 +23,10 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 PLUGIN = ROOT / "plugins" / "we-brand"
 SKILLS = PLUGIN / "skills"
-ROUTERS = {"help-me", "im-lost", "list-skills"}
+ROUTERS = {"help-me", "im-lost", "list-skills", "add-skill"}
+# Skills the team adds themselves (through the "Add a skill" issue form or by hand).
+# Each folder is team-<name>/SKILL.md and is copied into the plugin like a vendored skill.
+TEAM = ROOT / "team-skills"
 
 CATEGORIES = [
     ("marketing", ["marketing", "seo", "content", "copy", "brand", "social", "email", "campaign", "ads", "advert", "newsletter", "influenc", "growth", "funnel", "landing", "cro", "conversion", "launch", "press-release", "community", "linkedin", "tiktok", "instagram", "youtube", "twitter", "creative", "messaging", "positioning", "audience"]),
@@ -214,6 +217,45 @@ def vendor(cache, fetch_sources):
             count += 1
         print(f"{src['id']:<10} {count:>5} skills")
 
+    print(f"{'team':<10} {add_team(catalog):>5} skills")
+    write_catalogs(catalog)
+
+
+def add_team(catalog):
+    """Copy team-skills/<name>/ into the plugin and add catalog entries. Returns the count."""
+    valid = {c for c, _ in CATEGORIES} | {"other"}
+    count = 0
+    for d in sorted(TEAM.iterdir()) if TEAM.exists() else []:
+        skill_md = d / "SKILL.md"
+        if not skill_md.is_file():
+            continue
+        name = slug(d.name if d.name.startswith("team-") else f"team-{d.name}")
+        out = SKILLS / name
+        if out.exists():
+            shutil.rmtree(out)
+        shutil.copytree(d, out, symlinks=False, ignore_dangling_symlinks=True,
+                        ignore=shutil.ignore_patterns(".git", ".DS_Store"))
+        text = skill_md.read_text(encoding="utf-8", errors="replace")
+        fm_raw, body = split_frontmatter(text)
+        meta = parse_meta(fm_raw)
+        category = meta.pop("category", None)  # catalog only, not a skill frontmatter field
+        if fm_raw is not None:
+            text = "---\n" + yaml.safe_dump(meta, sort_keys=False, allow_unicode=True, width=100000) + "---\n" + body
+        new_text, desc = rewrite_skill_md(text, name)
+        (out / "SKILL.md").write_text(new_text, encoding="utf-8")
+        catalog.append({
+            "name": name,
+            "source": "team",
+            "source_path": f"team-skills/{d.name}",
+            "category": category if category in valid else categorize(name, desc),
+            "description": desc[:300],
+            "path": f"skills/{name}/SKILL.md",
+        })
+        count += 1
+    return count
+
+
+def write_catalogs(catalog):
     catalog.sort(key=lambda e: (e["category"], e["name"]))
     (PLUGIN / "catalog.json").write_text(json.dumps(catalog, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     # one line per skill, so the router skills can grep it instead of loading 3 MB of JSON

@@ -52,7 +52,7 @@ When the user asks what we-brand is, what skills it has, or anything about the l
 
 1. One sentence: we-brand is a library of 4,900+ business skills (the exact number is the row count of `catalog.tsv` minus the header), started with `/help-me`, `/im-lost` or `/list-skills`.
 2. A table with one row per category, sorted by count: category, number of skills, and a few words on typical uses drawn from that category's skill descriptions.
-3. Close with how to use it: `/help-me <task>`, `/im-lost`, `/list-skills <category or keyword>`, or type `/` and a skill name to run it directly.
+3. Close with how to use it: `/help-me <task>`, `/im-lost`, `/list-skills <category or keyword>`, or type `/` and a skill name to run it directly. To add a skill for the whole team, use `/add-skill`.
 
 
 ## On claude.ai

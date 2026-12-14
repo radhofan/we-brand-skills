@@ -1,0 +1,4 @@
+# GitHub usernames allowed to add skills through the "Add a skill" issue form, one per line.
+# Issues from anyone else are closed without changes, because this repo is public and
+# every skill reaches everyone's Claude.
+radhofan

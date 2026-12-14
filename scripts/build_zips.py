@@ -38,12 +38,13 @@ OUT = ROOT / "dist" / "claude-ai" / "we-brand.zip"
 # instead of re-uploading the zip. Listed in .claude-plugin/marketplace.json.
 CHAT = ROOT / "chat" / "we-brand-chat"
 CHAT_NAME = "we-brand-chat"
-ROUTERS = {"help-me", "im-lost", "list-skills"}
+ROUTERS = {"help-me", "im-lost", "list-skills", "add-skill"}
 # claude.ai's skill form caps descriptions at 200 characters
 DESC_LIMIT = 200
 WEB_DESCRIPTIONS = {
     "help-me": "Finds and runs the right skill from the we-brand library of {count} business skills. Use when the user says \"help me\" or asks which skill fits a task.",
     "im-lost": "Asks up to 3 quick questions, then picks and runs a we-brand skill. Use when the user is lost, unsure where to start, or vague.",
+    "add-skill": "Adds a new skill to the we-brand library for the whole team: interviews the user, writes it, and gives a pre-filled link that publishes it. Use when asked to add or create a skill.",
     "list-skills": "Explains the we-brand library of {count} skills: a table of categories with counts and examples, or skills by keyword. Use when asked what we-brand is or what skills exist.",
 }
 # The 20,000-file cap is enforced by the upload form itself. Files never read when a
@@ -113,7 +114,7 @@ When the user asks what we-brand is, what skills it has, or anything about the l
 
 1. One sentence: we-brand is a library of {count} business skills (the exact number is the row count of `catalog.tsv` minus the header), started with `/help-me`, `/im-lost` or `/list-skills`.
 2. A table with one row per category, sorted by count: category, number of skills, and a few words on typical uses drawn from that category's skill descriptions.
-3. Close with how to use it: `/help-me <task>`, `/im-lost`, `/list-skills <category or keyword>`, or type `/` and a skill name to run it directly.
+3. Close with how to use it: `/help-me <task>`, `/im-lost`, `/list-skills <category or keyword>`, or type `/` and a skill name to run it directly. To add a skill for the whole team, use `/add-skill`.
 """
 
 WEB_RUN_NOTE = """
@@ -132,7 +133,8 @@ def web_router(name, count):
     body = body.replace("/we-brand:", "/").replace("7,000+", count).rstrip()
     if name == "list-skills":
         body += WEB_OVERVIEW.format(count=count)
-    body += WEB_RUN_NOTE
+    if name != "add-skill":
+        body += WEB_RUN_NOTE
     return join(meta, body)
 
 

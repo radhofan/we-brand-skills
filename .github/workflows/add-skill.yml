@@ -1,0 +1,94 @@
+name: Add skill
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: add-skill
+  cancel-in-progress: false
+
+jobs:
+  add:
+    if: startsWith(github.event.issue.title, 'Add skill:') || contains(github.event.issue.labels.*.name, 'add-skill')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check author
+        id: auth
+        env:
+          AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          if grep -v '^#' .github/skill-authors.txt | grep -qixF "$AUTHOR"; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Reject unknown author
+        if: steps.auth.outputs.ok != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "@$AUTHOR isn't in .github/skill-authors.txt, so this skill wasn't added. Ask the repo owner to add your GitHub username."
+
+      - uses: actions/setup-python@v5
+        if: steps.auth.outputs.ok == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Add skill and rebuild
+        id: add
+        if: steps.auth.outputs.ok == 'true'
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          pip install --quiet pyyaml
+          python3 scripts/add_team_skill.py
+          python3 scripts/build_zips.py
+
+      - name: Commit and push
+        if: steps.auth.outputs.ok == 'true'
+        env:
+          NAME: ${{ steps.add.outputs.name }}
+          AUTHOR: ${{ github.event.issue.user.login }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A team-skills plugins chat CATALOG.md
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git commit -m "feat: add team skill $NAME (#$NUMBER, by $AUTHOR)"
+          git pull --rebase --quiet
+          git push
+
+      - name: Report success
+        if: steps.auth.outputs.ok == 'true' && success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          NAME: ${{ steps.add.outputs.name }}
+        run: |
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "Added \`$NAME\`. Run it with \`/$NAME\`, or ask \`/help-me\`. claude.ai gets it on the next marketplace sync (or **Check for updates**). Claude Code gets it on the next plugin update."
+
+      - name: Report failure
+        if: steps.auth.outputs.ok == 'true' && failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          ERROR: ${{ steps.add.outputs.error }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body "The skill wasn't added. ${ERROR:-See the run log: $RUN}
+          Edit this issue to fix it, and the bot will try again."
