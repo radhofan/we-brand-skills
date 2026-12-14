@@ -11,19 +11,16 @@ A Google Apps Script web app that lets coworkers add skills with their work Goog
 2. **Create the script.** Go to [script.google.com](https://script.google.com) → **New project**.
    - Replace `Code.gs` with [Code.gs](Code.gs).
    - Click **+** → **HTML**, name it `Form`, and replace its contents with [Form.html](Form.html).
-3. **Set the properties.** Open **Project Settings** → **Script properties** and add:
-   - `GITHUB_TOKEN`: the token from step 1.
-   - `ALLOWED_DOMAIN`: your company email domain (optional). Only emails ending in `@<domain>` can submit.
-   - `ALLOWED_EMAILS`: comma-separated emails that can submit (optional).
+3. **Set the token.** Open **Project Settings** → **Script properties** and add `GITHUB_TOKEN` with the token from step 1.
 4. **Deploy.** Click **Deploy → New deployment**, pick **Web app**, and set:
    - Execute as: **Me**.
-   - Who has access: **Anyone within <your organization>**. Use **Anyone with Google account** if coworkers use personal Google accounts; set `ALLOWED_EMAILS` then.
+   - Who has access: whoever should be able to add skills, for example **Anyone within <your organization>**.
    Approve the permission prompt, then copy the **Web app URL** (ends in `/exec`).
 5. **Connect `/add-skill`.** Put the URL in `plugins/we-brand/skills/add-skill/SKILL.md` on the line `**Google form URL:**`, then run `python3 scripts/build_zips.py`, commit and push.
 
 The token never leaves the script's properties. Coworkers only see the form.
 
-Don't choose **Anyone** (no sign-in) for access unless `ALLOWED_EMAILS` is set: the URL would let anyone push skills into everyone's Claude.
+Anyone who can open the web app URL can add skills to everyone's library.
 
 ## After editing Code.gs or Form.html
 

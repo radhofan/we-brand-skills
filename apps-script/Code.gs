@@ -6,12 +6,8 @@
  * (repository_dispatch "add-skill"), using a token kept in this script's properties.
  * The add-skill GitHub Action then adds it and rebuilds both plugins.
  *
- * Script properties:
- *   GITHUB_TOKEN    required. Fine-grained token for radhofan/we-brand-skills with
- *                   Contents: Read and write.
- *   ALLOWED_DOMAIN  optional. Only emails ending in @<domain> may submit, e.g. "example.com".
- *   ALLOWED_EMAILS  optional. Comma-separated emails that may submit.
- * With neither set, anyone who can open the web app may submit.
+ * Script property GITHUB_TOKEN (required): fine-grained token for radhofan/we-brand-skills
+ * with Contents: Read and write.
  */
 const REPO = 'radhofan/we-brand-skills';
 const CATEGORIES = ['marketing', 'strategy', 'research', 'product', 'business-analysis', 'sales', 'finance',
@@ -31,20 +27,7 @@ function slug_(s) {
     .replace(/^-+|-+$/g, '').replace(/claude/g, 'cld').replace(/anthropic/g, 'anthr').slice(0, 58).replace(/-+$/, '');
 }
 
-function checkAllowed_(email) {
-  const props = PropertiesService.getScriptProperties();
-  const domain = (props.getProperty('ALLOWED_DOMAIN') || '').trim().toLowerCase();
-  const emails = (props.getProperty('ALLOWED_EMAILS') || '').toLowerCase().split(',').map(function (s) { return s.trim(); }).filter(String);
-  if (!domain && !emails.length) return;
-  const me = String(email || '').toLowerCase();
-  if (!me) throw new Error('Sign in with your work Google account to add a skill.');
-  if (emails.indexOf(me) >= 0) return;
-  if (domain && me.slice(-(domain.length + 1)) === '@' + domain) return;
-  throw new Error(me + ' is not allowed to add skills. Ask the library owner to add you.');
-}
-
 function submitSkill(form) {
-  checkAllowed_(Session.getActiveUser().getEmail());
   const name = slug_(form.name);
   const description = String(form.description || '').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim();
   const instructions = String(form.instructions || '').trim();
