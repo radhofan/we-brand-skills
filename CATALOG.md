@@ -1,8 +1,8 @@
 # Skill catalog
 
-6351 skills. Run any with `/we-brand:<name>`, or ask `/we-brand:help-me`.
+6352 skills. Run any with `/we-brand:<name>`, or ask `/we-brand:help-me`.
 
-- [business-analysis](#business-analysis) (202)
+- [business-analysis](#business-analysis) (203)
 - [data](#data) (178)
 - [design](#design) (343)
 - [engineering](#engineering) (1519)
@@ -40,6 +40,7 @@
 | `alirez-saas-metrics-coach` | alirezarezvani/claude-skills | Use when someone shares SaaS revenue or customer numbers, or asks about ARR, MRR, churn, LTV, CAC, NRR or how their SaaS is doing. Computes metrics with metrics_calculator.py, quick ratio and unit economics. |
 | `alirez-statistical-analyst` | alirezarezvani/claude-skills | Is a difference real? Significance tests, confidence intervals, sample size and test duration for A/B results. Load whenever the user asks if a lift is real or noise, which variant won, or how many users a test needs. |
 | `bmad-bmad-master` | itsdik/bmad-skill | Core BMAD Method orchestrator and workflow manager |
+| `business-analogy-explainer` | team | Explains a business concept, metric or strategy through 3 everyday analogies with mapping tables. Use when pitching, onboarding or teaching non-experts. |
 | `kwp-ap-processor` | anthropics/knowledge-work-plugins | Works the bill pile end to end: reads bills and vendor statements out of the AP inbox or from uploaded PDFs and phone photos, pulls out vendor, amount, due date, and line detail, codes each one to the right account and job, matches it against the purchase order and the receiving ticket, then stages  |
 | `kwp-brief` | anthropics/knowledge-work-plugins | Generate contextual briefings for legal work — daily summary, topic research, or incident response. Use when starting your day and need a scan of legal-relevant items across email, calendar, and contracts, when researching a specific legal question across internal sources, or when a developing situa |
 | `kwp-build-dashboard` | anthropics/knowledge-work-plugins | Build an interactive HTML dashboard with charts, filters, and tables. Use when creating an executive overview with KPI cards, turning query results into a shareable self-contained report, building a team monitoring snapshot, or needing multiple charts with filters in one browser-openable file. |

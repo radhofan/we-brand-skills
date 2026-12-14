@@ -152,6 +152,14 @@
   "path": "skills/bmad-bmad-master/SKILL.md"
  },
  {
+  "name": "business-analogy-explainer",
+  "source": "team",
+  "source_path": "team-skills/business-analogy-explainer",
+  "category": "business-analysis",
+  "description": "Explains a business concept, metric or strategy through 3 everyday analogies with mapping tables. Use when pitching, onboarding or teaching non-experts.",
+  "path": "skills/business-analogy-explainer/SKILL.md"
+ },
+ {
   "name": "kwp-ap-processor",
   "source": "anthropics/knowledge-work-plugins",
   "source_path": "small-business/skills/ap-processor",
