@@ -5,7 +5,7 @@ description: Library of 7,000+ business skills (marketing, brand, strategy, rese
 
 # WE brand skills
 
-A library of 7,000+ skills, all inside this skill's folder. It has three modes: **help me**, **I'm lost** and **list skills**. Pick the mode from what the user says:
+A library of 7,000+ skills, shipped in this plugin's `library/` folder. It has three modes: **help me**, **I'm lost** and **list skills**. Pick the mode from what the user says:
 
 - They name a task ("help me write a positioning statement") → **Help me**.
 - They don't know what they need, or the request is vague ("I'm lost", "business stuff") → **I'm lost**.
@@ -13,10 +13,17 @@ A library of 7,000+ skills, all inside this skill's folder. It has three modes: 
 
 ## Where the library lives
 
-`ROOT` is this skill's own folder.
+This skill's folder is `skills/we-brand/` inside the plugin. The plugin root is two levels up from it.
 
-- `ROOT/catalog.tsv`: one line per skill. Columns: `name`, `category`, `source`, `description`. It is about 2 MB, so never read the whole file. Search it with grep or awk.
-- `ROOT/skills/<name>/SKILL.md`: each skill. Files a skill refers to (references, templates, scripts) are relative to `ROOT/skills/<name>/`.
+- `catalog.tsv` in this skill's own folder: one line per skill. Columns: `name`, `category`, `source`, `description`. It is about 2 MB, so never read the whole file. Search it with grep or awk. Below, `ROOT/catalog.tsv` means this file.
+- `<plugin root>/library/<name>/SKILL.md`: each skill. Below, `ROOT/skills/<name>/` means `<plugin root>/library/<name>/`. Files a skill refers to (references, templates, scripts) are relative to that folder.
+
+If either path can't be found, locate them once and reuse the result:
+
+```bash
+find / -path '*we-brand/catalog.tsv' -not -path '/proc/*' 2>/dev/null | head -1
+find / -path '*/library/aapersh-growth-barriers/SKILL.md' -not -path '/proc/*' 2>/dev/null | head -1
+```
 
 Categories: `marketing`, `strategy`, `research`, `business-analysis`, `product`, `sales`, `finance`, `people-ops`, `legal-compliance`, `design`, `writing-docs`, `data`, `engineering`, `other`.
 
