@@ -8096,20 +8096,20 @@
   "path": "skills/mohit-bug-diagnosis/SKILL.md"
  },
  {
-  "name": "mohit-claude-project-setup",
+  "name": "mohit-cld-project-setup",
   "source": "mohitagw15856/pm-claude-skills",
   "source_path": "skills/claude-project-setup",
   "category": "engineering",
   "description": "Set up a repo or project so an AI coding agent works well in it — the CLAUDE.md, the context, the guardrails, and the conventions the agent needs to be useful instead of lost. Use when asked how do I set up CLAUDE.md, configure my repo for Claude Code, my AI agent keeps getting my project wrong, or ",
-  "path": "skills/mohit-claude-project-setup/SKILL.md"
+  "path": "skills/mohit-cld-project-setup/SKILL.md"
  },
  {
-  "name": "mohit-claude-superpowers",
+  "name": "mohit-cld-superpowers",
   "source": "mohitagw15856/pm-claude-skills",
   "source_path": "skills/claude-superpowers",
   "category": "engineering",
   "description": "Activate a 4-stage coding discipline framework that forces Claude to plan before coding, isolate changes on a branch, write tests first, and self-review output twice before presenting it. Use when starting a complex coding task, when past Claude sessions produced broken first drafts, or when you wan",
-  "path": "skills/mohit-claude-superpowers/SKILL.md"
+  "path": "skills/mohit-cld-superpowers/SKILL.md"
  },
  {
   "name": "mohit-cn-agent-payment-limits",
@@ -11120,52 +11120,52 @@
   "path": "skills/sickn33-clarvia-aeo-check/SKILL.md"
  },
  {
-  "name": "sickn33-claude-agents",
+  "name": "sickn33-cld-agents",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-agents",
   "category": "engineering",
   "description": "'Ask Claude', 'have Claude build or review this': drive Claude Code headless (claude -p) from another agent as a peer, builder or fresh reviewer.",
-  "path": "skills/sickn33-claude-agents/SKILL.md"
+  "path": "skills/sickn33-cld-agents/SKILL.md"
  },
  {
-  "name": "sickn33-claude-api",
+  "name": "sickn33-cld-api",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-api",
   "category": "engineering",
   "description": "Build apps with the Claude API or Anthropic SDK. TRIGGER when: code imports `anthropic`/`@anthropic-ai/sdk`/`claude_agent_sdk`, or user asks to use Claude API, Anthropic SDKs, or Agent SDK. DO NOT TRIGGER when: code imports `openai`/other AI SDK, general programming, or ML/data-science tasks.",
-  "path": "skills/sickn33-claude-api/SKILL.md"
+  "path": "skills/sickn33-cld-api/SKILL.md"
  },
  {
-  "name": "sickn33-claude-code-expert",
+  "name": "sickn33-cld-code-expert",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-code-expert",
   "category": "engineering",
   "description": "Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, MCPs, configuracoes avancadas, workflows, CLAUDE.md, memoria, sub-agentes, permissoes e integracao com ecossistemas.",
-  "path": "skills/sickn33-claude-code-expert/SKILL.md"
+  "path": "skills/sickn33-cld-code-expert/SKILL.md"
  },
  {
-  "name": "sickn33-claude-code-guide",
+  "name": "sickn33-cld-code-guide",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-code-guide",
   "category": "engineering",
   "description": "To provide a comprehensive reference for configuring and using Claude Code (the agentic coding tool) to its full potential. This skill synthesizes best practices, configuration templates, and advanced usage patterns.",
-  "path": "skills/sickn33-claude-code-guide/SKILL.md"
+  "path": "skills/sickn33-cld-code-guide/SKILL.md"
  },
  {
-  "name": "sickn33-claude-in-chrome-troubleshooting",
+  "name": "sickn33-cld-in-chrome-troubleshooting",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-in-chrome-troubleshooting",
   "category": "engineering",
   "description": "Diagnose and fix Claude in Chrome MCP extension connectivity issues. Use when mcp__claude-in-chrome__* tools fail, return \"Browser extension is not connected\", or behave erratically.",
-  "path": "skills/sickn33-claude-in-chrome-troubleshooting/SKILL.md"
+  "path": "skills/sickn33-cld-in-chrome-troubleshooting/SKILL.md"
  },
  {
-  "name": "sickn33-claude-monitor",
+  "name": "sickn33-cld-monitor",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-monitor",
   "category": "engineering",
   "description": "Monitor de performance do Claude Code e sistema local. Diagnostica lentidao, mede CPU/RAM/disco, verifica API latency e gera relatorios de saude do sistema.",
-  "path": "skills/sickn33-claude-monitor/SKILL.md"
+  "path": "skills/sickn33-cld-monitor/SKILL.md"
  },
  {
   "name": "sickn33-clean-code",
@@ -12864,12 +12864,12 @@
   "path": "skills/sickn33-flutter-expert/SKILL.md"
  },
  {
-  "name": "sickn33-folder-specific-claude-and-agents-md",
+  "name": "sickn33-folder-specific-cld-and-agents-md",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/folder-specific-claude-and-agents-md",
   "category": "engineering",
   "description": "Create folder-scoped CLAUDE.md and AGENTS.md guidance for future agents working in that area.",
-  "path": "skills/sickn33-folder-specific-claude-and-agents-md/SKILL.md"
+  "path": "skills/sickn33-folder-specific-cld-and-agents-md/SKILL.md"
  },
  {
   "name": "sickn33-fp-backend",
@@ -17960,12 +17960,12 @@
   "path": "skills/sickn33-varlock/SKILL.md"
  },
  {
-  "name": "sickn33-varlock-claude-skill",
+  "name": "sickn33-varlock-cld-skill",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/varlock-claude-skill",
   "category": "engineering",
   "description": "Secure environment variable management with explicit checks to reduce secret exposure in Claude sessions, terminals, logs, or git commits",
-  "path": "skills/sickn33-varlock-claude-skill/SKILL.md"
+  "path": "skills/sickn33-varlock-cld-skill/SKILL.md"
  },
  {
   "name": "sickn33-vector-database-engineer",
@@ -21360,12 +21360,12 @@
   "path": "skills/sickn33-cis-benchmarks/SKILL.md"
  },
  {
-  "name": "sickn33-claude-settings-audit",
+  "name": "sickn33-cld-settings-audit",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-settings-audit",
   "category": "finance",
   "description": "Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project, auditing existing settings, or determining which read-only bash commands to allow. Detects tech stack, build tools, and monorepo structure.",
-  "path": "skills/sickn33-claude-settings-audit/SKILL.md"
+  "path": "skills/sickn33-cld-settings-audit/SKILL.md"
  },
  {
   "name": "sickn33-client-secret-exposure-audit",
@@ -29368,12 +29368,12 @@
   "path": "skills/sickn33-brand-guidelines/SKILL.md"
  },
  {
-  "name": "sickn33-brand-guidelines-anthropic",
+  "name": "sickn33-brand-guidelines-anthr",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/brand-guidelines-anthropic",
   "category": "marketing",
   "description": "To access Anthropic's official brand identity and style resources, use this skill.",
-  "path": "skills/sickn33-brand-guidelines-anthropic/SKILL.md"
+  "path": "skills/sickn33-brand-guidelines-anthr/SKILL.md"
  },
  {
   "name": "sickn33-brand-guidelines-community",
@@ -29512,12 +29512,12 @@
   "path": "skills/sickn33-cinetic/SKILL.md"
  },
  {
-  "name": "sickn33-claude-delegate",
+  "name": "sickn33-cld-delegate",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-delegate",
   "category": "marketing",
   "description": "Delegate coding tasks to a separate Claude Code CLI process or Claude session only when the user explicitly requests it, while the orchestrator retains review and landing responsibility.",
-  "path": "skills/sickn33-claude-delegate/SKILL.md"
+  "path": "skills/sickn33-cld-delegate/SKILL.md"
  },
  {
   "name": "sickn33-cline-delegate",
@@ -30360,12 +30360,12 @@
   "path": "skills/sickn33-intern-program/SKILL.md"
  },
  {
-  "name": "sickn33-internal-comms-anthropic",
+  "name": "sickn33-internal-comms-anthr",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/internal-comms-anthropic",
   "category": "marketing",
   "description": "Compatibility alias for internal-comms: draft status updates, newsletters and FAQs from approved sources.",
-  "path": "skills/sickn33-internal-comms-anthropic/SKILL.md"
+  "path": "skills/sickn33-internal-comms-anthr/SKILL.md"
  },
  {
   "name": "sickn33-internal-comms-community",
@@ -34160,20 +34160,20 @@
   "path": "skills/sickn33-cc-skill-project-guidelines-example/SKILL.md"
  },
  {
-  "name": "sickn33-claude-ally-health",
+  "name": "sickn33-cld-ally-health",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-ally-health",
   "category": "other",
   "description": "A health assistant skill for medical information analysis, symptom tracking, and wellness guidance.",
-  "path": "skills/sickn33-claude-ally-health/SKILL.md"
+  "path": "skills/sickn33-cld-ally-health/SKILL.md"
  },
  {
-  "name": "sickn33-claude-speed-reader",
+  "name": "sickn33-cld-speed-reader",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-speed-reader",
   "category": "other",
   "description": "-Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting",
-  "path": "skills/sickn33-claude-speed-reader/SKILL.md"
+  "path": "skills/sickn33-cld-speed-reader/SKILL.md"
  },
  {
   "name": "sickn33-clerk-auth",
@@ -34648,12 +34648,12 @@
   "path": "skills/sickn33-ffmpeg-lufs-voiceover-mastering/SKILL.md"
  },
  {
-  "name": "sickn33-ffuf-claude-skill",
+  "name": "sickn33-ffuf-cld-skill",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/ffuf-claude-skill",
   "category": "other",
   "description": "Web fuzzing with ffuf",
-  "path": "skills/sickn33-ffuf-claude-skill/SKILL.md"
+  "path": "skills/sickn33-ffuf-cld-skill/SKILL.md"
  },
  {
   "name": "sickn33-fitness-analyzer",
@@ -37672,12 +37672,12 @@
   "path": "skills/alirez-chro-advisor/SKILL.md"
  },
  {
-  "name": "alirez-claude-coach",
+  "name": "alirez-cld-coach",
   "source": "alirezarezvani/claude-skills",
   "source_path": "engineering/claude-coach/skills/claude-coach",
   "category": "people-ops",
   "description": "Use when the user wants to get better at using Claude ('coach me', 'teach me Claude tricks', 'make me a power user'). Rates their prompts with prompt_rater.py and surfaces one relevant power-user tip per turn after activation.",
-  "path": "skills/alirez-claude-coach/SKILL.md"
+  "path": "skills/alirez-cld-coach/SKILL.md"
  },
  {
   "name": "alirez-codebase-onboarding",
@@ -39336,12 +39336,12 @@
   "path": "skills/sickn33-career-ops/SKILL.md"
  },
  {
-  "name": "sickn33-claude-d3js-skill",
+  "name": "sickn33-cld-d3js-skill",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-d3js-skill",
   "category": "people-ops",
   "description": "This skill provides guidance for creating sophisticated, interactive data visualisations using d3.js.",
-  "path": "skills/sickn33-claude-d3js-skill/SKILL.md"
+  "path": "skills/sickn33-cld-d3js-skill/SKILL.md"
  },
  {
   "name": "sickn33-clickup-automation",
@@ -39576,12 +39576,12 @@
   "path": "skills/sickn33-linear-automation/SKILL.md"
  },
  {
-  "name": "sickn33-linear-claude-skill",
+  "name": "sickn33-linear-cld-skill",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/linear-claude-skill",
   "category": "people-ops",
   "description": "Manage Linear issues, projects, and teams",
-  "path": "skills/sickn33-linear-claude-skill/SKILL.md"
+  "path": "skills/sickn33-linear-cld-skill/SKILL.md"
  },
  {
   "name": "sickn33-loop-library",
@@ -42848,12 +42848,12 @@
   "path": "skills/sickn33-changelog-updates/SKILL.md"
  },
  {
-  "name": "sickn33-claude-win11-speckit-update-skill",
+  "name": "sickn33-cld-win11-speckit-update-skill",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-win11-speckit-update-skill",
   "category": "product",
   "description": "Review updates to GitHub SpecKit on Windows 11 with PowerShell, preserving local templates and customizations",
-  "path": "skills/sickn33-claude-win11-speckit-update-skill/SKILL.md"
+  "path": "skills/sickn33-cld-win11-speckit-update-skill/SKILL.md"
  },
  {
   "name": "sickn33-clerk-production",
@@ -45784,12 +45784,12 @@
   "path": "skills/sickn33-citation-management/SKILL.md"
  },
  {
-  "name": "sickn33-claude-scientific-skills",
+  "name": "sickn33-cld-scientific-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claude-scientific-skills",
   "category": "research",
   "description": "Scientific research and analysis skills",
-  "path": "skills/sickn33-claude-scientific-skills/SKILL.md"
+  "path": "skills/sickn33-cld-scientific-skills/SKILL.md"
  },
  {
   "name": "sickn33-compilative-thesis-supreme",

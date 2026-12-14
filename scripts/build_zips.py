@@ -4,23 +4,19 @@
 Usage:
   python3 scripts/build_zips.py
 
-Output: dist/claude-ai/we-brand.zip, a plugin that holds:
+Output: dist/claude-ai/we-brand.zip, a plugin with the same layout as the
+Claude Code plugin, so every skill is its own slash command on claude.ai too:
   .claude-plugin/plugin.json
-  skills/help-me/SKILL.md       router skills, shown in claude.ai as /help-me,
-  skills/im-lost/SKILL.md       /im-lost and /list-skills (adapted from the
-  skills/list-skills/SKILL.md   Claude Code plugin's router skills)
-  library/catalog.tsv           the skill index
-  library/<name>/...            every skill, read by the routers when they run one
-
-claude.ai checks each skill against a 30 MB limit, so the library sits outside
-skills/ instead of inside a router skill.
+  catalog.tsv                  the skill index the routers search
+  skills/help-me/ im-lost/ list-skills/   router skills
+  skills/<name>/...            every library skill, runnable as /<name>
 """
 import json
 import re
-
-import yaml
 import zipfile
 from pathlib import Path
+
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 PLUGIN = ROOT / "plugins" / "we-brand"
@@ -28,6 +24,7 @@ SKILLS = PLUGIN / "skills"
 OUT = ROOT / "dist" / "claude-ai" / "we-brand.zip"
 ROUTERS = {"help-me", "im-lost", "list-skills"}
 # claude.ai caps skill descriptions at 200 characters
+DESC_LIMIT = 200
 WEB_DESCRIPTIONS = {
     "help-me": "Finds and runs the right skill from the we-brand library of 7,000+ business skills. Use when the user says \"help me\" or asks which skill fits a task.",
     "im-lost": "Asks up to 3 quick questions, then picks and runs a we-brand skill. Use when the user is lost, unsure where to start, or vague.",
@@ -41,6 +38,7 @@ MAX_FILES = 20000
 # and some vendored skills ship their own.
 SKIP_DIRS = {"benchmarks", "evals", "tests", "test", "__pycache__", "node_modules", ".claude-plugin"}
 SKIP_FILES = re.compile(r"^(licen[cs]e.*|changelog.*|\.gitkeep|\.gitignore|\.ds_store|package-lock\.json|plugin\.json|marketplace\.json|.*\.plugin)$", re.I)
+FIND_CATALOG = "`find / -name catalog.tsv -not -path '/proc/*' 2>/dev/null` and use the one whose folder also holds `skills/help-me/`"
 
 
 def wanted(f, skill_dir):
@@ -50,21 +48,38 @@ def wanted(f, skill_dir):
     return not SKIP_FILES.match(f.name)
 
 
-def web_router(name):
-    """Point a Claude Code router skill at the claude.ai plugin layout."""
-    text = (SKILLS / name / "SKILL.md").read_text(encoding="utf-8")
+def split(text):
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", text, re.S)
-    meta, body = yaml.safe_load(m.group(1)), m.group(2)
-    meta["description"] = WEB_DESCRIPTIONS[name]
-    body = body.replace("run the `im-lost` flow from `ROOT/skills/im-lost/SKILL.md` instead", "switch to the `/im-lost` skill instead")
-    body = body.replace("ROOT/catalog.tsv", "ROOT/library/catalog.tsv").replace("ROOT/skills/", "ROOT/library/")
-    body = re.sub(r"`find ~/.claude/plugins -path '\*we-brand/catalog.tsv' 2>/dev/null \| head -1`",
-                  "`find / -path '*/library/catalog.tsv' -not -path '/proc/*' 2>/dev/null | head -1` (the plugin root is the folder above `library/`)", body)
-    # library skills are not slash commands on claude.ai, so drop "type /we-brand:<name>" hints
-    body = re.sub(r" ?[^.\n]*`/we-brand:<name>`[^.\n]*\.", "", body)
-    body = re.sub(r"\n-[ \t]*\n", "\n", body).replace("/we-brand:", "/")
+    return yaml.safe_load(m.group(1)), m.group(2)
+
+
+def join(meta, body):
     fm = yaml.safe_dump(meta, sort_keys=False, allow_unicode=True, width=100000).strip()
     return f"---\n{fm}\n---\n{body}"
+
+
+def short(desc):
+    # skill descriptions may not contain XML-like tags
+    desc = " ".join(str(desc).replace("<", "").replace(">", "").split())
+    if len(desc) <= DESC_LIMIT:
+        return desc
+    cut = desc[: DESC_LIMIT - 1].rsplit(" ", 1)[0].rstrip(",;:-")
+    return cut + "…"
+
+
+def web_router(name):
+    """Adapt a Claude Code router skill for claude.ai."""
+    meta, body = split((SKILLS / name / "SKILL.md").read_text(encoding="utf-8"))
+    meta["description"] = WEB_DESCRIPTIONS[name]
+    body = re.sub(r"`find ~/.claude/plugins -path '\*we-brand/catalog.tsv' 2>/dev/null \| head -1`", FIND_CATALOG, body)
+    return join(meta, body.replace("/we-brand:", "/"))
+
+
+def web_skill(path):
+    """Fit a library skill's frontmatter to claude.ai's limits."""
+    meta, body = split(path.read_text(encoding="utf-8"))
+    meta["description"] = short(meta.get("description", ""))
+    return join(meta, body)
 
 
 def main():
@@ -74,18 +89,14 @@ def main():
     count = 0
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         z.writestr(".claude-plugin/plugin.json", json.dumps(manifest, indent=2) + "\n")
-        for r in sorted(ROUTERS):
-            z.writestr(f"skills/{r}/SKILL.md", web_router(r))
-        z.write(PLUGIN / "catalog.tsv", "library/catalog.tsv")
-        for skill_dir in sorted(p for p in SKILLS.iterdir() if p.is_dir() and p.name not in ROUTERS):
+        z.write(PLUGIN / "catalog.tsv", "catalog.tsv")
+        for skill_dir in sorted(p for p in SKILLS.iterdir() if p.is_dir()):
             for f in sorted(skill_dir.rglob("*")):
                 if not f.is_file() or not wanted(f, skill_dir):
                     continue
-                arc = f"library/{skill_dir.name}/{f.relative_to(skill_dir).as_posix()}"
+                arc = f"skills/{skill_dir.name}/{f.relative_to(skill_dir).as_posix()}"
                 if f == skill_dir / "SKILL.md":
-                    # the plugin-only flag means nothing outside skills/
-                    text = re.sub(r"^disable-model-invocation:.*\n", "", f.read_text(encoding="utf-8"), count=1, flags=re.M)
-                    z.writestr(arc, text)
+                    z.writestr(arc, web_router(skill_dir.name) if skill_dir.name in ROUTERS else web_skill(f))
                 else:
                     z.write(f, arc)
             count += 1

@@ -44,6 +44,8 @@ CATEGORIES = [
 
 def slug(s, limit=64):
     s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+    # "claude" and "anthropic" are reserved in skill names, and claude.ai rejects them
+    s = s.replace("claude", "cld").replace("anthropic", "anthr")
     return s[:limit].strip("-") or "skill"
 
 

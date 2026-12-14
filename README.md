@@ -46,7 +46,7 @@ claude plugin uninstall we-brand@we-brand-skills
 
 ## claude.ai (web and desktop chat)
 
-claude.ai does not install from GitHub. The whole library goes up as one plugin zip. It holds the three starter skills (`/help-me`, `/im-lost`, `/list-skills`) plus a `library/` folder with every skill. The library sits outside the skills folder because claude.ai caps each skill at 30 MB.
+claude.ai does not install from GitHub. The whole library goes up as one plugin zip. It holds the three starter skills (`/help-me`, `/im-lost`, `/list-skills`) and every library skill as its own `/<skill-name>` command. Descriptions are trimmed to claude.ai's 200-character limit.
 
 1. Build the zip (needs Python 3):
    ```bash
@@ -55,7 +55,7 @@ claude.ai does not install from GitHub. The whole library goes up as one plugin 
 2. The zip lands at `dist/claude-ai/we-brand.zip`.
 3. In claude.ai, go to **Settings → Capabilities** and turn on **Code execution and file creation**.
 4. Go to **Plugins → Upload a plugin** and pick `we-brand.zip`.
-5. In chat, type `/help-me <task>`, `/im-lost` or `/list-skills`.
+5. In chat, type `/help-me <task>`, `/im-lost`, `/list-skills`, or any `/<skill-name>` from [CATALOG.md](CATALOG.md).
 
 On Team and Enterprise plans, an admin can add the skill for the whole organization.
 
