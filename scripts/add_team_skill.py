@@ -3,6 +3,8 @@
 
 Usage:
   ISSUE_BODY="..." python3 scripts/add_team_skill.py   # from the "Add a skill" issue form
+  SKILL_JSON='{"name": ...}' python3 scripts/add_team_skill.py   # from the Google form
+                                                       # (repository_dispatch payload)
   python3 scripts/add_team_skill.py --sync-only         # after editing team-skills/ by hand
 
 The issue form body has one "### <label>" section per field:
@@ -88,7 +90,9 @@ if __name__ == "__main__":
     ap.add_argument("--sync-only", action="store_true")
     a = ap.parse_args()
     if not a.sync_only:
-        name = write_skill(parse_issue(os.environ.get("ISSUE_BODY", "")))
+        payload = os.environ.get("SKILL_JSON", "").strip()
+        values = json.loads(payload) if payload and payload != "null" else parse_issue(os.environ.get("ISSUE_BODY", ""))
+        name = write_skill({k: str(v) for k, v in values.items() if v is not None})
         print(f"wrote team-skills/{name}/SKILL.md")
         out = os.environ.get("GITHUB_OUTPUT")
         if out:

@@ -26,19 +26,26 @@ Help the user turn a repeatable task into a we-brand skill and publish it for th
 
    Show the user the four fields and ask for changes. Apply them until they're happy.
 
-4. **Make the link.** Build this URL, with every value percent-encoded (use code execution, for example Python `urllib.parse.urlencode`, rather than encoding by hand):
+4. **Make the link.** Two ways to publish exist. Use the Google form when its URL is set, because it needs no GitHub account.
 
-   ```
-   https://github.com/radhofan/we-brand-skills/issues/new?template=add-skill.yml&title=Add skill: <name>&name=<name>&category=<category>&description=<when to use it>&instructions=<instructions>
-   ```
+   **Google form URL:** `(not set)`
 
-   If the encoded URL is longer than 7,000 characters, leave out the `instructions` parameter. Then give the Instructions in one fenced `markdown` block for the user to paste into that box.
+   - **Google form** (URL set above): build `<form URL>?name=<name>&category=<category>&description=<when to use it>&instructions=<instructions>`.
+   - **GitHub form** (no URL set): build `https://github.com/radhofan/we-brand-skills/issues/new?template=add-skill.yml&title=Add skill: <name>&name=<name>&category=<category>&description=<when to use it>&instructions=<instructions>`.
 
-5. **Tell the user how to publish.** Give the link, then:
-   1. Open the link and sign in to GitHub. A free account works. Your GitHub username must be in the repo's `.github/skill-authors.txt`. If it isn't, ask the repo owner to add it.
-   2. Check the fields, then press **Submit new issue**.
-   3. The bot adds the skill and closes the issue with a comment, usually within 5 minutes. If something is wrong, it comments with the reason. Edit the issue to try again.
-   4. The new skill reaches claude.ai on the next marketplace sync (or right away with **Check for updates** on the marketplace), and Claude Code on the next plugin update. Run it with `/we-brand:team-<name>`, or ask `/we-brand:help-me`.
+   Percent-encode every value with code execution, for example Python `urllib.parse.urlencode`, never by hand. If the encoded URL is longer than 7,000 characters, leave out the `instructions` parameter. Then give the Instructions in one fenced `markdown` block for the user to paste into that box.
+
+5. **Tell the user how to publish.** Give the link, then the steps for that form:
+   - **Google form:**
+     1. Open the link. Sign in with your work Google account if asked.
+     2. Check the fields, then press **Add skill**.
+     3. It's in the library in about 5 minutes. The form shows an error instead if something is wrong.
+   - **GitHub form:**
+     1. Open the link and sign in to GitHub. A free account works. Your GitHub username must be in the repo's `.github/skill-authors.txt`. If it isn't, ask the repo owner to add it.
+     2. Check the fields, then press **Submit new issue**.
+     3. The bot adds the skill and closes the issue with a comment, usually within 5 minutes. If something is wrong, it comments with the reason. Edit the issue to try again.
+
+   Either way, the new skill reaches claude.ai on the next marketplace sync (or right away with **Check for updates** on the marketplace), and Claude Code on the next plugin update. Run it with `/we-brand:team-<name>`, or ask `/we-brand:help-me`.
 
 To change a team skill later, submit the form again with the same name. The new version replaces the old one.
 

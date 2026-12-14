@@ -3,6 +3,9 @@ name: Add skill
 on:
   issues:
     types: [opened, edited, reopened]
+  # from the Google Apps Script form (apps-script/), which checks who may submit
+  repository_dispatch:
+    types: [add-skill]
 
 permissions:
   contents: write
@@ -14,7 +17,7 @@ concurrency:
 
 jobs:
   add:
-    if: startsWith(github.event.issue.title, 'Add skill:') || contains(github.event.issue.labels.*.name, 'add-skill')
+    if: github.event_name == 'repository_dispatch' || startsWith(github.event.issue.title, 'Add skill:') || contains(github.event.issue.labels.*.name, 'add-skill')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -25,14 +28,16 @@ jobs:
         env:
           AUTHOR: ${{ github.event.issue.user.login }}
         run: |
-          if grep -v '^#' .github/skill-authors.txt | grep -qixF "$AUTHOR"; then
+          if [ "$GITHUB_EVENT_NAME" = "repository_dispatch" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          elif grep -v '^#' .github/skill-authors.txt | grep -qixF "$AUTHOR"; then
             echo "ok=true" >> "$GITHUB_OUTPUT"
           else
             echo "ok=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Reject unknown author
-        if: steps.auth.outputs.ok != 'true'
+        if: github.event_name == 'issues' && steps.auth.outputs.ok != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           NUMBER: ${{ github.event.issue.number }}
@@ -50,6 +55,7 @@ jobs:
         if: steps.auth.outputs.ok == 'true'
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
+          SKILL_JSON: ${{ github.event_name == 'repository_dispatch' && toJSON(github.event.client_payload) || '' }}
         run: |
           pip install --quiet pyyaml
           python3 scripts/add_team_skill.py
@@ -59,8 +65,8 @@ jobs:
         if: steps.auth.outputs.ok == 'true'
         env:
           NAME: ${{ steps.add.outputs.name }}
-          AUTHOR: ${{ github.event.issue.user.login }}
-          NUMBER: ${{ github.event.issue.number }}
+          AUTHOR: ${{ github.event.issue.user.login || 'form' }}
+          NUMBER: ${{ github.event.issue.number || 'form' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -69,12 +75,16 @@ jobs:
             echo "nothing changed"
             exit 0
           fi
-          git commit -m "feat: add team skill $NAME (#$NUMBER, by $AUTHOR)"
+          if [ "$NUMBER" = "form" ]; then
+            git commit -m "feat: add team skill $NAME (via form)"
+          else
+            git commit -m "feat: add team skill $NAME (#$NUMBER, by $AUTHOR)"
+          fi
           git pull --rebase --quiet
           git push
 
       - name: Report success
-        if: steps.auth.outputs.ok == 'true' && success()
+        if: github.event_name == 'issues' && steps.auth.outputs.ok == 'true' && success()
         env:
           GH_TOKEN: ${{ github.token }}
           NUMBER: ${{ github.event.issue.number }}
@@ -83,7 +93,7 @@ jobs:
           gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "Added \`$NAME\`. Run it with \`/$NAME\`, or ask \`/help-me\`. claude.ai gets it on the next marketplace sync (or **Check for updates**). Claude Code gets it on the next plugin update."
 
       - name: Report failure
-        if: steps.auth.outputs.ok == 'true' && failure()
+        if: github.event_name == 'issues' && steps.auth.outputs.ok == 'true' && failure()
         env:
           GH_TOKEN: ${{ github.token }}
           NUMBER: ${{ github.event.issue.number }}
