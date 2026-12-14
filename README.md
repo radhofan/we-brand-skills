@@ -46,18 +46,18 @@ claude plugin uninstall we-brand@we-brand-skills
 
 ## claude.ai (web and desktop chat)
 
-claude.ai does not install from GitHub. The whole library goes up as one plugin zip. It holds the three starter skills (`/help-me`, `/im-lost`, `/list-skills`) and every library skill as its own `/<skill-name>` command. Descriptions are trimmed to claude.ai's 200-character limit. claude.ai allows 5,000 skills per plugin, so the 2,198 developer-only skills listed in [web-exclude.txt](web-exclude.txt) are left out of this zip (about 4,900 remain). Claude Code still gets every skill.
+claude.ai installs the `we-brand-chat` plugin from this repo as a marketplace and syncs updates from GitHub, so nobody re-uploads anything. It holds the three starter skills (`/help-me`, `/im-lost`, `/list-skills`) and every library skill as its own `/<skill-name>` command. Descriptions are trimmed to claude.ai's 200-character limit. claude.ai allows 5,000 skills per plugin, so the 2,198 developer-only skills listed in [web-exclude.txt](web-exclude.txt) are left out (about 4,900 remain). Claude Code still gets every skill.
 
-1. Build the zip (needs Python 3):
-   ```bash
-   python3 scripts/build_zips.py
-   ```
-2. The zip lands at `dist/claude-ai/we-brand.zip`.
-3. In claude.ai, go to **Settings → Capabilities** and turn on **Code execution and file creation**.
-4. Go to **Plugins → Upload a plugin** and pick `we-brand.zip`.
+**Install (once per person):**
+1. In claude.ai, go to **Settings → Capabilities** and turn on **Code execution and file creation**.
+2. Go to **Customize → Plugins → Add → Add marketplace** and enter `radhofan/we-brand-skills`.
+3. Turn on **Sync automatically** for that marketplace.
+4. Add the **we-brand-chat** plugin (not `we-brand`, which is the Claude Code version).
 5. In chat, type `/help-me <task>`, `/im-lost`, `/list-skills`, or any `/<skill-name>` from [CATALOG.md](CATALOG.md).
 
-On Team and Enterprise plans, an admin can add the skill for the whole organization.
+**Update (maintainers):** run `python3 scripts/build_zips.py`, then commit and push. It rewrites `chat/we-brand-chat/` with a new version. claude.ai picks it up on its next sync, or right away with **Check for updates**.
+
+The same build also writes `dist/claude-ai/we-brand.zip` for **Upload a plugin**, if a marketplace can't be used. An uploaded zip does not update itself.
 
 ## claude.ai/code (cloud sessions)
 

@@ -22,6 +22,8 @@ The upload rules it applies come from the Plugins API "Upload requirements"
 """
 import json
 import re
+import shutil
+import time
 import zipfile
 from pathlib import Path
 
@@ -31,6 +33,11 @@ ROOT = Path(__file__).resolve().parent.parent
 PLUGIN = ROOT / "plugins" / "we-brand"
 SKILLS = PLUGIN / "skills"
 OUT = ROOT / "dist" / "claude-ai" / "we-brand.zip"
+# The same plugin, unzipped and committed, so claude.ai can add this repo as a
+# marketplace (Customize > Plugins > Add marketplace) and sync it from GitHub
+# instead of re-uploading the zip. Listed in .claude-plugin/marketplace.json.
+CHAT = ROOT / "chat" / "we-brand-chat"
+CHAT_NAME = "we-brand-chat"
 ROUTERS = {"help-me", "im-lost", "list-skills"}
 # claude.ai's skill form caps descriptions at 200 characters
 DESC_LIMIT = 200
@@ -212,6 +219,15 @@ def main():
           f"{OUT.stat().st_size / 1048576:.1f} MB zipped; renamed {renamed} paths, fixed {fixed_nested} nested skills")
     if problems or len(names) > MAX_FILES or raw > MAX_BYTES or skill_count > MAX_SKILLS:
         raise SystemExit(f"!! over limits: {len(problems)} bad paths, {len(names)} files, {raw} bytes, {skill_count} skills")
+    # unzipped copy for marketplace sync; a new version each build so synced installs update
+    if CHAT.exists():
+        shutil.rmtree(CHAT)
+    with zipfile.ZipFile(OUT) as z:
+        z.extractall(CHAT)
+    manifest["name"] = CHAT_NAME
+    manifest["version"] = time.strftime("1.%Y%m%d.%H%M")
+    (CHAT / ".claude-plugin" / "plugin.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    print(f"wrote {CHAT.relative_to(ROOT)} version {manifest['version']}")
 
 
 if __name__ == "__main__":

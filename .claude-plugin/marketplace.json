@@ -11,6 +11,11 @@
       "name": "we-brand",
       "source": "./plugins/we-brand",
       "description": "7,000+ skills for marketing, brand, strategy, research, business analysis, product, sales, finance, ops and more, plus router skills that find the right one."
+    },
+    {
+      "name": "we-brand-chat",
+      "source": "./chat/we-brand-chat",
+      "description": "claude.ai chat version: 4,900+ business skills, each its own /command, plus /help-me, /im-lost and /list-skills. For Claude Code, install we-brand instead."
     }
   ]
 }
