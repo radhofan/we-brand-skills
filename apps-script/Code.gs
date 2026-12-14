@@ -22,6 +22,19 @@ function doGet(e) {
     .addMetaTag('viewport', 'width=device-width, initial-scale=1');
 }
 
+// Submissions from the form page on GitHub Pages (docs/add-skill/). The page posts
+// JSON without Google cookies, which avoids Apps Script's "unable to open the file"
+// error for browsers signed in to several Google accounts.
+function doPost(e) {
+  var out;
+  try {
+    out = { ok: true, result: submitSkill(JSON.parse(e.postData.contents)) };
+  } catch (err) {
+    out = { ok: false, error: String((err && err.message) || err) };
+  }
+  return ContentService.createTextOutput(JSON.stringify(out)).setMimeType(ContentService.MimeType.JSON);
+}
+
 function slug_(s) {
   return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '').replace(/claude/g, 'cld').replace(/anthropic/g, 'anthr').slice(0, 58).replace(/-+$/, '');

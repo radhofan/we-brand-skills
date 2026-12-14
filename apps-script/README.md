@@ -16,7 +16,9 @@ A Google Apps Script web app that lets coworkers add skills with their work Goog
    - Execute as: **Me**.
    - Who has access: whoever should be able to add skills, for example **Anyone within <your organization>**.
    Approve the permission prompt, then copy the **Web app URL** (ends in `/exec`).
-5. **Connect `/add-skill`.** Put the URL in `plugins/we-brand/skills/add-skill/SKILL.md` on the line `**Google form URL:**`, then run `python3 scripts/build_zips.py`, commit and push.
+5. **Connect the form page.** The form coworkers open is `docs/add-skill/index.html`, served by GitHub Pages at `https://radhofan.github.io/we-brand-skills/add-skill/`. It posts to the web app URL (set as `ENDPOINT` in that file), without Google cookies, so browsers signed in to several Google accounts don't hit Apps Script's "unable to open the file" error. `/add-skill` links to that page.
+
+   Old step, for the web app's own page: Put the URL in `plugins/we-brand/skills/add-skill/SKILL.md` on the line `**Google form URL:**`, then run `python3 scripts/build_zips.py`, commit and push.
 
 The token never leaves the script's properties. Coworkers only see the form.
 

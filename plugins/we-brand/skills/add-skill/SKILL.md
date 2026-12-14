@@ -28,7 +28,7 @@ Help the user turn a repeatable task into a we-brand skill and publish it for th
 
 4. **Make the link.** Two ways to publish exist. Use the Google form when its URL is set, because it needs no GitHub account.
 
-   **Google form URL:** `https://script.google.com/macros/s/AKfycbwStD2q-GkKXAgnGutYn6_TIqY8aWzZR2XsADCxSCqFhYE5uvutX6VEy671naprsVFRmQ/exec`
+   **Google form URL:** `https://radhofan.github.io/we-brand-skills/add-skill/`
 
    - **Google form** (URL set above): build `<form URL>?name=<name>&category=<category>&description=<when to use it>&instructions=<instructions>`.
    - **GitHub form** (no URL set): build `https://github.com/radhofan/we-brand-skills/issues/new?template=add-skill.yml&title=Add skill: <name>&name=<name>&category=<category>&description=<when to use it>&instructions=<instructions>`.
@@ -37,7 +37,7 @@ Help the user turn a repeatable task into a we-brand skill and publish it for th
 
 5. **Tell the user how to publish.** Give the link as a short Markdown link, exactly `[Publish <name>](<full URL>)`. Never print the raw URL: it holds the whole skill and runs to thousands of characters. Then give the steps for that form:
    - **Google form:**
-     1. Click the link.
+     1. Click the link. No sign-in needed.
      2. Check the fields, then press **Add skill**.
      3. It's in the library in about 5 minutes. The form shows an error instead if something is wrong.
    - **GitHub form:**

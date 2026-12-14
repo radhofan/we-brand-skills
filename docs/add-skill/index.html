@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add a skill</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1f2328; --muted: #656d76; --line: #d0d7de; --accent: #1d76db; --ok: #1a7f37; --err: #cf222e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #8d96a0; --line: #30363d; --accent: #4493f8; --ok: #3fb950; --err: #f85149; }
+  }
+  body { background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, sans-serif; max-width: 760px; margin: 24px auto; padding: 0 16px; }
+  label { display: block; font-weight: 600; margin-top: 18px; }
+  .hint { font-weight: 400; color: var(--muted); font-size: 13px; }
+  input, select, textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 8px; margin-top: 6px; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: inherit; }
+  textarea { min-height: 100px; }
+  #instructions { min-height: 360px; font-family: ui-monospace, monospace; font-size: 13px; }
+  button { margin-top: 20px; padding: 10px 18px; font: inherit; font-weight: 600; border: 0; border-radius: 6px; background: var(--accent); color: #fff; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  #msg { margin-top: 16px; white-space: pre-wrap; }
+  .ok { color: var(--ok); } .err { color: var(--err); }
+  code { font-size: 13px; }
+</style>
+</head>
+<body>
+<h2>Add a we-brand skill</h2>
+<p>Easiest: type <code>/add-skill</code> in Claude. It fills this form for you. Press <b>Add skill</b> and the skill is in the library for everyone in about 5 minutes. Using a name that's already a team skill replaces it.</p>
+<form id="f">
+  <label>Skill name <span class="hint">a few words; it becomes /&lt;name&gt;</span>
+    <input name="name" required></label>
+  <label>Category
+    <select name="category"></select></label>
+  <label>When to use it <span class="hint">what it does and when to use it, max 200 characters</span>
+    <textarea name="description" maxlength="200" required></textarea></label>
+  <label>Instructions <span class="hint">the steps Claude follows (Markdown)</span>
+    <textarea id="instructions" name="instructions" required></textarea></label>
+  <button id="b" type="submit">Add skill</button>
+</form>
+<div id="msg"></div>
+<script>
+  // The Apps Script web app that sends the skill to GitHub (apps-script/Code.gs, doPost).
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwStD2q-GkKXAgnGutYn6_TIqY8aWzZR2XsADCxSCqFhYE5uvutX6VEy671naprsVFRmQ/exec';
+  var CATEGORIES = ['marketing', 'strategy', 'research', 'product', 'business-analysis', 'sales', 'finance',
+    'people-ops', 'legal-compliance', 'design', 'data', 'writing-docs', 'engineering', 'other'];
+  var f = document.getElementById('f'), b = document.getElementById('b'), m = document.getElementById('msg');
+  var q = new URLSearchParams(location.search);
+  CATEGORIES.forEach(function (c) {
+    var o = document.createElement('option'); o.textContent = c; f.category.appendChild(o);
+  });
+  f.category.value = CATEGORIES.indexOf(q.get('category')) >= 0 ? q.get('category') : 'other';
+  ['name', 'description', 'instructions'].forEach(function (k) { if (q.get(k)) f[k].value = q.get(k); });
+
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    b.disabled = true; m.className = ''; m.textContent = 'Sending…';
+    var data = { name: f.name.value, category: f.category.value, description: f.description.value, instructions: f.instructions.value };
+    // text/plain body and no cookies: a simple cross-origin request that Apps Script answers anonymously
+    fetch(ENDPOINT, { method: 'POST', body: JSON.stringify(data), credentials: 'omit', redirect: 'follow' })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.error);
+        m.className = 'ok';
+        m.innerHTML = 'Sent. <b>/' + r.result.name + '</b> will be in the library in about 5 minutes. ' +
+          'claude.ai gets it on the next marketplace sync. <a href="' + r.result.status + '">Build status</a>';
+      })
+      .catch(function (err) {
+        b.disabled = false; m.className = 'err'; m.textContent = (err && err.message) || String(err);
+      });
+  });
+</script>
+</body>
+</html>
