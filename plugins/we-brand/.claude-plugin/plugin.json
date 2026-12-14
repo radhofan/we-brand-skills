@@ -1,0 +1,9 @@
+{
+  "name": "we-brand",
+  "version": "1.0.0",
+  "description": "7,000+ skills for marketing, brand, strategy, research, business analysis, product, sales, finance, ops and more. Start with /we-brand:help-me, /we-brand:im-lost or /we-brand:list-skills.",
+  "author": {
+    "name": "radhofan"
+  },
+  "repository": "https://github.com/radhofan/we-brand-skills"
+}

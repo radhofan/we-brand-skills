@@ -1,0 +1,23 @@
+{
+  "exclude_segments": [".git", ".github", ".gemini", ".cursor", ".agents", ".codex", ".opencode", ".windsurf", ".kiro", "i18n", "skills-i18n", "docs", "node_modules"],
+  "sources": [
+    {"id": "kwp",      "repo": "anthropics/knowledge-work-plugins"},
+    {"id": "corey",    "repo": "coreyhaines31/marketingskills"},
+    {"id": "phuryn",   "repo": "phuryn/pm-skills"},
+    {"id": "boring",   "repo": "boringmarketer/boring-marketing-skills"},
+    {"id": "wshobson", "repo": "wshobson/agents"},
+    {"id": "alirez",   "repo": "alirezarezvani/claude-skills"},
+    {"id": "sickn33",  "repo": "sickn33/agentic-awesome-skills", "roots": ["skills"]},
+    {"id": "mohit",    "repo": "mohitagw15856/pm-claude-skills", "roots": ["skills"]},
+    {"id": "rebecca",  "repo": "thatrebeccarae/claude-marketing"},
+    {"id": "bmad",     "repo": "itsdik/bmad-skill"},
+    {"id": "lyndon",   "repo": "lyndonkl/claude"},
+    {"id": "w95",      "repo": "w95/awesome-claude-corporate-skills"},
+    {"id": "startup",  "repo": "bwerneckm/startup-skills"},
+    {"id": "aapersh",  "repo": "aapersh/strategy-skills-for-claude", "roots": ["skills"], "mode": "md"},
+    {"id": "stratarts","repo": "maigentic/stratarts", "roots": ["stratarts/commands"], "mode": "md"},
+    {"id": "affaan",   "repo": "affaan-m/everything-claude-code", "roots": ["skills/market-research"], "via": "claudemarketplace.net/skills/market-research"},
+    {"id": "ajgeddes", "repo": "aj-geddes/claude-code-bmad-skills", "via": "claudemarketplace.net/skills/business-analyst"},
+    {"id": "omni",     "repo": "diegosouzapw/awesome-omni-skills", "roots": ["skills/business-analyst"], "sparse": true, "via": "skillsdirectory.com/skills/diegosouzapw-business-analyst"}
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "criteria": [
+    {
+      "name": "Completeness",
+      "description": "Does the skill include the instructions, inputs, outputs, constraints and resources its task needs, without requiring irrelevant files or headings?",
+      "scores": {
+        "1": "Missing essential instructions or required inputs/outputs; the task cannot be carried out.",
+        "2": "Major task requirements or necessary resources are absent.",
+        "3": "Essential task requirements are present, with limited gaps clearly identified.",
+        "4": "Task requirements and applicable branches are covered with only minor gaps.",
+        "5": "All task requirements and dependencies are covered concisely; optional structure is included only when useful."
+      }
+    },
+    {
+      "name": "Clarity",
+      "description": "Are instructions clear, unambiguous, and easy to understand? Is language precise and terminology well-defined?",
+      "scores": {
+        "1": "Instructions are confusing, ambiguous, or contradictory. Unclear what to do.",
+        "2": "Many instructions are vague or require interpretation. Key terms undefined.",
+        "3": "Most instructions are clear but some ambiguity remains. Key terms mostly defined.",
+        "4": "Instructions are clear and precise with minor ambiguity in edge cases only.",
+        "5": "All instructions crystal clear, unambiguous, and precise. All terms well-defined."
+      }
+    },
+    {
+      "name": "Actionability",
+      "description": "Can this skill be followed step-by-step? Are steps concrete and executable?",
+      "scores": {
+        "1": "Steps are too abstract or theoretical to execute. No clear action guidance.",
+        "2": "Some steps are actionable but many remain too high-level or vague.",
+        "3": "Most steps are actionable with concrete actions, but some need more specificity.",
+        "4": "Nearly all steps provide clear, executable actions with minor gaps.",
+        "5": "All steps are concrete, specific, and immediately executable. Clear action verbs throughout."
+      }
+    },
+    {
+      "name": "Structure & Organization",
+      "description": "Is the skill logically organized? Is navigation easy? Do resource links work correctly?",
+      "scores": {
+        "1": "Disorganized, hard to navigate. No clear structure. Broken or missing links.",
+        "2": "Some organization but flow is unclear. Several broken links or poor organization.",
+        "3": "Logical organization with minor navigation issues. Most links work correctly.",
+        "4": "Well-organized and easy to navigate. All links work. Very minor structural issues.",
+        "5": "Excellently organized with perfect navigation. Logical flow. All links and anchors work perfectly."
+      }
+    },
+    {
+      "name": "Triggers & When to Use",
+      "description": "Does the YAML description explain both what the skill does and when to use it, in third person, with specific trigger contexts? Is it a nonempty string of at most 1024 characters without XML tags?",
+      "scores": {
+        "1": "Description is missing, empty, not a valid YAML string, over 1024 characters, or contains XML tags; or neither capability nor activation context is discernible.",
+        "2": "Description meets the string, length, and no-XML limits, but omits what the skill does or when to use it, uses first/second person, or leaves both too vague for selection.",
+        "3": "Description meets the format limits, uses third person, and identifies both the capability and at least one recognizable use context, though distinctions remain broad.",
+        "4": "Description meets the format limits and clearly states the capability and specific trigger contexts in third person, with relevant terms that distinguish it from adjacent skills.",
+        "5": "Description meets the format limits and concisely captures capability, useful output, and specific activation boundaries in third person; enough context for accurate selection without workflow detail or redundant trigger lists."
+      }
+    },
+    {
+      "name": "Resource Quality",
+      "description": "Are required resources accurate, actionable and easy to locate? Is a self-contained skill appropriately free of unnecessary resources?",
+      "scores": {
+        "1": "A required resource is absent, unusable or contradicts the workflow.",
+        "2": "Required resources contain major ambiguities or poor navigation.",
+        "3": "Resources provide usable guidance with some gaps; or the task is adequately self-contained.",
+        "4": "Required resources are clear, focused and linked at their use points; no unnecessary files.",
+        "5": "Resources or self-contained instructions fully support the task, with precise navigation and no redundant explanation."
+      }
+    },
+    {
+      "name": "User Collaboration",
+      "description": "Does the skill request input or approval where the task requires it, preserve explicit decisions, and proceed autonomously where appropriate?",
+      "scores": {
+        "1": "Bypasses a required decision or invents user input.",
+        "2": "Important decision or missing-input handling is unclear.",
+        "3": "Required decision points are present, with some ambiguity or unnecessary interruptions.",
+        "4": "Necessary decision and missing-input paths are explicit; routine steps proceed appropriately.",
+        "5": "Input and approval boundaries fit the task precisely, including autonomous workflows that require no interactive decisions."
+      }
+    },
+    {
+      "name": "File Size Compliance",
+      "description": "Is the SKILL.md body concise and under 500 lines, with supporting detail organized for selective reading and longer references navigable?",
+      "scores": {
+        "1": "Entry point is substantially overloaded or essential detail is inaccessible.",
+        "2": "Entry point exceeds the body target or supporting material is difficult to navigate.",
+        "3": "Body meets the target and required detail is reachable, with some avoidable bulk.",
+        "4": "Concise body and focused resources with useful navigation, including contents for longer references.",
+        "5": "Minimal sufficient instructions and efficient access to all necessary detail; no arbitrary splitting or extra files merely to meet a reference-file line cap."
+      }
+    }
+  ],
+  "threshold": 3.5,
+  "passing_note": "Average score must be \u2265 3.5 and each criterion at least 3 for this rubric review to pass. Present lower-scoring criteria and specific improvements. Report actual metadata checks, scenario results and unrun cases separately; passing this self-assessment does not establish runtime readiness."
+}

@@ -1,0 +1,16 @@
+{
+  "name": "we-brand-skills",
+  "owner": {
+    "name": "radhofan"
+  },
+  "metadata": {
+    "description": "WE brand team skill library: 7,000+ skills with /help-me, /im-lost and /list-skills routers."
+  },
+  "plugins": [
+    {
+      "name": "we-brand",
+      "source": "./plugins/we-brand",
+      "description": "7,000+ skills for marketing, brand, strategy, research, business analysis, product, sales, finance, ops and more, plus router skills that find the right one."
+    }
+  ]
+}
