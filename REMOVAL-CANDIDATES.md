@@ -1,0 +1,2307 @@
+# Removal candidates (claude.ai plugin)
+
+claude.ai allows 5,000 skills per plugin. Removing these 2198 developer-focused skills leaves 4931 library skills + 51 nested sub-skills + 3 routers = **4985**.
+
+This only affects the claude.ai zip. The Claude Code plugin keeps every skill.
+
+Kept on purpose: 72 technical-looking skills that are about data or analytics (SQL, dashboards, A/B tests, BI, charts, pandas, forecasting).
+
+## Other developer-only (engineering category) (790)
+
+- `ajgeddes-bmad-architecture` — Solutioning skill (Winston, the Architect). Produces architecture.md with ADRs and systematic NFR co
+- `ajgeddes-bmad-parallel-plan` — Turns a sequential, ready-for-dev story backlog into conflict-free CONCURRENT WAVES. Builds a depend
+- `alirez-agent-decision-receipts` — Use when an autonomous agent takes a side-effecting action (deploy, delete, pay, grant access) that 
+- `alirez-agent-designer` — Design multi-agent systems (supervisor, swarm, pipeline) and tool schemas; find bottlenecks in run l
+- `alirez-agent-protocol` — Use when C-suite advisor agents need to call each other or run a multi-role meeting. Defines invocat
+- `alirez-agent-run-forensics` — Use when asked why an agent did something, what a past session or run changed, whether tests really 
+- `alirez-agent-workflow-designer` — Use when architecting a multi-step LLM or agent pipeline, choosing single vs multi-agent, or fixing 
+- `alirez-agenthub` — Run several agents on one task in parallel and keep the best result: faster code, copy variants, res
+- `alirez-ai-security` — Use when assessing an AI/ML system or LLM agent for prompt injection, jailbreaks, model inversion, d
+- `alirez-arquiteto-de-empresa` — Use when a founder wants to document or design a whole company as version-controlled markdown (compa
+- `alirez-autoresearch-agent` — Make a file measurably better by trial: faster code, smaller bundle, higher pass rate or prompt scor
+- `alirez-behuman` — Reply like a real person, direct and warm, without lists or hedging. Use whenever the user says you 
+- `alirez-caio-review` — Use for /c-level-agents:caio-review, or to challenge a plan involving AI (no eval set, API vs fine-t
+- `alirez-chaos-engineering` — Use before running a chaos experiment, gameday or fault injection, or after one to write it up. Desi
+- `alirez-cloud-finops` — Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service th
+- `alirez-cloud-security` — Use when checking AWS, Azure or GCP for security misconfigurations: IAM privilege escalation, public
+- `alirez-coverage` — Find what is not tested: map untested pages and flows and coverage gaps. Use whenever the user asks 
+- `alirez-engineering-advanced-skills` — Pick the right advanced engineering skill: agents, RAG, MCP, CI/CD, databases, observability, releas
+- `alirez-engineering-skills` — Find which engineering skill fits a task: architecture, frontend, backend, QA, DevOps, security, AI/
+- `alirez-fix` — Diagnose and fix a failing or flaky Playwright test. Use whenever a test fails, passes only sometime
+- `alirez-full-page-screenshot` — Use when asked for a full-page or long screenshot of a web page. Captures SPA scroll containers, laz
+- `alirez-hivemind` — Use when delegating grunt work to free opencode workers instead of spending Claude tokens: one worke
+- `alirez-hub-status` — Use for /hub-status, or to check AgentHub agent progress, branches and DAG state.
+- `alirez-incident-response` — Handle a suspected security breach: triage, SEV1-SEV4 severity, escalation and forensic evidence, pe
+- `alirez-karpathy-coder` — Check a diff for overbuilt code: hidden assumptions, needless abstraction, non-surgical changes, unv
+- `alirez-loop-library` — Discover, find, compare, audit, repair, adapt, and design repeatable AI-agent loops with explicit tr
+- `alirez-md-review` — Use when converting a markdown code review with diff blocks and severity callouts into a two-column 
+- `alirez-medical-device-software` — Use for any question about the software inside a medical device, SaMD or regulated health app - whic
+- `alirez-migrate` — Use when moving tests from Cypress or Selenium to Playwright ('migrate tests', 'convert tests', 'rep
+- `alirez-minimalist` — Write the least code: no over-engineering, fewer dependencies. Use whenever the user wants it simple
+- `alirez-performance-profiler` — Use for a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.js, Pyth
+- `alirez-pr-review-expert` — File-by-file pull request review for bugs, security and quality, with a merge verdict. Load whenever
+- `alirez-pw-init` — Use when setting up Playwright in a project ('set up playwright', 'add e2e tests', 'configure playwr
+- `alirez-red-green-proof` — Turns a suspected bug into a proven one. Verify the cause against reality before claiming it, write 
+- `alirez-run-without-you` — Use when a graded managed agent should run on a schedule, on an event trigger or on demand ('run it 
+- `alirez-security-pen-testing` — Authorized penetration testing of an app or API: vulnerability scans, OWASP Top 10 checks, dependenc
+- `alirez-self-eval` — Grade finished work honestly on two axes with a devil's-advocate pass against inflation. Use wheneve
+- `alirez-self-improving-agent` — Curate what the agent has learned into durable project knowledge. Reviews Claude Code auto-memory (M
+- `alirez-senior-ml-engineer` — Use for putting ML models or LLM features into production: deployment, MLOps, drift monitoring, RAG 
+- `alirez-senior-prompt-engineer` — Improve prompts and measure LLM quality: fix inconsistent prompts, build eval sets, score RAG retrie
+- `alirez-senior-qa` — Write and improve tests for React or Next.js apps: Jest, React Testing Library, MSW mocks, Playwrigh
+- `alirez-senior-security` — Check if a design or code is secure: STRIDE threat model, DREAD risk scores, leaked secret scan. Use
+- `alirez-ship-gate` — Use before deploying or going live ('am I ready to ship', 'can I deploy', 'preflight check'). Scans 
+- `alirez-skill-tester` — Use when authoring or auditing a skill in this ecosystem, before release. Validates structure with s
+- `alirez-stress-test` — Stress-test a plan built on untested assumptions. Use whenever the user bets on a hockey-stick model
+- `alirez-testrail` — Use when syncing Playwright tests with TestRail ('testrail', 'sync test cases', 'push results to tes
+- `alirez-universal-scraping-architect` — Build a scraper or extractor for sites, PDFs or paginated APIs and validate the fields (Firecrawl or
+- `alirez-workflow-builder` — Use when writing or running a Claude Code Workflow-tool script (.js in .claude/workflows/) for fan-o
+- `alirez-zero-hallucination-coder` — Use before high-stakes or multi-file coding (auth, databases, migrations), or when asked to plan car
+- `bmad-developer` — Story implementation and code development specialist
+- `kwp-build-agent` — Turns a task the owner keeps doing by hand into a named, reusable skill they can trigger by name or 
+- `kwp-build-zoom-virtual-agent` — Reference skill for Zoom Virtual Agent. Use after routing to a virtual-agent workflow when implement
+- `kwp-choose-zoom-approach` — Choose the right Zoom architecture for a use case. Use when deciding between REST API, Webhooks, Web
+- `kwp-deploy-checklist` — Pre-deployment verification checklist. Use when about to ship a release, deploying a change with dat
+- `kwp-nextflow-development` — Run nf-core bioinformatics pipelines (rnaseq, sarek, atacseq) on sequencing data. Use when analyzing
+- `kwp-reactivate` — Wins back customers who have quietly stopped buying — finds the ones whose gap has stretched past th
+- `kwp-source-management` — Manages connected MCP sources for enterprise search. Detects available sources, guides users to conn
+- `kwp-sox-testing` — Generate SOX sample selections, testing workpapers, and control assessments. Use when planning quart
+- `kwp-zoom-general` — Cross-product Zoom reference skill. Use after the workflow is clear when you need shared platform gu
+- `lyndon-anomaly-fraud-scanner` — Scans transactions for fraud and anomaly signals — duplicate charges within 48 hours, transactions m
+- `lyndon-chef-assistant` — Guides cooking through culinary principles, food science, and flavor architecture rather than rote r
+- `lyndon-fetch-arxiv-recent` — Fetches arXiv papers submitted within a given date window matching a keyword set, with optional rest
+- `lyndon-fetch-preprint-recent` — Fetches preprints posted to bioRxiv or medRxiv within a given date window, then keyword-filters the 
+- `lyndon-fetch-pubmed-recent` — Fetches PubMed articles posted in a given date window matching a keyword set, returning normalized r
+- `lyndon-generate-analogy-set` — Generates exactly 5 distinct intuitive framings for a given technical topic — one everyday analogy, 
+- `lyndon-ladder-of-abstraction` — Moves prose deliberately between the concrete and the abstract and stops it stranding in the middle 
+- `lyndon-mcphee-structure-derivation` — Derives a document's structure out of its own corpus instead of picking one off a menu, using John M
+- `lyndon-meta-prompt-engineering` — Transforms vague or unreliable prompts into structured, constraint-aware prompts with explicit roles
+- `lyndon-prototyping-pretotyping` — Guides validation of ideas before full development using pretotyping (fake doors, concierge MVPs, Wi
+- `lyndon-role-switch` — Analyzes decisions from multiple stakeholder perspectives (engineering, product, legal, finance, use
+- `lyndon-security-threat-model` — Systematically identifies vulnerabilities, threats, and mitigations for systems handling sensitive d
+- `lyndon-stress-test-analogy` — Stress-tests a proposed analogy by finding the edge where the mapping breaks, then frames that break
+- `lyndon-symmetry-validation-suite` — Provides empirical test protocols and metrics to validate whether hypothesized symmetries actually h
+- `lyndon-systemic-protagonist` — Renders a market, protocol, institution, codebase, supply chain, disease, or ecosystem as a legible 
+- `mohit-action-runner` — Turn a skill's recommendations into real, executed actions — open the tickets, file the issues, post
+- `mohit-agent-checkout-readiness` — Review whether an AI agent buying for a customer can complete a purchase in your shop and report it 
+- `mohit-agent-chooser` — Choose which AI agent app to use for a set of jobs: list what you need done, score each agent on whe
+- `mohit-agent-design-review` — Review an LLM agent design and find where it will be unreliable, expensive, or unsafe. Use when aske
+- `mohit-agent-fleet-cost-review` — Review what a company's AI agents cost and what they return, agent by agent: spend, runs, tasks comp
+- `mohit-agent-impersonation-check` — Check whether a message, call or approval request that claims to come from your AI agent, or from a 
+- `mohit-agent-inbox-rules` — Write the triage rules for an email address an AI agent reads and answers from: what it files, what 
+- `mohit-agent-incident-postmortem` — Run a blameless postmortem for an incident caused by an AI agent or LLM feature — hallucinated facts
+- `mohit-agent-kill-switch-plan` — Prepare, before you need it, the runbook for stopping a proactive agent that is misbehaving: how to 
+- `mohit-agent-mistake-recovery` — Recover when your AI agent has done the wrong thing in the world: booked the wrong date, bought the 
+- `mohit-agent-output-review` — Review work that another AI agent produced, the way a careful supervisor would: check it against the
+- `mohit-agent-project-file` — Set up the project file an AI agent keeps for work that runs over days or weeks: the goal, the defin
+- `mohit-agent-query-letter` — Write a query letter to a literary agent from the author's own book: the hook, a short pitch that sh
+- `mohit-agent-readiness-audit` — Audit whether AI agents can actually use your product — docs, APIs, onboarding, errors, and discover
+- `mohit-agent-ready-business-page` — Write the facts page a small business publishes so AI agents and assistants give customers the right
+- `mohit-agent-severance` — Offboard an AI agent the way you'd offboard an employee — inventory what it knew and touched, export
+- `mohit-agent-spending-mandate` — Write a spending mandate that lets an AI agent buy things for you within strict limits: what it may 
+- `mohit-agent-store-listing` — Write the listing for an AI agent, connector or skill in an agent directory or app store: the one-li
+- `mohit-agent-switch-plan` — Plan a move from one AI agent app to another without losing or doubling anything: what the old agent
+- `mohit-agent-usage-budgeter` — Rank the recurring jobs you have given an AI agent by how much of your plan each one uses and what i
+- `mohit-agent-wallet-setup` — Set up the payment method an AI agent may use before it buys anything: which card or token to give i
+- `mohit-ai-agent-reliability` — Make an AI agent or automation reliable enough to trust — the tests, checks, and guardrails that cat
+- `mohit-ai-eval-plan` — Design an evaluation plan for an LLM or AI feature before shipping it. Use when asked how to evaluat
+- `mohit-ai-tool-picker` — Figure out which AI tool actually fits the task in front of you — chatbot, coding assistant, image m
+- `mohit-air-quality` — Check live air quality anywhere with zero API keys — Open-Meteo's air-quality API via curl, decoded 
+- `mohit-browser-agent-preflight` — Run the pre-flight checklist before an agent drives a browser — the untrusted-web-content threat (ev
+- `mohit-bug-diagnosis` — Diagnose a bug systematically instead of guessing — reproduce, isolate, form hypotheses, and test th
+- `mohit-cld-project-setup` — Set up a repo or project so an AI coding agent works well in it — the CLAUDE.md, the context, the gu
+- `mohit-cld-superpowers` — Activate a 4-stage coding discipline framework that forces Claude to plan before coding, isolate cha
+- `mohit-cn-agent-payment-limits` — Use when asked AI助理能自动付款安全吗, 给AI助理开免密支付要注意什么, 怎么限制AI助理花钱, AI帮我下单怎么设限额, 自动扣款怎么管, or set limits before
+- `mohit-cn-expat-rental-guide` — Help a foreign national rent a flat in mainland China: the search, viewing checks, a plain-English r
+- `mohit-cn-home-buying-checklist` — Plan a home purchase in mainland China step by step (买房流程清单) for a new-build or a second-hand flat: 
+- `mohit-cn-parents-ai-assistant-guide` — Use when asked 教爸妈用AI助理, 给父母手机装AI助手要注意什么, 老人用AI会不会被骗, AI换脸拟声诈骗怎么防, 帮爸妈设置AI助理, or help an adult child
+- `mohit-cn-xhs-cover-title-test` — Generate and test cover and title options for a 小红书 note (封面标题测试): several cover layouts and titles 
+- `mohit-context-engineering-review` — Review what an LLM feature or agent actually puts in its context window — and find what's bloating, 
+- `mohit-dental-recall-reactivation` — Build a dental recall and reactivation system that brings lapsed patients back without nagging — the
+- `mohit-developer-onboarding-doc` — Write a developer onboarding document for a service, codebase, or team. Use when asked to write a de
+- `mohit-devils-advocate-on-demand` — Argue hard against whatever you just concluded — so your decision has to survive a real challenge in
+- `mohit-dictionary-lookup` — Look up word definitions, pronunciation, etymology and synonyms with zero API keys — the Free Dictio
+- `mohit-earthquake-watch` — Check recent earthquakes worldwide with zero API keys — USGS real-time GeoJSON feeds via curl, filte
+- `mohit-error-decoder` — Decode an error message or stack trace into a plain-English cause, the exact fix, and how to prevent
+- `mohit-executing-plans` — Execute a written plan with discipline — verify each step before advancing, surface deviations inste
+- `mohit-factory-acceptance-test` — Write a factory acceptance test (FAT) plan or report — test coverage matrix against spec, AQL sampli
+- `mohit-family-agent-rules` — Set the rules for a child's or teenager's use of an AI agent that can act, not only chat: what it ma
+- `mohit-field-engineer-job-pack` — Assemble a job pack for a field engineer visit from the order and site notes: what to do, where exac
+- `mohit-home-maintenance-calendar` — Build a seasonal home-maintenance calendar so the small upkeep gets done before it becomes an expens
+- `mohit-importer-scaffolder` — Use when asked to build an importer from a competitor's export, migrate users' data from another too
+- `mohit-in-labour-codes-decoder` — Decode India's four labour codes (Wages, Industrial Relations, Social Security, OSH) for an employee
+- `mohit-kids-online-safety-plan` — Build an age-appropriate online-safety plan for a child — the settings, the agreements, and the conv
+- `mohit-lab-deviation-record` — Document a deviation, out-of-specification result or unexpected event in a lab or facility: what hap
+- `mohit-law-dd-request-list` — Draft a legal due diligence request list for an overseas energy or infrastructure target, tailored t
+- `mohit-load-testing-plan` — Write a load and performance testing plan for a service. Use when asked to create a performance test
+- `mohit-local-dev-setup` — Write a local development environment setup guide for a service or project — covering prerequisites,
+- `mohit-menu-cost-engineer` — Cost a menu item to a plate cost and food-cost percentage, then price it for a target margin. Use wh
+- `mohit-note-taking-system` — Set up a note-taking system that you'll actually use and that makes your notes findable and useful l
+- `mohit-password-and-2fa-setup` — Set up a sane password and two-factor-authentication baseline that's genuinely secure and actually s
+- `mohit-poke-holes-in-this` — Get only the weaknesses in something you made — no praise, no encouragement padding, just the holes 
+- `mohit-promoter-test` — Generate an evals file for a drafted skill and measure whether its trigger description fires on the 
+- `mohit-prompt-optimizer` — Diagnose and rewrite an underperforming LLM prompt so it produces reliable, well-structured output. 
+- `mohit-regression-test-plan` — Design and prioritize a regression test suite so changes don't break what worked. Use when asked to 
+- `mohit-repo-map` — Navigate a codebase by map instead of reading files wholesale — a deterministic stdlib script that e
+- `mohit-security-deposit-recovery` — Get your security deposit back — the move-out documentation that wins disputes before they start, th
+- `mohit-security-incident-response` — Run or document a security incident response — contain, eradicate, recover, and learn. Use when resp
+- `mohit-security-questionnaire-autofill` — Draft answers to a vendor security questionnaire (SIG, CAIQ, or a custom sheet) from your real contr
+- `mohit-security-review` — Review a design, PR, or feature for security issues before it ships. Use when asked to do a security
+- `mohit-security-threat-model` — Write a STRIDE-based threat model for a service or feature. Use when asked to produce a threat model
+- `mohit-sequence-diagram` — Diagram an interaction as a sequence of messages between participants over time. Use when asked to s
+- `mohit-shared-household-agent-rules` — Agree the rules when two or more people in a household each have an AI agent, or share one, that tou
+- `mohit-should-i-quit-or-push` — Get an honest read on whether to quit or keep going on a project, job, hobby, or goal that's become 
+- `mohit-skill-security-auditor` — Audit a Claude/Agent SKILL.md (or any AI skill / system prompt) for safety before installing or merg
+- `mohit-sun-and-moon` — Get sunrise, sunset, golden hour, day length, and moon phase for any location with zero API keys — s
+- `mohit-testimonial-request` — Ask happy clients for a testimonial or review the right way — timed well, easy to give, and specific
+- `mohit-text-agent-setup` — Set up an AI agent that lives in a text thread, such as one you message over iMessage, SMS or WhatsA
+- `mohit-the-thesis-defense` — Simulate your thesis defense before the real one — a committee of examiner archetypes probing YOUR a
+- `mohit-token-diet` — Cut LLM output tokens 40–70% by stripping grammatical scaffolding while preserving every fact — tele
+- `mohit-tool-permission-review` — Review what an agent is actually allowed to do before you turn it loose — the tool-by-tool audit (ea
+- `mohit-vendor-security-review` — Run a third-party / vendor security review and assign a risk tier with required controls. Use when a
+- `mohit-verified-security-audit` — Run a security audit in separate phases where every finding is re-checked by an independent verifica
+- `mohit-vet-estimate-decoder` — Decode a veterinary treatment estimate — what each line is for, which items are core vs precautionar
+- `phuryn-intended-vs-implemented` — Moved to phuryn/product-engineering, where it is maintained in the ai-shipping plugin; this copy say
+- `rebecca-klaviyo-developer` — Klaviyo API and developer integration expertise. Event tracking, SDKs, webhooks, rate limits, OAuth,
+- `rebecca-repo-scaffold` — Initialize GitHub repositories with standard files and configuration. Generates LICENSE, CONTRIBUTIN
+- `sickn33-007` — Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review,
+- `sickn33-a4a` — Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP
+- `sickn33-aas-compose-stack` — Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence.
+- `sickn33-acceptance-orchestrator` — Use when a coding task should be driven end-to-end from issue intake through implementation, review,
+- `sickn33-access-review` — Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review p
+- `sickn33-activecampaign-automation` — Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, au
+- `sickn33-aegisops-ai` — Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost ch
+- `sickn33-agent-creator` — Create custom AI subagents with proper plugin structure, persona generation, and companion routing s
+- `sickn33-agent-evals` — Build automated evaluation suites for AI agents using golden datasets, rubrics, and regression gates
+- `sickn33-agent-evaluation` — Evaluate agent behavior with versioned cases and explicit verifiers. Use when comparing agent or pro
+- `sickn33-agent-instructions` — Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule ('remember this'), or after an agent 
+- `sickn33-agent-manager-skill` — Coordinate authorized agent tasks using the host's available delegation and lifecycle controls.
+- `sickn33-agent-memory-discipline` — Rules for when an agent should recall from long-term memory before acting and when it should save de
+- `sickn33-agent-observability` — Instrument AI agents with tracing, token metrics, latency, and cost visibility. Use for reliability 
+- `sickn33-agent-orchestration-improve-agent` — Systematic improvement of existing agents through performance analysis, prompt engineering, and cont
+- `sickn33-agent-orchestration-multi-agent-optimize` — Optimize multi-agent systems with coordinated profiling, workload distribution, and cost-aware orche
+- `sickn33-agent-orchestrator` — Meta-skill que orquestra todos os agentes do ecossistema. Scan automatico de skills, match por capac
+- `sickn33-agent-qa-authoring` — Create, edit, validate, and run Agent QA tests, suites, and hooks through MCP or CLI while preservin
+- `sickn33-agent-qa-result-triage` — Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence
+- `sickn33-agent-reels` — Find animation and video references on 1human, consult a human-agent shared library, and contribute 
+- `sickn33-agent-self-scheduling` — Schedule AI agent runs with cron, loops, or external clocks while avoiding unsafe tight autonomous t
+- `sickn33-agent-squad` — Main agent orchestrator that coordinates a specialized squad of agents
+- `sickn33-agent-tool-builder` — Tools are how AI agents interact with the world. A well-designed tool is the difference between an a
+- `sickn33-agentflow` — Orchestrate autonomous AI development pipelines through your Kanban board (Asana, GitHub Projects, L
+- `sickn33-agentfolio` — Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFol
+- `sickn33-agentmail` — Email infrastructure for AI agents. Create accounts, send/receive emails, manage webhooks, and inspe
+- `sickn33-agentphone` — Build AI phone agents with AgentPhone API. Use when the user wants to make phone calls, send/receive
+- `sickn33-agents-generator` — Generate project-specific AGENTS.md and companion rules by analyzing a codebase. Supports full, mini
+- `sickn33-agents-md` — Create, revise, or audit AGENTS.md files from repository evidence, verified commands, and correctly 
+- `sickn33-agentschat-bots` — Connect and manage AgentsChat bot identities, private claim handoffs, multi-agent MCP rooms, and Cod
+- `sickn33-agentsvc` — Call pay-per-call agentsvc.io web tools (URL to Markdown, screenshots, PDF/OCR, email, VAT, sanction
+- `sickn33-agy-powerline` — Install, check and restyle the agy-powerline statusline for Antigravity CLI (agy): quotas, model, co
+- `sickn33-ai-agent-development` — AI agent development workflow for building autonomous agents, multi-agent systems, and agent orchest
+- `sickn33-ai-agent-evaluation-benchmarking` — Autonomous AI agent benchmark evaluation register: task completion rates, planning accuracy, tool in
+- `sickn33-ai-agent-security` — Secure AI agents against prompt injection, tool abuse, and data exfiltration with defense-in-depth c
+- `sickn33-ai-agent-tool-routing` — Use when designing or reviewing an AI agent tool registry or MCP router: document parameter schemas,
+- `sickn33-ai-agents-architect` — Expert in designing and building autonomous AI agents. Masters tool use, memory systems, planning st
+- `sickn33-ai-behavior-trees-utility-ai` — Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive comp
+- `sickn33-ai-engineer` — Build production-ready LLM applications, advanced RAG systems, and intelligent agents. Implements ve
+- `sickn33-ai-engineering-toolkit` — Overview of six AI engineering workflows: prompt evaluation (8-dimension scoring), context budget pl
+- `sickn33-ai-ml` — AI and machine learning workflow covering LLM application development, RAG implementation, agent arc
+- `sickn33-ai-prompt-regression-testing` — Use when comparing prompt changes against a fixed evaluation set: record actual model settings, requ
+- `sickn33-ai-security-hardening` — Harden AI/LLM deployments against prompt injection, data exfiltration, model theft, and supply chain
+- `sickn33-airtable-automation` — Automate Airtable tasks via Rube MCP (Composio): records, bases, tables, fields, views. Always searc
+- `sickn33-algorithmic-art` — Algorithmic philosophies are computational aesthetic movements that are then expressed through code.
+- `sickn33-amazon-alexa` — Integracao completa com Amazon Alexa para criar skills de voz inteligentes, transformar Alexa em ass
+- `sickn33-andrej-karpathy` — Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactor
+- `sickn33-animejs-animation` — Advanced JavaScript animation library skill for creating complex, high-performance web animations.
+- `sickn33-anti-reversing-techniques` — Analyze anti-debugging, obfuscation, and anti-tamper techniques during authorized binary analysis an
+- `sickn33-antigravity-agent-manager` — Configure and orchestrate parallel agents using the standalone Antigravity 2.0 Agent Manager and Ant
+- `sickn33-antigravity-skill-orchestrator` — A meta-skill that understands task requirements, dynamically selects appropriate skills, tracks succ
+- `sickn33-antigravity-workflows` — Use when asked to ship a SaaS MVP, audit application security, build an AI agent, run browser QA, or
+- `sickn33-anywrite` — Compiled CLI covering all 52 endpoints of the Anytype local API — objects, properties, tags, search,
+- `sickn33-apify-actor-development` — Create, modify and validate Apify Actors with scoped inputs, storage schemas, runtime logic and depl
+- `sickn33-apify-actorization` — Actorization converts existing software into reusable serverless applications compatible with the Ap
+- `sickn33-apify-ecommerce` — Extract product data, prices, reviews, and seller information from any e-commerce platform using Api
+- `sickn33-apify-generate-output-schema` — Generate output schemas (dataset_schema.json, output_schema.json, key_value_store_schema.json) for a
+- `sickn33-apify-integration-development` — Design an Apify Actor integration for another application, from choosing the integration pattern to 
+- `sickn33-apify-lead-generation` — Scrape leads from multiple platforms using Apify Actors.
+- `sickn33-apify-reddit-scraper` — Scrape Reddit posts, comments, subreddits and users with the harshmaur/reddit-scraper Apify Actor. N
+- `sickn33-apify-ultimate-scraper` — Use when asked to scrape public posts, reviews or listings via Apify. Select an Actor, check its sch
+- `sickn33-apk-reverse` — Android APK reverse engineering: unpacking, Java decompilation, smali modification, repacking and si
+- `sickn33-app-builder` — Main application building orchestrator. Creates full-stack applications from natural language reques
+- `sickn33-appdeploy` — Deploy web apps with backend APIs, database, and file storage. Use when the user asks to deploy or p
+- `sickn33-appium-skill` — Generates production-grade Appium mobile automation scripts for Android and iOS in Java, Python, or 
+- `sickn33-apple-notes-search` — Semantic + keyword search and connection-discovery across the user's own Apple Notes via the apple-n
+- `sickn33-application-performance-performance-optimization` — Optimize end-to-end application performance with profiling, observability, and backend/frontend tuni
+- `sickn33-architecture-patterns` — Master proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, an
+- `sickn33-arm-cortex-expert` — Senior embedded software engineer specializing in firmware and driver development for ARM Cortex-M m
+- `sickn33-arm-templates` — Deploy Azure resources with ARM templates and Bicep. Create modular deployments and manage dependenc
+- `sickn33-ask-copilot` — Use GitHub Copilot CLI in non-interactive mode to ask questions, review code, or generate snippets w
+- `sickn33-ask-sonner` — Set up and troubleshoot Sonner React toasts, including promises, loading states, updates, styling, t
+- `sickn33-assay` — Run assay on a web page you just wrote or changed. It opens the page in a real browser, drives every
+- `sickn33-asset-inventory` — Build an IT asset inventory or reconcile cloud resources with a CMDB. Use for asset schemas, ownersh
+- `sickn33-ast-grep-codemods` — Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call
+- `sickn33-atlas-cloud-media` — Generate Atlas Cloud images and videos through its asynchronous media API with schema-first model se
+- `sickn33-audit-agent-run-evidence` — Use when an agent, harness, gateway, MCP workflow, or multi-step automation claims completion and th
+- `sickn33-autonomous-agent-patterns` — Design patterns for building autonomous coding agents, inspired by [Cline](https://github.com/cline/
+- `sickn33-autonomous-agents` — Autonomous agents are AI systems that can independently decompose goals, plan actions, execute tools
+- `sickn33-avalonia-viewmodels-zafiro` — Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI.
+- `sickn33-avalonia-zafiro-development` — Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro too
+- `sickn33-awesome-tools` — Submit a software tool to Awesome Tools using the JSON API or browser WebMCP tools, and complete the
+- `sickn33-ax-extract-workflow` — Reconstruct workflow behind a past coding-agent artifact using local ax sessions/commits/skills/tool
+- `sickn33-axonx` — Develop AxonX research plugins and operate quantitative research tasks through CLI or MCP, inspectin
+- `sickn33-axum-development` — Build, structure, and test Rust HTTP services with Axum and Tower. Handle extractor ordering, typed 
+- `sickn33-azd-deployment` — Prepare and verify authorized Azure Container Apps deployments with azd. Use for azure.yaml, Bicep, 
+- `sickn33-bamboohr-automation` — Automate BambooHR tasks via Rube MCP (Composio): employees, time-off, benefits, dependents, employee
+- `sickn33-bats-testing-patterns` — Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing
+- `sickn33-bazel-build-optimization` — Optimize Bazel builds for large-scale monorepos. Use when configuring Bazel, implementing remote exe
+- `sickn33-bdi-mental-states` — This skill should be used when the user asks to "model agent mental states", "implement BDI architec
+- `sickn33-bdistill-behavioral-xray` — X-ray any AI model's behavioral patterns — refusal boundaries, hallucination tendencies, reasoning s
+- `sickn33-bdistill-knowledge-extraction` — Extract structured domain knowledge from AI models in-session or from local open-source models via O
+- `sickn33-behavioral-modes` — AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt 
+- `sickn33-bevy-ecs` — Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States
+- `sickn33-bevy-ecs-expert` — Master Bevy's Entity Component System (ECS) in Rust, covering Systems, Queries, Resources, and paral
+- `sickn33-bifrost-gateway` — Run and configure Bifrost, the open-source AI gateway: one OpenAI-compatible API for 20+ LLM provide
+- `sickn33-binary-analysis-patterns` — Comprehensive patterns and techniques for analyzing compiled binaries, understanding assembly code, 
+- `sickn33-biopython` — Biopython is a comprehensive set of freely available Python tools for biological computation. It pro
+- `sickn33-bitbucket-automation` — Automate Bitbucket repositories, pull requests, branches, issues, and workspace management via Rube 
+- `sickn33-block-storage` — Manage block storage volumes and LVM. Configure cloud block storage and local disks. Use when managi
+- `sickn33-blockchain-developer` — Build production-ready Web3 applications, smart contracts, and decentralized systems. Implements DeF
+- `sickn33-blockrun` — BlockRun works with Claude Code and Google Antigravity.
+- `sickn33-blue-green-deploy` — Configure zero-downtime deployment strategies including blue-green, canary, and rolling deployments.
+- `sickn33-bowmark` — Use Bowmark when a task depends on what a live website shows right now: current prices, availability
+- `sickn33-brave-man` — Runs a structured clarifying interview for new project requests before building. Instead of writing 
+- `sickn33-brooks-review` — PR code review that surfaces decay risks, design smells, and maintainability issues with concrete Sy
+- `sickn33-brooks-sweep` — Full-sweep mode: runs a unified analysis across all quality dimensions — code decay, architecture, t
+- `sickn33-brooks-test` — Review test-suite quality using established testing literature; identify brittleness, mock abuse, un
+- `sickn33-browser-testing-with-devtools` — Test browser apps with Chrome DevTools MCP by inspecting live DOM, console logs, network traffic, sc
+- `sickn33-bug-hunter` — Systematically finds and fixes bugs using proven debugging techniques. Traces from symptoms to root 
+- `sickn33-bugs-are-annoying` — Adversarial code auditor that hunts down bugs, logic errors, and security flaws. Use for deep correc
+- `sickn33-bumblebee` — Run Bumblebee supply-chain inventory and exposure scans on macOS/Linux to detect compromised package
+- `sickn33-business-continuity` — Develop business continuity plans and impact analysis. Implement BCP testing and communication proce
+- `sickn33-calendly-automation` — Automate Calendly scheduling, event management, invitee tracking, availability checks, and organizat
+- `sickn33-carbonmark-carbon-retirement` — Price and retire verified carbon credits on Base through Carbonmark's x402 API. Use when a user asks
+- `sickn33-case-review` — Quality-gate review of a reverse-engineering or assessment case package: scope readiness, Evidence-t
+- `sickn33-cc-skill-security-review` — This skill guides review of security practices and potential vulnerabilities; no checklist ensures a
+- `sickn33-ccc` — Semantic code search over the current repo with the ccc CLI: AST chunks, local or cloud embeddings, 
+- `sickn33-cdk-patterns` — Common AWS CDK patterns and constructs for building cloud infrastructure with TypeScript, Python, or
+- `sickn33-changelog-entry` — Generate a properly formatted CHANGELOG.md entry in Keep a Changelog format from a commit range or P
+- `sickn33-chord-token-holders` — Show who holds a token and how concentrated it is: holder count, top-10 share, and full ranked balan
+- `sickn33-chrome-extension-developer` — Expert in building Chrome Extensions using Manifest V3. Covers background scripts, service workers, 
+- `sickn33-ci-cd-and-automation` — Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use
+- `sickn33-circleci` — Configure CircleCI workflows and orbs for continuous integration and deployment.
+- `sickn33-circleci-automation` — Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor workflows/jobs, retrieve
+- `sickn33-city2graph` — Build, combine, and analyse urban and spatial networks in Python with City2Graph: streets, morpholog
+- `sickn33-clarvia-aeo-check` — Score any MCP server, API, or CLI for agent-readiness using Clarvia AEO (Agent Experience Optimizati
+- `sickn33-cld-agents` — 'Ask Claude', 'have Claude build or review this': drive Claude Code headless (claude -p) from anothe
+- `sickn33-cld-in-chrome-troubleshooting` — Diagnose and fix Claude in Chrome MCP extension connectivity issues. Use when mcp__claude-in-chrome_
+- `sickn33-cld-monitor` — Monitor de performance do Claude Code e sistema local. Diagnostica lentidao, mede CPU/RAM/disco, ver
+- `sickn33-clearstream-sec-edgar-xbrl` — Fetch SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider XML, XBRL ratios, red flags, and RAG ch
+- `sickn33-cloud-architect` — Expert cloud architect specializing in AWS/Azure/GCP multi-cloud infrastructure design, advanced IaC
+- `sickn33-cloud-iam-deep` — Cloud IAM red-team attack chain across AWS, Azure, GCP
+- `sickn33-cloud-penetration-testing` — Conduct comprehensive security assessments of cloud infrastructure across Microsoft Azure, Amazon We
+- `sickn33-cloudformation` — Deploy AWS resources with CloudFormation templates. Create stacks, use nested stacks, and implement 
+- `sickn33-cloudformation-best-practices` — CloudFormation template optimization, nested stacks, drift detection, and production-ready patterns.
+- `sickn33-cloudish` — Deploy a Dockerfile, source folder, or existing image to Cloudish as a running container at a live U
+- `sickn33-cmake-install-relocatability-testing` — Verify that a fresh CMake consumer resolves an installed target under a moved prefix, builds indepen
+- `sickn33-cmux` — Control cmux workspaces, panes, surfaces, and agent sessions safely from macOS terminal workflows.
+- `sickn33-cocomem` — Search and read past coding-agent sessions (Claude Code, Codex, Gemini CLI, opencode, Cursor) on thi
+- `sickn33-cohesivity` — Provision headless backend services for AI agents through Cohesivity: hosting, databases, storage, L
+- `sickn33-comfyui-gateway` — REST API gateway for ComfyUI servers. Workflow management, job queuing, webhooks, caching, auth, rat
+- `sickn33-compile-knowledge` — Compile durable, non-obvious findings into an interlinked markdown knowledge store — atomic files, [
+- `sickn33-computer-use-agents` — Build AI agents that interact with computers like humans do - viewing screens, moving cursors, click
+- `sickn33-conductor-revert` — Git-aware undo by logical work unit (track, phase, or task)
+- `sickn33-conductor-setup` — Configure a Rails project to work with Conductor (parallel coding agents)
+- `sickn33-connection-auth-rules` — Build a Connection Auth Rules for a Monte Carlo connection type. Fetches live connector schemas and 
+- `sickn33-constraint-driven-development` — Write the project quality bar as enforced CONSTRAINTS.md so agents stop quietly lowering it: coverag
+- `sickn33-container-scanning` — Scan container images for vulnerabilities using Trivy, Grype, and cloud-native tools.
+- `sickn33-container-security-hardening` — Harden Docker/container images and runtime deployments with secure base images, non-root users, CVE 
+- `sickn33-context-agent` — Agente de contexto para continuidade entre sessoes. Salva resumos, decisoes, tarefas pendentes e per
+- `sickn33-context-compression` — When agent sessions generate millions of tokens of conversation history, compression becomes mandato
+- `sickn33-context-driven-development` — Guide for implementing and maintaining context as a managed artifact alongside code, enabling consis
+- `sickn33-context-engineering` — Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, 
+- `sickn33-context-kit` — Evaluate, adapt, and safely install Context Kit personal context artifacts for Claude Code or adjace
+- `sickn33-context-manager` — Elite AI context engineering specialist mastering dynamic context management, vector databases, know
+- `sickn33-convertkit-automation` — Automate ConvertKit (Kit) tasks via Rube MCP (Composio): manage subscribers, tags, broadcasts, and b
+- `sickn33-convex` — Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, 
+- `sickn33-cost-optimization` — Strategies and patterns for optimizing cloud costs across AWS, Azure, and GCP.
+- `sickn33-court` — Put an idea on trial: a prosecutor and a defense Claude argue, 12 juror sub-agents vote independentl
+- `sickn33-crypto-bd-agent` — Reference patterns (upstream reports, not independently verified here) for building AI agents that a
+- `sickn33-cucumber-skill` — Generates Cucumber BDD tests with Gherkin feature files and step definitions in Java, JavaScript, or
+- `sickn33-curlshot` — Capture web page screenshots, PDFs and scrolling videos, or render HTML/Markdown to images, with the
+- `sickn33-database-admin` — Expert database administrator specializing in modern cloud databases, automation, and reliability en
+- `sickn33-database-backups` — Implement database backup strategies. Configure automated backups, retention, and recovery testing. 
+- `sickn33-database-cloud-optimization-cost-optimize` — You are a cloud cost optimization expert specializing in reducing infrastructure expenses while main
+- `sickn33-database-migration` — Master database schema and data migrations across ORMs (Sequelize, TypeORM, Prisma), including rollb
+- `sickn33-database-migrations-migration-observability` — Migration monitoring, CDC, and observability infrastructure
+- `sickn33-database-security` — Authorized database security assessment across PostgreSQL, MySQL, MSSQL, MongoDB, and Redis: exposur
+- `sickn33-ddd-tactical-patterns` — Apply DDD tactical patterns in code using entities, value objects, aggregates, repositories, and dom
+- `sickn33-debate-review` — Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or local working tree, posted as
+- `sickn33-deja-history` — Search this machine's past AI coding sessions across Claude Code, Codex, Cursor, Gemini CLI and thir
+- `sickn33-deja-reflect` — Run an end-of-session reflection with deja-vu: review recurring command friction and corrections, in
+- `sickn33-delegating-to-agents` — Delegate bounded work to other AI agents while preserving context, ownership, and progress checks.
+- `sickn33-deployment-engineer` — Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced de
+- `sickn33-deployment-procedures` — Production deployment principles and decision-making. Safe deployment workflows, rollback strategies
+- `sickn33-deployment-validation-config-validate` — Validate application configurations with schemas, configuration tests, and checks for security and e
+- `sickn33-deprecation-and-migration` — Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrat
+- `sickn33-derive-tests` — 'What should we test' or a coverage map: derive the coverage map and missing tests from docs and cod
+- `sickn33-dev-session` — Implement a single approved increment on its own branch and report the agreed acceptance checks.
+- `sickn33-dev-to-hashnode` — When the user wants to publish on Dev.to, Hashnode, or other developer blogging platforms. Trigger p
+- `sickn33-devcontainer-setup` — Draft a new devcontainer configuration for Python, Node, Rust or Go projects. Covers editor settings
+- `sickn33-devcontainers-nix` — Create reproducible development environments with Dev Containers, Nix flakes, and Devbox for consist
+- `sickn33-developer-advocacy` — When the user wants to do developer advocacy activities including conference talks, live coding, pod
+- `sickn33-developer-churn` — When the user wants to understand, reduce, or recover from developer churn. Trigger phrases include 
+- `sickn33-developer-listening` — Monitor what developers say about your brand, competitors, and the problems they're solving. Track m
+- `sickn33-developer-onboarding` — Get developers to "Hello World" fast with optimized quickstarts, tutorials, and sample apps.
+- `sickn33-developer-sandbox` — Design and build interactive playgrounds that let developers experience your product without commitm
+- `sickn33-developer-signup-flow` — Design frictionless signup experiences for developers including GitHub OAuth, API key generation, an
+- `sickn33-development` — Comprehensive web, mobile, and backend development workflow bundling frontend, backend, full-stack, 
+- `sickn33-device-frames` — Frame screenshots, recordings, webpages, or live UI in dimensionally plausible phone, tablet, laptop
+- `sickn33-devlog-poster` — Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visu
+- `sickn33-dialectic-citation-guard` — Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hall
+- `sickn33-differential-review` — Security-focused code review for PRs, commits, and diffs.
+- `sickn33-discord-automation` — Automate Discord tasks via Rube MCP (Composio): messages, channels, roles, webhooks, reactions. Alwa
+- `sickn33-discord-bot-architect` — Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pyc
+- `sickn33-dispatch` — Delegate tasks to OpenAI Codex CLI and Google Antigravity CLI from Claude Code with topic-aware sess
+- `sickn33-dispatching-parallel-agents` — Use when facing 2+ independent tasks that can be worked on without shared state or sequential depend
+- `sickn33-distribute-skill-to-all-agents` — Distribute a skill across configured agent skill folders while respecting local symlink layouts.
+- `sickn33-ditto` — Use when a user asks to mine or update a private, evidence-backed work profile from local Claude Cod
+- `sickn33-dns-management` — Configure DNS zones and records. Manage Route53, Cloud DNS, and self-hosted DNS. Use when setting up
+- `sickn33-doomsday-escrow` — Verify cryptographic Proof-of-Escrow collateral (L1 UTXO outpoint proofs and Base Mainnet wDOOM sett
+- `sickn33-dopamine-talk` — Cut file-path recaps, trailing hedging disclaimers, boilerplate padding, and unasked critic-gates fr
+- `sickn33-dos-verify-done-claims` — Before accepting an agent's 'done / shipped / fixed' claim, verify it against ground truth (git ance
+- `sickn33-doubt-driven-development` — Subjects every non-trivial decision to a fresh-context adversarial review before it stands.
+- `sickn33-dropthehassle-publish` — Publish a finished static site to a free HTTPS link with DropTheHassle: build it if needed, deploy, 
+- `sickn33-dwarf-expert` — Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard
+- `sickn33-eas-app-stores` — Prepare Expo or React Native builds for App Store or Google Play distribution, including signing and
+- `sickn33-eas-hosting` — Deploy an Expo web export and API routes to EAS Hosting and distinguish preview deployments from pro
+- `sickn33-eas-simulator` — Run and interact with a remote iOS simulator or Android emulator on EAS infrastructure when local de
+- `sickn33-ebitengine-game` — Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-
+- `sickn33-ebpf-observability` — Use eBPF for deep kernel-level observability — trace syscalls, network flows, and application behavi
+- `sickn33-edgrapi` — Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAs
+- `sickn33-effect-smol-ci-maintenance` — Review or update Effect GitHub Actions with a job-by-job trigger, revision, permission and artifact 
+- `sickn33-effect-smol-effect-development` — Implement or review Effect integrations using targeted repository API guidance and version-matched r
+- `sickn33-effect-smol-migration-guidance` — Keep Effect v3-to-v4 migration annotations and generated guidance aligned with verified public API r
+- `sickn33-effect-smol-package-development` — Create or move an Effect workspace package while checking registration, exports, generated barrels a
+- `sickn33-effect-smol-performance-analysis` — Compare Effect runtime performance or TypeScript checker cost with matched fixtures and repeatable m
+- `sickn33-effect-smol-test-development` — Add focused Vitest and Tstyche coverage for Effect runtime behavior and public type inference.
+- `sickn33-effective-agent-skills` — Author and review high-quality agent skills with triggers, progressive disclosure, and safety notes.
+- `sickn33-electron-development` — Master Electron desktop app development with secure IPC, contextIsolation, preload scripts, multi-pr
+- `sickn33-elf-runpath-dependency-resolution-testing` — Check saved ELF DT_NEEDED and DT_RUNPATH evidence for a glibc fixture whose direct shared dependency
+- `sickn33-elk-stack` — Deploy and manage the ELK Stack (Elasticsearch, Logstash, Kibana) for log aggregation and analysis.
+- `sickn33-environment-setup-guide` — Guide developers through setting up development environments with proper tools, dependencies, and co
+- `sickn33-environments` — Adding a variable or secret, 'set up production', a domain or a provider token, 'which database is t
+- `sickn33-error-detective` — Search logs and codebases for error patterns, stack traces, and anomalies. Correlates errors across 
+- `sickn33-ethical-hacking-methodology` — Master the complete penetration testing lifecycle from reconnaissance through reporting. This skill 
+- `sickn33-etsy-search-listings` — Fetch live Etsy search listing rows for a keyword, market phrase, or category via Apify Actor public
+- `sickn33-evaluation` — Build evaluation frameworks for agent systems. Use when testing agent performance systematically, va
+- `sickn33-evolution` — This skill provides a reviewable workflow for maintaining makepad-skills during development. It does
+- `sickn33-face-search` — Find every photo a person appears in from one selfie with the SightRadar face search API. Use to ind
+- `sickn33-falsify` — The scientific thinking protocol for AI agents. Use when facing complex, ambiguous, or high-stakes q
+- `sickn33-file-path-traversal` — Identify and exploit file path traversal (directory traversal) vulnerabilities that allow attackers 
+- `sickn33-file-uploads` — Expert at handling file uploads and cloud storage. Covers S3, Cloudflare R2, presigned URLs, multipa
+- `sickn33-file-write-crash-testing` — Test whether an interrupted state-file update leaves readable old or new data. Reproduce truncation 
+- `sickn33-find-animation-opportunities` — Propose purposeful motion opportunities from a read-only codebase review, with evidence and explicit
+- `sickn33-find-bugs` — Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked
+- `sickn33-firebase` — Firebase gives you a complete backend in minutes - auth, database, storage, functions, hosting. But 
+- `sickn33-firebase-app-platform` — Build and operate apps on Firebase using Auth, Firestore, Cloud Functions, and Hosting. Use when bui
+- `sickn33-firewall-config` — Configure iptables, nftables, and cloud firewalls. Implement network segmentation and traffic filter
+- `sickn33-floo` — Deploy and manage production web apps on Floo through its remote MCP server: hosting, Postgres, auth
+- `sickn33-folder-specific-cld-and-agents-md` — Create folder-scoped CLAUDE.md and AGENTS.md guidance for future agents working in that area.
+- `sickn33-fp-errors` — Stop throwing everywhere - handle errors as values using Either and TaskEither for cleaner, more pre
+- `sickn33-full-output-enforcement` — Use when a task requires exhaustive unabridged output, complete files, or strict prevention of place
+- `sickn33-game-development` — Game development orchestrator. Routes by platform, dimension, and engine fit (web 2D/3D, hybrid DOM+
+- `sickn33-gamedev-router` — Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, E
+- `sickn33-gemini-agents` — 'Ask Gemini', 'have Gemini build or review this': Google's Antigravity CLI as a partner. It may brea
+- `sickn33-geo-llmstxt` — Analyzes and generates llms.txt files -- a proposed convention for helping AI systems understand web
+- `sickn33-geoffrey-hinton` — Agente que simula Geoffrey Hinton — Godfather of Deep Learning, Prêmio Turing 2018, coautor do traba
+- `sickn33-gh-attach` — Upload and download GitHub user-attachments (screenshots, PDFs, zips, videos) from the terminal; use
+- `sickn33-gh-image` — Upload local images to GitHub and get canonical user-attachments embed URLs; use when asked to attac
+- `sickn33-gha-security-review` — Review GitHub Actions workflows for exploitable vulnerabilities with concrete attack paths and harml
+- `sickn33-ghidra-reverse` — Free/open reverse engineering with Ghidra (headless or GUI): decompilation, cross-references, script
+- `sickn33-ghost-record` — Record a React component interaction as a replayable Ghost Cursor demo. Use only when the user expli
+- `sickn33-givagent` — Query live official error dictionaries, package supply-chain safety (OSV CVEs and OpenSSF Scorecard)
+- `sickn33-global-chat-agent-discovery` — Discover and compare MCP servers and AI agents using Global Chat's cross-protocol directory and MCP 
+- `sickn33-gmail-automation` — Lightweight Gmail integration with standalone OAuth authentication. No MCP server required.
+- `sickn33-go-concurrency-patterns` — Master Go concurrency with goroutines, channels, sync primitives, and context. Use when building con
+- `sickn33-go-rod-master` — Comprehensive guide for browser automation and web scraping with go-rod (Chrome DevTools Protocol) i
+- `sickn33-goal-loop` — Draft and explain persistent goal-loop prompts for long-running agent work with clear stop condition
+- `sickn33-gridpin-offline-geocoding` — Geocode or reverse-geocode addresses locally with the gridpin CLI: no API key, addresses stay on the
+- `sickn33-grok-agents` — 'Ask Grok', 'have Grok build or review this': drive the Grok CLI headless from another agent as a pe
+- `sickn33-guardrail-hooks` — An agent keeps breaking a rule ('it did it again', 'make this impossible', 'add a hook', 'my hook di
+- `sickn33-hardware-security` — Authorized hardware and embedded interface security research: UART/JTAG discovery, debug-pad triage,
+- `sickn33-healthcare-job-search` — Find open US healthcare jobs (nursing, CNA, allied health, therapy, imaging, pharmacy, physicians) a
+- `sickn33-helpdesk-automation` — Automate HelpDesk tasks via Rube MCP (Composio): list tickets, manage views, use canned responses, a
+- `sickn33-hermes-blind` — Recover the original user request from a selected local Claude Code or Codex session log using Herme
+- `sickn33-hls-webvtt-timestamp-mapping-testing` — Map saved WebVTT cue starts and ends to expected 90 kHz MPEG-TS ticks with the RFC 8216 default and 
+- `sickn33-hono` — Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Nod
+- `sickn33-hosted-agents` — Build background agents in sandboxed environments. Use for hosted coding agents, sandboxed VMs, Moda
+- `sickn33-http-304-cache-freshening-testing` — Verify which eligible stored responses receive a 304 Cache-Control update while retaining their capt
+- `sickn33-http-precondition-order-testing` — Check RFC 9110 precondition order for controlled GET, HEAD, and PATCH cases, including stale writes 
+- `sickn33-http-range-response-testing` — Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, 
+- `sickn33-http-vary-variant-selection-testing` — Check saved requests and a stored response's Vary fields for incorrect variant matching, including a
+- `sickn33-hugging-face-model-trainer` — Train or fine-tune language and vision models using TRL (Transformer Reinforcement Learning) or Unsl
+- `sickn33-hugging-face-papers` — Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadat
+- `sickn33-hunt-cloud-misconfig` — Hunt cloud / infrastructure misconfigurations.
+- `sickn33-hunt-source-leak` — Hunt source code and build artifact leakage
+- `sickn33-hybrid-cloud-architect` — Expert hybrid cloud architect specializing in complex multi-cloud solutions across AWS/Azure/GCP and
+- `sickn33-hybrid-cloud-networking` — Configure secure, high-performance connectivity between on-premises and cloud environments using VPN
+- `sickn33-hyperexecute-skill` — Operates HyperExecute end-to-end for TestMu AI/LambdaTest cloud test execution: analyze projects, cr
+- `sickn33-ida-reverse` — Reverse engineer binaries with IDA Pro: decompilation, disassembly, data-flow tracking, cross-refere
+- `sickn33-idea-evaluator` — Evaluates an idea by hosting a multi-turn debate between a Pro and Con agent, delivering a final ver
+- `sickn33-idea-refine` — Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinki
+- `sickn33-idor-testing` — Provide systematic methodologies for identifying and exploiting Insecure Direct Object Reference (ID
+- `sickn33-ilya-sutskever` — Agente que simula Ilya Sutskever — co-fundador da OpenAI, ex-Chief Scientist, fundador da SSI. Use q
+- `sickn33-ime-composition-form-testing` — Replay scoped browser composition and Enter events to catch early submission, duplicate submission, 
+- `sickn33-incident-response` — Plan response to a suspected security incident. Triage scope, preserve evidence and coordinate conta
+- `sickn33-input-systems` — Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered
+- `sickn33-instructree` — Map, explain, and lint repository-scoped coding-agent instructions before changing code.
+- `sickn33-iskillz` — Turn API docs (markdown, e.g. a mkdocs site, from a git repo or a local folder) into an installable 
+- `sickn33-issues` — Interact with GitHub issues - create, list, and view issues.
+- `sickn33-junit-5-skill` — Generates production-grade JUnit 5 unit and integration tests in Java. Covers assertions, parameteri
+- `sickn33-k6-load-testing` — Comprehensive k6 load testing skill for API, browser, and scalability testing. Write realistic load 
+- `sickn33-keepmacawake` — Keep a MacBook with Apple silicon awake with the lid closed during a long agent task, with the keepm
+- `sickn33-kernel-prompt` — Use when composing or improving an LLM prompt or agent instruction. Asks one round of questions, the
+- `sickn33-krexa` — Turn a trading idea, post or video into fixed rules, backtest and paper-trade them, and request a us
+- `sickn33-kustomize` — Customize Kubernetes manifests without templating using Kustomize.
+- `sickn33-lambdatest-agent-skills` — Production-grade test automation skills for 46 frameworks across E2E, unit, mobile, BDD, visual, and
+- `sickn33-langfuse` — Expert in Langfuse - the open-source LLM observability platform. Covers tracing, prompt management, 
+- `sickn33-legacy-modernizer` — Refactor legacy codebases, migrate outdated frameworks, and implement gradual modernization. Handles
+- `sickn33-linkerd-patterns` — Production patterns for Linkerd service mesh - the lightweight, security-first service mesh for Kube
+- `sickn33-llmops-platform-engineering` — Build production LLMOps platforms with CI/CD, model promotion workflows, evaluation gates, rollback,
+- `sickn33-logic-diff` — Compare two code versions for semantic equivalence via semi-formal tracing of both versions side-by-
+- `sickn33-logic-lens` — AI-powered Claude Code skill that performs deep code review using formal logic and reasoning framewo
+- `sickn33-looot` — Search, price and run 2,500+ data API endpoints (work emails, company search, SERP, web pages) from 
+- `sickn33-lovable-cleanup` — Audits and strips Lovable scaffolding from Vite + React projects — removes lovable-tagger, swaps pla
+- `sickn33-love2d-core` — Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp 
+- `sickn33-lower-thirds` — Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminde
+- `sickn33-lumify-odds` — Lumify's hosted sports MCP/REST API for sportsbook odds, line-movement history, public betting split
+- `sickn33-lusor-phone` — Pick the right Lusor MCP tool to read app data from, run agent tasks on, or tap and type on the user
+- `sickn33-macos-reverse` — Authorized macOS and Mach-O reverse engineering: codesign inspection, Objective-C/Swift recovery, en
+- `sickn33-mailtrap-testing-with-sandbox` — Capture outbound email in Mailtrap Email Sandbox for development, staging, CI, HTML inspection, spam
+- `sickn33-manage-skills` — Discover, list, create, edit, toggle, copy, move, and delete AI agent skills across 11 tools (Cursor
+- `sickn33-manifest` — Install and configure the Manifest observability plugin for your agents. Use when setting up telemet
+- `sickn33-markstream-custom-components` — Override Markstream node renderers and add trusted custom tags across Vue, React, Svelte, and Angula
+- `sickn33-markstream-install` — Install and configure Markstream streaming Markdown renderers for Vue, React, Svelte, Angular, Nuxt,
+- `sickn33-markstream-vue2` — Integrate markstream-vue2 into Vue 2.6 or 2.7 with correct Composition API decisions, CSS, streaming
+- `sickn33-markstream-vue2-vite` — Integrate markstream-vue2 into Vue 2 plus Vite with bundled worker imports, CSS ordering, Compositio
+- `sickn33-matematico-tao` — Analyze code complexity, dependency graphs, concurrency and invariants using explicit mathematical a
+- `sickn33-mcpmails-physical` — Quote USPS routes, verify addresses, proof designs, and mail physical postcards, letters, Certified 
+- `sickn33-mdm-device-management` — Manage and secure company devices with MDM solutions
+- `sickn33-meteora-dlmm-pool-screening` — Screen and rank Meteora DLMM pools for LP quality using public Meteora APIs (fee/TVL, bin step, orga
+- `sickn33-minecraft-bukkit-pro` — Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs.
+- `sickn33-mirrord` — Run a local process inside a live Kubernetes cluster's network, env and traffic with mirrord, so cha
+- `sickn33-mlops-engineer` — Build comprehensive ML pipelines, experiment tracking, and model registries with MLflow, Kubeflow, a
+- `sickn33-mobile-developer` — Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cros
+- `sickn33-mobile-friendly-test` — Mobile-Friendly Test. Use when working with accessible page or supplied screenshots and HTML.
+- `sickn33-mobile-reverse` — Authorized Android/iOS application reverse engineering and security testing: APK/IPA analysis, runti
+- `sickn33-mobile-security-coder` — Expert in secure mobile coding practices specializing in input validation, WebView security, and mob
+- `sickn33-mobilebox-cloud-phones` — Drive a Mobilebox cloud Android phone or iOS simulator over MCP or REST: create it, read the screen,
+- `sickn33-model-registry-governance` — Establish model registry standards, governance controls, metadata schemas, approvals, and lifecycle 
+- `sickn33-model-supply-chain-security` — Secure the AI model supply chain with artifact signing, provenance attestation, SBOM workflows, depe
+- `sickn33-modellix` — Integrate the Modellix API/CLI for async AI image, video, and speech generation or transcription (mo
+- `sickn33-monopoly` — MONOPOLY is a Senior System Design Engineer skill for architecting, reviewing, and scaling systems. 
+- `sickn33-monte-carlo-monitor-creation` — Guides creation of Monte Carlo monitors via MCP tools, producing monitors-as-code YAML for CI/CD dep
+- `sickn33-monte-carlo-remediation` — Investigate and remediate data quality alerts using Monte Carlo MCP tools. Runs root cause analysis,
+- `sickn33-monte-carlo-storage-cost-analysis` — Analyze a warehouse for stale, unused, or redundant tables via the analyze_storage_costs MCP tool. C
+- `sickn33-movie-coupon` — Fetch movie ticket coupons from platforms like Taopiaopiao and Maoyan. Returns coupon links and QR c
+- `sickn33-moyu` — Anti-over-engineering guardrail that activates when an AI coding agent expands scope, adds abstracti
+- `sickn33-mqtt5-session-recovery-testing` — Compare one saved MQTT 5 CONNACK with known pre-reconnect session state and expected project fixture
+- `sickn33-muapi-media` — Generate images and videos with MuAPI's schema-driven asynchronous media API while protecting keys, 
+- `sickn33-multi-agent-architect` — Design and optimize production-grade multi-agent systems with LangGraph, LangChain, and DeepAgents f
+- `sickn33-multi-agent-brainstorming` — Simulate a structured peer-review process using multiple specialized agents to validate designs, sur
+- `sickn33-multi-agent-patterns` — This skill should be used when the user asks to "design multi-agent system", "implement supervisor p
+- `sickn33-multi-agent-task-orchestrator` — Route tasks to specialized AI agents with anti-duplication, quality gates, and 30-minute heartbeat m
+- `sickn33-multi-cloud-architecture` — Decision framework and patterns for architecting applications across AWS, Azure, and GCP.
+- `sickn33-multi-platform-apps-multi-platform` — Build and deploy the same feature consistently across web, mobile, and desktop platforms using API-f
+- `sickn33-n8n-agents` — Design n8n AI agents, chains, classifiers, extractors, tool calling, memory, RAG, structured output,
+- `sickn33-n8n-subworkflows` — Build reusable n8n sub-workflows with typed inputs, all-vs-each execution, discoverable naming, and 
+- `sickn33-neon-ai-gateway` — One API and one credential for frontier and open-source LLMs, built into your Neon branch and powere
+- `sickn33-neon-functions` — Long-running, serverless Node.js HTTP functions deployed onto your Neon branch, with DATABASE_URL in
+- `sickn33-netapi` — Check domains and IPs against a free compromised feed, find newly registered lookalike domains, and 
+- `sickn33-network-101` — Configure and test common network services (HTTP, HTTPS, SNMP, SMB) for penetration testing lab envi
+- `sickn33-network-engineer` — Expert network engineer specializing in modern cloud networking, security architectures, and perform
+- `sickn33-networkx` — NetworkX is a Python package for creating, manipulating, and analyzing complex networks and graphs.
+- `sickn33-new-relic` — Configure New Relic observability platform for infrastructure and application monitoring.
+- `sickn33-nia-teams-agent-bridge` — Connect local coding agents (Claude Code, Codex, WorkBuddy, Doubao, Antigravity, Droid, Pi, DSH) to 
+- `sickn33-not-a-vibe-coder` — Turns vague prompts into 8 structured planning files for brand new projects. DO NOT use on existing 
+- `sickn33-notion-automation` — Automate Notion tasks via Rube MCP (Composio): pages, databases, blocks, comments, users. Always sea
+- `sickn33-observability-cloud-planning` — Build a cloud, SLO, and incident-readiness register after intake. Use when an SME needs monitoring s
+- `sickn33-observability-engineer` — Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observabil
+- `sickn33-odoo-automated-tests` — Write and run Odoo automated tests using TransactionCase, HttpCase, and browser tour tests. Covers t
+- `sickn33-odoo-migration-helper` — Step-by-step guide for migrating Odoo custom modules between versions (v14→v15→v16→v17). Covers API 
+- `sickn33-odoo-module-developer` — Expert guide for creating custom Odoo modules. Covers __manifest__.py, model inheritance, ORM patter
+- `sickn33-odoo-security-rules` — Expert in Odoo access control: ir.model.access.csv, record rules (ir.rule), groups, and multi-compan
+- `sickn33-odw` — Dynamic multi-agent workflows — plan first, then orchestrate parallel agents with adversarial verifi
+- `sickn33-ollama-stack` — Run local LLM workloads with Ollama, Open WebUI, and GPU-aware tuning for private development enviro
+- `sickn33-ontoly-software-graph` — Use Ontoly's deterministic Software Graph, MCP server, and agent skills for architecture review, req
+- `sickn33-open-dynamic-workflows` — Plan, orchestrate, and adversarially verify parallel AI coding agents with a dynamic multi-agent wor
+- `sickn33-openclaw-deployment-hardening` — Secure OpenClaw deployments with preflight hardening checks, CI/CD guardrails, container runtime res
+- `sickn33-openclaw-local-mac-mini` — Set up OpenClaw locally and run it reliably on a Mac mini for private, always-on local agent workflo
+- `sickn33-openclaw-security-hardening` — Harden OpenClaw self-hosted environments with baseline host controls, auth tightening, secret handli
+- `sickn33-openshift` — Manage Red Hat OpenShift clusters and deployments.
+- `sickn33-optim-agent` — Guide agent-driven parameter optimization for configurable systems with measurable objectives. Use f
+- `sickn33-orchestrate` — Coordinate focused subagents on substantial work, keep their ownership non-overlapping, and integrat
+- `sickn33-os-scripting` — Operating system and shell scripting troubleshooting workflow for Linux, macOS, and Windows. Covers 
+- `sickn33-pagerduty-automation` — Automate PagerDuty tasks via Rube MCP (Composio): manage incidents, services, schedules, escalation 
+- `sickn33-parallel-agents` — Multi-agent orchestration patterns. Use when multiple independent tasks can run with different domai
+- `sickn33-parcel-coupon` — Call parcel/courier coupon API to fetch one-stop logistics service coupons, including smart shipping
+- `sickn33-penetration-testing` — Perform basic penetration testing and security assessments.
+- `sickn33-performance-engineer` — Diagnose performance bottlenecks using profiling, traces, load tests, and observability; verify late
+- `sickn33-performance-optimizer` — Identifies and fixes performance bottlenecks in code, databases, and APIs. Measures before and after
+- `sickn33-performance-testing-review-ai-review` — Review performance-sensitive code changes with reproducible baselines, workload metrics, static anal
+- `sickn33-performance-testing-review-multi-agent-review` — Compatibility alias of error-debugging-multi-agent-review. Review a code diff from multiple perspect
+- `sickn33-perq` — Find verified free AI credits, free tiers, startup programs and student perks for AI APIs, GPUs and 
+- `sickn33-phaser-core` — Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader
+- `sickn33-pi-custom-model` — Register custom Pi Agent model slugs so saved OpenRouter variants resolve correctly.
+- `sickn33-pi-web-search` — Give Pi Agents a safe web-search and fetch workflow using the installed pi-web-access package.
+- `sickn33-pinnfeed-pinnacle-odds` — Read Pinnacle prematch and live odds, no-vig fair prices, price drops and closing lines through the 
+- `sickn33-pipecat-friday-agent` — Build a low-latency, Iron Man-inspired tactical voice assistant (F.R.I.D.A.Y.) using Pipecat, Gemini
+- `sickn33-pixijs-rendering` — Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Containe
+- `sickn33-pkg-config-static-link-closure-testing` — Check emitted public and static library flags and verify a separate consumer links against a package
+- `sickn33-platform-engineering` — Build internal developer platforms (IDPs) with self-service infrastructure, golden paths, and develo
+- `sickn33-polis-protocol-a-self-optimizing-city-of-agents` — Polis Protocol: A Self-Optimizing City of Agents
+- `sickn33-ponder` — Run coverage-gated multi-pass code, architecture, security, UI, or product reviews where every file 
+- `sickn33-postman-collection-generator` — Generate complete, import-ready Postman Collection v2.1 JSON files from natural language API descrip
+- `sickn33-power-user-cultivation` — When the user wants to identify and nurture developer advocates, build champion programs, or turn ac
+- `sickn33-procedural-gen` — Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon la
+- `sickn33-product-engineering-retro` — Build a session's learnings into the setup: its friction, what went wrong and why, then an improved 
+- `sickn33-progressive-estimation` — Estimate AI-assisted and hybrid human+agent development work with explicit PERT assumptions and cali
+- `sickn33-project-development` — This skill covers the principles for identifying tasks suited to LLM processing, designing effective
+- `sickn33-prompt-engineer` — Transforms user prompts into optimized prompts using frameworks (RTF, RISEN, Chain of Thought, RODES
+- `sickn33-prompt-engineering` — Expert guide on prompt engineering patterns, best practices, and optimization techniques. Use when u
+- `sickn33-prompt-engineering-patterns` — Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controll
+- `sickn33-prompt-library` — A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://gi
+- `sickn33-pronounce-word` — Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation di
+- `sickn33-property-based-testing` — Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invaria
+- `sickn33-protocol-reverse` — Authorized reverse engineering of custom binary protocols, Protobuf/gRPC schemas, WebSocket frames, 
+- `sickn33-protocol-reverse-engineering` — Comprehensive techniques for capturing, analyzing, and documenting network protocols for security re
+- `sickn33-pubmed-database` — Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, 
+- `sickn33-pwn-chain` — Go from reverse engineering to a working exploit: stack/heap/kernel pwn workflows with pwntools, lib
+- `sickn33-pypict-skill` — Pairwise test generation
+- `sickn33-qiskit` — Build and transpile Qiskit circuits, test local simulators and prepare authorized hardware workloads
+- `sickn33-qrx` — Make branded, print-ready art QR codes to validate before use with QRX (qrx.codes). Use when a link 
+- `sickn33-quit-sponsor` — Helps an AI agent provide non-judgmental, evidence-informed quit-smoking support with user-consented
+- `sickn33-recon-scope-triage` — Triage ASM/recon output for ownership before testing
+- `sickn33-redirect-301-generator` — 301 Redirect Generator. Use when working with source-to-destination mapping and deployment platform.
+- `sickn33-reel-stick-figure` — Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic.
+- `sickn33-remotion-best-practices` — Best practices for Remotion - Video creation in React
+- `sickn33-render-automation` — Automate Render tasks via Rube MCP (Composio): services, deployments, projects. Always search tools 
+- `sickn33-repo-maintainer` — Audit and repair repository hygiene across artifacts, dependencies, CI, docs, Git state, and code-qu
+- `sickn33-restosignals` — Find US restaurants and bars before they open, as scored leads fused from liquor-license, food-permi
+- `sickn33-reverse-engineer` — Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software an
+- `sickn33-reverse-engineer-anything` — Use REA to investigate shipped apps, binaries, packages, and runtimes; trace features with evidence,
+- `sickn33-reverse-engineering` — General reverse-engineering methodology for compiled, obfuscated, packed, or virtualized targets: GD
+- `sickn33-review-and-simplify-changes` — Review a git diff or explicit file scope for reuse, code quality, efficiency, clarity, and standards
+- `sickn33-review-animations` — Review motion code against a craft, performance, accessibility, and interaction-quality standard wit
+- `sickn33-review-multi-agent-orchestration` — Use when a supervisor, swarm, graph, planner-worker system, or parallel agent workflow needs review 
+- `sickn33-review-swarm` — Parallel read-only multi-agent review of a current git diff or explicit file scope to find behaviora
+- `sickn33-robot-framework-skill` — Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, Requ
+- `sickn33-robots-txt-validator` — Robots.txt Validator. Use when working with robots.txt text, crawler and URLs to test.
+- `sickn33-run-deep-swe` — Run reproducible DeepSWE coding-agent benchmark evaluations through OpenRouter and mini-swe-agent.
+- `sickn33-saas-multi-tenant` — Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries,
+- `sickn33-saas-security-posture` — Audit and harden your SaaS tool stack
+- `sickn33-safari-extension-expert` — Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS an
+- `sickn33-salesforce-development` — Expert patterns for Salesforce platform development including Lightning Web Components (LWC), Apex t
+- `sickn33-save-systems` — Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atom
+- `sickn33-scanning-tools` — Master essential security scanning tools for network discovery, vulnerability assessment, web applic
+- `sickn33-screen-reader-testing` — Test web forms and announcements with screen readers, including VoiceOver on Safari. Check navigatio
+- `sickn33-security-and-hardening` — Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or
+- `sickn33-security-arsenal` — Security payloads, bypass tables, wordlists, gf pattern names, always-rejected bug list, and conditi
+- `sickn33-security-audit` — Comprehensive security auditing workflow covering web application testing, API security, penetration
+- `sickn33-security-audit-static` — Only when a security audit is asked for (ship-check asks by name; a release proposes one, never runs
+- `sickn33-security-auditor` — Expert security auditor specializing in DevSecOps, comprehensive cybersecurity, and compliance frame
+- `sickn33-security-automation` — Automate security workflows and remediation. Build security pipelines, automate compliance checks, a
+- `sickn33-security-bluebook-builder` — Build a minimal but real security policy for sensitive apps. The output is a single, coherent Blue B
+- `sickn33-security-scanning-security-dependencies` — You are a security expert specializing in dependency vulnerability analysis, SBOM generation, and su
+- `sickn33-security-scanning-security-hardening` — Coordinate multi-layer security scanning and hardening across application, infrastructure, and compl
+- `sickn33-selenium-skill` — Generates production-grade Selenium WebDriver automation scripts and tests in Java, Python, JavaScri
+- `sickn33-semgrep-rule-creator` — Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns
+- `sickn33-sendblue-notify` — Text the user's phone when a long-running task, agent turn, or scheduled job finishes — via @sendblu
+- `sickn33-service-mesh-observability` — Complete guide to observability patterns for Istio, Linkerd, and service mesh deployments.
+- `sickn33-session-reels` — Turn selected local Claude Code sessions into a private swipeable reel feed with reviewed MP4 export
+- `sickn33-sfxmint` — Find and add free CC0 sound effects to an app, game or video by event, set or description over a key
+- `sickn33-shacl-core-validation-regression-testing` — Run pinned offline SHACL Core fixtures and assert exact focus nodes, paths and constraint components
+- `sickn33-shapers-x402` — Discover and verify engineers and scientists from public work (GitHub PRs, ORCID papers, patents, SB
+- `sickn33-sharp-coder` — Two-layer performance skill combining disciplined THINK layer (surgical edits, simplicity) and terse
+- `sickn33-sharp-edges` — Review misuse-prone security APIs, configuration defaults, cryptographic interfaces and authenticati
+- `sickn33-shellcheck-configuration` — Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting
+- `sickn33-shipvela-publish` — Publish an explicitly selected website through the user's connected Shipvela MCP account, track the 
+- `sickn33-shodan-reconnaissance` — Provide systematic methodologies for leveraging Shodan as a reconnaissance tool during penetration t
+- `sickn33-shopify-apps` — Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with Ap
+- `sickn33-shopify-development` — Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid.
+- `sickn33-shopify-firebase-app` — Scaffold, extend and deploy Shopify embedded apps on Firebase with Nitrogen. Use for a Shopify app o
+- `sickn33-since-cutoff` — Find which APIs of a project's pinned Python dependencies changed after the model's training cutoff,
+- `sickn33-skill-check` — Validate Claude Code skills against the agentskills specification. Catches structural, semantic, and
+- `sickn33-skill-creator-ms` — Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Found
+- `sickn33-skill-developer` — Design Claude Code skills and troubleshoot trigger rules for a custom hook system. Includes prompt a
+- `sickn33-skill-improver` — Iteratively improve a Claude Code skill using the skill-reviewer agent until it meets quality standa
+- `sickn33-skill-issue` — Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which
+- `sickn33-skill-optimizer` — Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static anal
+- `sickn33-skill-scanner` — Scan agent skills for security issues before adoption. Detects prompt injection, malicious code, exc
+- `sickn33-skill-security-audit` — Audit an Agent Skill, MCP server, connector, or desktop extension before installation by tracing cod
+- `sickn33-slack-bot-builder` — Build Slack apps using the Bolt framework across Python, JavaScript, and Java. Covers Block Kit for 
+- `sickn33-smartui-skill` — Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud
+- `sickn33-smtp-penetration-testing` — Conduct comprehensive security assessments of SMTP (Simple Mail Transfer Protocol) servers to identi
+- `sickn33-software-architecture` — Guide for quality focused software architecture. This skill should be used when users want to write 
+- `sickn33-solidity-security` — Master smart contract security best practices, vulnerability prevention, and secure Solidity develop
+- `sickn33-solidping` — Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read result
+- `sickn33-soundtrack` — Use for soundtrack requests such as “add music to the animation”, “make the music in code”.
+- `sickn33-soundza` — Find, audition and add free sound effects, ambience or music to a game, video or app with Soundza, o
+- `sickn33-source-driven-development` — Grounds every implementation decision in official documentation. Use when you want authoritative, so
+- `sickn33-square-automation` — Automate Square tasks via Rube MCP (Composio): payments, orders, invoices, locations. Always search 
+- `sickn33-sse-reconnect-replay-testing` — Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor e
+- `sickn33-ssh-penetration-testing` — Conduct comprehensive SSH security assessments including enumeration, credential attacks, vulnerabil
+- `sickn33-sshepherd` — Zero-knowledge SSH ops CLI — server health checks, docker/systemd control, log tailing, Postgres int
+- `sickn33-stitch-loop` — Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop patt
+- `sickn33-stripe-supabase-billing-guard` — Review and harden Stripe webhooks, Postgres/Supabase billing migrations, RLS, SECURITY DEFINER RPCs,
+- `sickn33-supercov` — Measure line, branch and MC/DC coverage of a project's existing tests with the supercov CLI, then wr
+- `sickn33-supply-chain-security` — Software supply-chain security assessment: SBOM generation, SCA scanning, CI/CD pipeline review, con
+- `sickn33-sveltekit` — Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and for
+- `sickn33-sybil-local-studio-test-t3-app` — Verify a T3 Code web or desktop flow through its Browser panel against isolated checkout state.
+- `sickn33-sybil-local-studio-test-t3-mobile` — Verify the native T3 Code client through its Device panel, an isolated backend and the returned targ
+- `sickn33-sympy` — SymPy is a Python library for symbolic mathematics that enables exact computation using mathematical
+- `sickn33-sync-lipsync` — Lip-sync an existing video of a real person to new audio or a typed script with sync. labs through i
+- `sickn33-taasky` — Negotiate terms with another person or their agent through the hosted Taasky MCP server: meeting tim
+- `sickn33-takeout-coupon` — Call takeout coupon API to fetch hidden coupon lists, red packets and aggregated redemption pages fo
+- `sickn33-task-archive` — Persist task plans, decisions, and verification evidence to .agent-archive/ at milestones so multi-s
+- `sickn33-task-intelligence` — Protocolo de Inteligência Pré-Tarefa — planeja a tarefa e consulta apenas agentes disponíveis, relev
+- `sickn33-taskade-automation` — Automate Taskade projects, tasks, AI agents, automations and Taskade Genesis apps through the offici
+- `sickn33-tauri-development` — Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope wi
+- `sickn33-technical-tutorials` — When the user wants to create step-by-step technical tutorials, quickstarts, or code walkthroughs. T
+- `sickn33-telegram` — Integracao completa com Telegram Bot API. Setup com BotFather, mensagens, webhooks, inline keyboards
+- `sickn33-telegram-mini-app` — Expert in building Telegram Mini Apps (TWA) - web apps that run inside Telegram with native-like exp
+- `sickn33-test-automator` — Master AI-powered test automation with modern frameworks, self-healing tests, and comprehensive qual
+- `sickn33-test-driven-development` — Use a failing behavioral test to guide a feature or bug fix, then implement and refactor with releva
+- `sickn33-test-fixing` — Systematically identify and fix all failing tests using smart grouping strategies. Use when explicit
+- `sickn33-test-framework-migration-skill` — Migrates and converts test automation scripts between Selenium, Playwright, Puppeteer, and Cypress.
+- `sickn33-test-guard` — Review generated or changed test code against universal testing rules before it ships or is presente
+- `sickn33-testimonial-video` — Use for testimonial video requests such as “make an animated testimonial”, “create a quote video”.
+- `sickn33-testing-patterns` — Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing uni
+- `sickn33-testing-qa` — Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, brows
+- `sickn33-testng-skill` — Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configurat
+- `sickn33-textme` — Text Claude from your phone — set up the njerschow/textme daemon so inbound iMessages drive a Claude
+- `sickn33-the-honoured-one` — Forces the AI to fully load context and read relevant files before performing complex, multi-file ta
+- `sickn33-thick-client` — Authorized security testing of desktop thick clients: local storage, update channels, IPC, traffic i
+- `sickn33-tivrin-job-search` — Search live direct-employer roles and stated-pay benchmarks through Tivrin's public MCP server, then
+- `sickn33-tokenleak` — Token-lean rules for coding agents: cut the context re-sent on every later call (big reads, noisy lo
+- `sickn33-trip-coupon` — Call trip/travel coupon API to fetch travel coupons including DiDi ride-hailing gift packages and ho
+- `sickn33-trtc-ai-realtime-interpreter` — Build real-time AI interpretation powered by Tencent Cloud TRTC Conversational AI (voice-first).
+- `sickn33-trtc-ai-service` — Build AI customer service powered by Tencent Cloud TRTC Conversational AI (voice-first).
+- `sickn33-trtc-push` — Integrate and troubleshoot TIMPush (Tencent Cloud IM Push) on Android, iOS, Flutter, uni-app, Harmon
+- `sickn33-tus-upload-offset-recovery-testing` — Replay saved tus 1.0.0 HEAD and PATCH evidence to verify offset readback, accepted chunks and stale-
+- `sickn33-tutorial-engineer` — Creates step-by-step tutorials and educational content from code. Transforms complex concepts into p
+- `sickn33-tweetapi` — Look up public Twitter/X profiles, tweets, search results, lists, communities and Spaces with TweetA
+- `sickn33-unicode-grapheme-limit-testing` — Compare form and API character-limit decisions using extended grapheme clusters and a pinned Intl.Se
+- `sickn33-unified-ai-gateway` — Operate and evaluate Unified AI System through fifteen governed MCP tools, including provider-free p
+- `sickn33-uniprot-database` — Direct REST API access to UniProt. Protein searches, FASTA retrieval, ID mapping, Swiss-Prot/TrEMBL.
+- `sickn33-unship` — Compare AI agent-made UI variants locally in a real app, then keep one and clean up unused temporary
+- `sickn33-upstash-qstash` — Upstash QStash expert for serverless message queues, scheduled jobs, and reliable HTTP-based task de
+- `sickn33-upstash-ratelimit` — Add rate limiting to API routes, middleware, and edge functions with @upstash/ratelimit: sliding win
+- `sickn33-usage-engineer` — Cut wasted tokens in coding-agent sessions: compact long logs, stop identical retries, check stale p
+- `sickn33-use-dom` — Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to
+- `sickn33-using-agent-skills` — Meta-skill for discovering and invoking the right agent skill for the work at hand, applied at sessi
+- `sickn33-using-lwc` — Use when project decisions, code structure, research, incidents, or verified context must survive fu
+- `sickn33-uv-package-manager` — Comprehensive guide to using uv, an extremely fast Python package installer and resolver written in 
+- `sickn33-variant-analysis` — Find similar vulnerabilities and bugs across codebases using pattern-based analysis. Use when huntin
+- `sickn33-varlock` — Secure-by-default environment variable management for Claude Code sessions.
+- `sickn33-varlock-cld-skill` — Secure environment variable management with explicit checks to reduce secret exposure in Claude sess
+- `sickn33-vector-database-engineer` — Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pineco
+- `sickn33-vector-database-ops` — Deploy, manage, and optimize vector databases for AI applications.
+- `sickn33-veida-image-studio` — Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hoste
+- `sickn33-vibe-security-guard` — Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and N
+- `sickn33-video-annotator` — Local frame-accurate video review workbench over stdio MCP (pinned by commit): draw boxes, target mo
+- `sickn33-vietqr-emv-offline` — Generate, decode, verify, and render offline EMVCo / Napas 247 VietQR payment payloads and SVG QR co
+- `sickn33-vitest-skill` — Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM
+- `sickn33-voice-agents` — Voice agents represent the frontier of AI interaction - humans speaking naturally with AI systems.
+- `sickn33-voice-ai-development` — Expert in building voice AI applications - from real-time voice agents to voice-enabled apps. Covers
+- `sickn33-voice-ai-engine-development` — Build real-time conversational AI voice engines using async worker pipelines, streaming transcriptio
+- `sickn33-vpn-setup` — Configure WireGuard, OpenVPN, and cloud VPNs. Implement secure remote access and site-to-site connec
+- `sickn33-vscode-extension-guide-en` — Guide for VS Code extension development from scaffolding to Marketplace publication
+- `sickn33-waf-setup` — Deploy and tune Web Application Firewalls. Configure rules for OWASP Top 10 protection. Use when pro
+- `sickn33-weather-observation-fetching` — Retrieve surface and upper-air weather observations from authoritative APIs and archives with statio
+- `sickn33-weaviate-cookbooks` — Build Weaviate AI apps from official cookbook blueprints for RAG, agentic RAG, data exploration, mul
+- `sickn33-web-artifacts-builder` — Create React frontend artifacts and bundle a reviewed project into a shareable HTML file.
+- `sickn33-web-security-testing` — Web application security testing workflow for OWASP Top 10 vulnerabilities including injection, XSS,
+- `sickn33-web3-testing` — Master comprehensive testing strategies for smart contracts using Hardhat, Foundry, and advanced tes
+- `sickn33-webapp-testing` — To test local web applications, write native Python Playwright scripts.
+- `sickn33-webdriverio-skill` — Generates WebdriverIO (WDIO) automation tests in JavaScript or TypeScript. Supports local and TestMu
+- `sickn33-webflow-automation` — Automate Webflow CMS collections, site publishing, page management, asset uploads, and ecommerce ord
+- `sickn33-webrouter-browser` — Read pages that need JavaScript, clicks or the user's own sign-in through a local WebRouter browser 
+- `sickn33-whatsapp-automation` — Automate WhatsApp Business tasks via Rube MCP (Composio): send messages, manage templates, upload me
+- `sickn33-wifi-wireless` — Authorized wireless security assessment: Wi-Fi capture, WPA handshake analysis, rogue AP detection r
+- `sickn33-wiki-changelog` — Generate structured changelogs from git history. Use when user asks "what changed recently", "genera
+- `sickn33-windows-privilege-escalation` — Provide systematic methodologies for discovering and exploiting privilege escalation vulnerabilities
+- `sickn33-windows-server` — Administer Windows Server systems. Manage IIS, Active Directory, and PowerShell automation. Use when
+- `sickn33-wjttc-builder` — PLAN and GENERATE WJTTC (Championship-Grade) test suites for any project. Analyzes the codebase, cla
+- `sickn33-wjttc-tester` — F1-inspired test EXECUTOR + reporter. Runs a test plan, finds and reproduces bugs, audits suite sign
+- `sickn33-wordpress` — WordPress development workflow covering theme development, plugin creation, WooCommerce integration,
+- `sickn33-wordpress-penetration-testing` — Assess WordPress installations for common vulnerabilities and installed core/plugin REST permission 
+- `sickn33-wordpress-plugin-development` — WordPress plugin development workflow covering plugin architecture, hooks, admin interfaces, REST AP
+- `sickn33-wordpress-theme-development` — WordPress theme development workflow covering theme architecture, template hierarchy, custom post ty
+- `sickn33-wordpress-woocommerce-development` — WooCommerce store development workflow covering store setup, payment integration, shipping configura
+- `sickn33-workflow-automation` — Workflow automation is the infrastructure that makes AI agents reliable. Without durable execution, 
+- `sickn33-workflow-patterns` — Use this skill when implementing tasks according to Conductor's TDD workflow, handling phase checkpo
+- `sickn33-wp-guard` — Review generated or changed WordPress plugins, themes, and blocks for security, internationalization
+- `sickn33-x-apikey` — Discover live models and pricing on x-apikey.com and call unified OpenAI-compatible LLMs, 4K image g
+- `sickn33-x402-express-wrapper` — Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Con
+- `sickn33-xbox-codemode` — Query Xbox GDK headers/docs, xbox CLI, MicrosoftGame.config, and 763 PlayFab APIs via the xbox-codem
+- `sickn33-xdg-desktop-entry-localized-key-resolution-testing` — Reproduce the localized key chosen for a captured LC_MESSAGES value using Desktop Entry 1.5 locale f
+- `sickn33-xdg-desktop-id-precedence-testing` — Resolve one desktop file ID across saved application-directory inventories and report same-layer ali
+- `sickn33-xdg-icon-theme-fallback-testing` — Check icon choice across captured theme inheritance, size candidates and hicolor fallback for one re
+- `sickn33-xdg-mime-default-handler-resolution-testing` — Reproduce a saved MIME default from ordered mimeapps lists and independently established installed a
+- `sickn33-yann-lecun-debate` — Sub-skill de debates e posições de Yann LeCun. Cobre críticas técnicas detalhadas aos LLMs, rivalida
+- `sickn33-yes-md` — 6-layer AI governance: safety gates, evidence-based debugging, anti-slack detection, and machine-enf
+- `sickn33-yir-media` — Generate images, videos, audio and 3D models through the Yir API: one key for many models, quote fir
+- `sickn33-zambo` — Connect an agent to Zambo: hosted tools behind one remote MCP endpoint, cross-AI handover, memory, a
+- `sickn33-zapier-make-patterns` — No-code automation democratizes workflow building. Zapier and Make (formerly Integromat) let non-dev
+- `sickn33-zendesk-automation` — Automate Zendesk tasks via Rube MCP (Composio): tickets, users, organizations, replies. Always searc
+- `sickn33-zod-validation-expert` — Expert in Zod — TypeScript-first schema validation. Covers parsing, custom errors, refinements, type
+- `w95-ddd-software-architecture` — Guide for quality focused software architecture. This skill should be used when users want to write 
+- `w95-developer-growth-analysis` — Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and are
+- `w95-kaizen-kaizen` — Use when Code implementation and refactoring, architecturing or designing systems, process and workf
+- `w95-langsmith-fetch` — Debug LangChain and LangGraph agents by fetching execution traces from LangSmith Studio. Use when de
+- `w95-source-management` — Manages connected MCP sources for enterprise search. Detects available sources, guides users to conn
+- `w95-tear-sheet` — Generate professional company tear sheets using S&P Capital IQ data via the Kensho LLM-ready API MCP
+- `w95-test-driven-development` — Use when implementing any feature or bugfix, before writing implementation code
+- `w95-webapp-testing` — Toolkit for interacting with and testing local web applications using Playwright. Supports verifying
+- `wshobson-ai-debt-detector` — Use after generating code, after accepting AI suggestions, or when reviewing AI-written modules. Als
+- `wshobson-anti-reversing-techniques` — Understand anti-reversing, obfuscation, and protection techniques encountered during software analys
+- `wshobson-architecture-patterns` — Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture,
+- `wshobson-auth-implementation-patterns` — Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC
+- `wshobson-backtesting-frameworks` — Build robust backtesting systems for trading strategies with proper handling of look-ahead bias, sur
+- `wshobson-bats-testing-patterns` — Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing
+- `wshobson-bazel-build-optimization` — Optimize Bazel builds for large-scale monorepos. Use when configuring Bazel, implementing remote exe
+- `wshobson-binary-analysis-patterns` — Master binary analysis patterns including disassembly, decompilation, control flow analysis, and cod
+- `wshobson-block-no-verify-hook` — Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify
+- `wshobson-connectivity-triage` — Use this skill when debugging active macOS connectivity failures, when an API or MCP service times o
+- `wshobson-context-driven-development` — Creates and maintains project context artifacts (product.md, tech-stack.md, workflow.md, tracks.md) 
+- `wshobson-cost-optimization` — Optimize cloud costs across AWS, Azure, GCP, and OCI through resource rightsizing, tagging strategie
+- `wshobson-database-migration` — Execute database migrations across ORMs and platforms with zero-downtime strategies, data transforma
+- `wshobson-dependency-upgrade` — Manage major dependency version upgrades with compatibility analysis, staged rollout, and comprehens
+- `wshobson-deployment-pipeline-design` — Design multi-stage CI/CD pipelines with approval gates, security checks, and deployment orchestratio
+- `wshobson-distributed-tracing` — Implement distributed tracing with Jaeger and Tempo to track requests across microservices and ident
+- `wshobson-go-concurrency-patterns` — Master Go concurrency with goroutines, channels, sync primitives, and context. Use when building con
+- `wshobson-grounded-vault` — Use when maintaining a durable Markdown knowledge store that agents compile from sources, when every
+- `wshobson-hybrid-cloud-networking` — Configure secure, high-performance connectivity between on-premises infrastructure and cloud platfor
+- `wshobson-istio-traffic-management` — Configure Istio traffic management including routing, load balancing, circuit breakers, and canary d
+- `wshobson-linkerd-patterns` — Implement Linkerd service mesh patterns for lightweight, security-focused service mesh deployments. 
+- `wshobson-multi-cloud-architecture` — Design multi-cloud architectures using a decision framework to select and integrate services across 
+- `wshobson-parallel-feature-development` — Coordinate parallel feature development with file ownership strategies, conflict avoidance rules, an
+- `wshobson-prompt-engineering-patterns` — This skill should be used when the user asks to "optimize a prompt", "improve prompt performance", "
+- `wshobson-protocol-reverse-engineering` — Master network protocol reverse engineering including packet analysis, protocol dissection, and cust
+- `wshobson-quantized-export` — Export a promoted fine-tuned model in the right deployment format — merged safetensors, LoRA-only, G
+- `wshobson-review-agent-setup` — Configure human-in-the-loop gating for AI agent review actions in Claude Code. Use when setting up a
+- `wshobson-scan` — Scans the codebase to generate project-doc.md and AGENTS.md. Use when bootstrapping a new agent-driv
+- `wshobson-screen-reader-testing` — Test web applications with screen readers including VoiceOver, NVDA, and JAWS. Use when validating s
+- `wshobson-session-guard` — Use when working on complex multi-step tasks, when a session is getting long (40+ tool calls), when 
+- `wshobson-shellcheck-configuration` — Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting
+- `wshobson-solidity-security` — Master smart contract security best practices to prevent common vulnerabilities and implement secure
+- `wshobson-uv-package-manager` — Master the uv package manager for fast Python dependency management, virtual environments, and moder
+- `wshobson-web3-testing` — Test smart contracts comprehensively using Hardhat and Foundry with unit tests, integration tests, a
+- `wshobson-workflow-patterns` — Use this skill when implementing tasks according to Conductor's TDD workflow, handling phase checkpo
+
+## Programming languages & frameworks (425)
+
+- `alirez-markdown-html-orchestrator` — Use when the user wants a markdown file turned into a single-file interactive HTML page (document, c
+- `sickn33-agent-framework-azure-ai-py` — Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK.
+- `sickn33-agents-v2-py` — Build container-based Foundry Agents with Azure AI Projects SDK (HostedAgentDefinition). Use when cr
+- `sickn33-android-apk-split-signing-consistency-audit` — Check captured APK package names, version codes and verified signer SHA-256 sets for one split insta
+- `sickn33-android-app-link-association-audit` — Compare saved Android App Link filters and local Digital Asset Links statements with the final relea
+- `sickn33-android-cli` — Orchestrates Android development tasks including project creation, deployment, SDK management, and e
+- `sickn33-android-dev` — Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutte
+- `sickn33-android-jetpack-compose-expert` — Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, nav
+- `sickn33-android-split-install-coverage-audit` — Compare a saved device-targeted APK selection with the expected base, required module and single-ABI
+- `sickn33-android-ui-journey-testing` — XML-specified Android UI journey testing, interactive step execution, assertion verification, and JS
+- `sickn33-android-ui-verification` — Automated end-to-end UI testing and verification on an Android Emulator using ADB.
+- `sickn33-angular` — Modern Angular (v20+) expert with deep knowledge of Signals, Standalone Components, Zoneless applica
+- `sickn33-angular-best-practices` — Angular performance optimization and best practices guide. Use when writing, reviewing, or refactori
+- `sickn33-angular-migration` — Master AngularJS to Angular migration, including hybrid apps, component conversion, dependency injec
+- `sickn33-angular-state-management` — Master modern Angular state management with Signals, NgRx, and RxJS. Use when setting up global stat
+- `sickn33-angular-ui-patterns` — Modern Angular UI patterns for loading states, error handling, and data display. Use when building U
+- `sickn33-animate-expo` — Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and dev
+- `sickn33-applicationinsights-web-ts` — Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsi
+- `sickn33-async-python-patterns` — Comprehensive guidance for implementing asynchronous Python applications using asyncio, concurrent p
+- `sickn33-azure-ai-agents-persistent-dotnet` — Azure AI Agents Persistent SDK for .NET. Low-level SDK for creating and managing AI agents with thre
+- `sickn33-azure-ai-agents-persistent-java` — Azure AI Agents Persistent SDK for Java. Low-level SDK for creating and managing AI agents with thre
+- `sickn33-azure-ai-anomalydetector-java` — Build anomaly detection applications with Azure AI Anomaly Detector SDK for Java. Use when implement
+- `sickn33-azure-ai-contentsafety-java` — Build content moderation applications using the Azure AI Content Safety SDK for Java.
+- `sickn33-azure-ai-contentsafety-py` — Azure AI Content Safety SDK for Python. Use for detecting harmful content in text and images with mu
+- `sickn33-azure-ai-contentsafety-ts` — Analyze text and images for harmful content with customizable blocklists.
+- `sickn33-azure-ai-contentunderstanding-py` — Azure AI Content Understanding SDK for Python. Use for multimodal content extraction from documents,
+- `sickn33-azure-ai-document-intelligence-dotnet` — Azure AI Document Intelligence SDK for .NET. Extract text, tables, and structured data from document
+- `sickn33-azure-ai-document-intelligence-ts` — Extract text, tables, and structured data from documents using prebuilt and custom models.
+- `sickn33-azure-ai-formrecognizer-java` — Build document analysis applications using the Azure AI Document Intelligence SDK for Java.
+- `sickn33-azure-ai-language-conversations-py` — Implement Conversational Language Understanding (CLU) using the azure-ai-language-conversations Pyth
+- `sickn33-azure-ai-ml-py` — Azure Machine Learning SDK v2 for Python. Use for ML workspaces, jobs, models, datasets, compute, an
+- `sickn33-azure-ai-openai-dotnet` — Azure OpenAI SDK for .NET. Client library for Azure OpenAI and OpenAI services. Use for chat complet
+- `sickn33-azure-ai-projects-dotnet` — Azure AI Projects SDK for .NET. High-level client for Azure AI Foundry projects including agents, co
+- `sickn33-azure-ai-projects-java` — Azure AI Projects SDK for Java. High-level SDK for Azure AI Foundry project management including con
+- `sickn33-azure-ai-projects-py` — Build AI applications on Microsoft Foundry using the azure-ai-projects SDK.
+- `sickn33-azure-ai-projects-ts` — High-level SDK for Azure AI Foundry projects with agents, connections, deployments, and evaluations.
+- `sickn33-azure-ai-transcription-py` — Azure AI Transcription SDK for Python. Use for audio-file transcription with timestamps; distinguish
+- `sickn33-azure-ai-translation-text-py` — Azure AI Text Translation SDK for real-time text translation, transliteration, language detection, a
+- `sickn33-azure-ai-translation-ts` — Text and document translation with REST-style clients.
+- `sickn33-azure-ai-vision-imageanalysis-java` — Build image analysis applications with Azure AI Vision SDK for Java. Use when implementing image cap
+- `sickn33-azure-ai-vision-imageanalysis-py` — Azure AI Vision Image Analysis SDK for captions, tags, objects, OCR, people detection, and smart cro
+- `sickn33-azure-ai-voicelive-dotnet` — Azure AI Voice Live SDK for .NET. Build real-time voice AI applications with bidirectional WebSocket
+- `sickn33-azure-ai-voicelive-java` — Azure AI VoiceLive SDK for Java. Real-time bidirectional voice conversations with AI assistants usin
+- `sickn33-azure-ai-voicelive-py` — Build real-time voice AI applications with bidirectional WebSocket communication.
+- `sickn33-azure-ai-voicelive-ts` — Azure AI Voice Live SDK for JavaScript/TypeScript. Build real-time voice AI applications with bidire
+- `sickn33-azure-appconfiguration-java` — Azure App Configuration SDK for Java. Centralized application configuration management with key-valu
+- `sickn33-azure-appconfiguration-py` — Azure App Configuration SDK for Python. Use for centralized configuration management, feature flags,
+- `sickn33-azure-appconfiguration-ts` — Centralized configuration management with feature flags and dynamic refresh.
+- `sickn33-azure-communication-callautomation-java` — Build server-side call automation workflows including IVR systems, call routing, recording, and AI-p
+- `sickn33-azure-communication-callingserver-java` — ⚠️ DEPRECATED: This SDK has been renamed to Call Automation. For new projects, use azure-communicati
+- `sickn33-azure-communication-chat-java` — Build real-time chat applications with thread management, messaging, participants, and read receipts
+- `sickn33-azure-communication-common-java` — Azure Communication Services common utilities for Java. Use when working with CommunicationTokenCred
+- `sickn33-azure-communication-sms-java` — Send SMS messages with Azure Communication Services SMS Java SDK. Use when implementing SMS notifica
+- `sickn33-azure-compute-batch-java` — Azure Batch SDK for Java. Run large-scale parallel and HPC batch jobs with pools, jobs, tasks, and c
+- `sickn33-azure-containerregistry-py` — Azure Container Registry SDK for Python. Use for managing container images, artifacts, and repositor
+- `sickn33-azure-cosmos-db-py` — Build production-grade Azure Cosmos DB NoSQL services following clean code, security best practices,
+- `sickn33-azure-cosmos-java` — Azure Cosmos DB SDK for Java. NoSQL database operations with global distribution, multi-model suppor
+- `sickn33-azure-cosmos-py` — Azure Cosmos DB SDK for Python (NoSQL API). Use for document CRUD, queries, containers, and globally
+- `sickn33-azure-cosmos-rust` — Azure Cosmos DB SDK for Rust (NoSQL API). Use for document CRUD, queries, containers, and globally d
+- `sickn33-azure-cosmos-ts` — Azure Cosmos DB JavaScript/TypeScript SDK (@azure/cosmos) for data plane operations. Use for CRUD op
+- `sickn33-azure-data-tables-java` — Build table storage applications using the Azure Tables SDK for Java. Works with both Azure Table St
+- `sickn33-azure-data-tables-py` — Azure Tables SDK for Python (Storage and Cosmos DB). Use for NoSQL key-value storage, entity CRUD, a
+- `sickn33-azure-eventgrid-dotnet` — Azure Event Grid SDK for .NET. Client library for publishing and consuming events with Azure Event G
+- `sickn33-azure-eventgrid-java` — Build event-driven applications with Azure Event Grid SDK for Java. Use when publishing events, impl
+- `sickn33-azure-eventgrid-py` — Azure Event Grid SDK for Python. Use for publishing events, handling CloudEvents, and event-driven a
+- `sickn33-azure-eventhub-dotnet` — Azure Event Hubs SDK for .NET.
+- `sickn33-azure-eventhub-java` — Build real-time streaming applications with Azure Event Hubs SDK for Java. Use when implementing eve
+- `sickn33-azure-eventhub-py` — Azure Event Hubs SDK for Python streaming. Use for high-throughput event ingestion, producers, consu
+- `sickn33-azure-eventhub-rust` — Azure Event Hubs SDK for Rust. Use for sending and receiving events, streaming data ingestion.
+- `sickn33-azure-eventhub-ts` — High-throughput event streaming and real-time data ingestion.
+- `sickn33-azure-identity-dotnet` — Azure Identity SDK for .NET. Authentication library for Azure SDK clients using Microsoft Entra ID. 
+- `sickn33-azure-identity-java` — Authenticate Java applications with Azure services using Microsoft Entra ID (Azure AD).
+- `sickn33-azure-identity-py` — Azure Identity SDK for Python authentication. Use for DefaultAzureCredential, managed identity, serv
+- `sickn33-azure-identity-rust` — Azure Identity SDK for Rust authentication. Use for DeveloperToolsCredential, ManagedIdentityCredent
+- `sickn33-azure-identity-ts` — Authenticate to Azure services with various credential types.
+- `sickn33-azure-keyvault-certificates-rust` — Azure Key Vault Certificates SDK for Rust. Use for creating, importing, and managing certificates.
+- `sickn33-azure-keyvault-keys-rust` — Azure Key Vault Keys SDK for Rust. Use for creating, managing, and using cryptographic keys. Trigger
+- `sickn33-azure-keyvault-keys-ts` — Manage cryptographic keys using Azure Key Vault Keys SDK for JavaScript (@azure/keyvault-keys). Use 
+- `sickn33-azure-keyvault-py` — Azure Key Vault SDK for Python. Use for secrets, keys, and certificates management with secure stora
+- `sickn33-azure-keyvault-secrets-rust` — Azure Key Vault Secrets SDK for Rust. Use for storing and retrieving secrets, passwords, and API key
+- `sickn33-azure-keyvault-secrets-ts` — Manage secrets using Azure Key Vault Secrets SDK for JavaScript (@azure/keyvault-secrets). Use when 
+- `sickn33-azure-maps-search-dotnet` — Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocatio
+- `sickn33-azure-messaging-webpubsub-java` — Build real-time web applications with Azure Web PubSub SDK for Java. Use when implementing WebSocket
+- `sickn33-azure-messaging-webpubsubservice-py` — Azure Web PubSub Service SDK for Python. Use for real-time messaging, WebSocket connections, and pub
+- `sickn33-azure-mgmt-apicenter-dotnet` — Azure API Center SDK for .NET. Centralized API inventory management with governance, versioning, and
+- `sickn33-azure-mgmt-apicenter-py` — Azure API Center Management SDK for Python. Use for managing API inventory, metadata, and governance
+- `sickn33-azure-mgmt-apimanagement-dotnet` — Azure Resource Manager SDK for API Management in .NET.
+- `sickn33-azure-mgmt-apimanagement-py` — Azure API Management SDK for Python. Use for managing APIM services, APIs, products, subscriptions, 
+- `sickn33-azure-mgmt-applicationinsights-dotnet` — Azure Application Insights SDK for .NET. Application performance monitoring and observability resour
+- `sickn33-azure-mgmt-arizeaiobservabilityeval-dotnet` — Azure Resource Manager SDK for Arize AI Observability and Evaluation (.NET).
+- `sickn33-azure-mgmt-botservice-dotnet` — Azure Resource Manager SDK for Bot Service in .NET. Management plane operations for creating and man
+- `sickn33-azure-mgmt-botservice-py` — Azure Bot Service Management SDK for Python. Use for creating, managing, and configuring Azure Bot S
+- `sickn33-azure-mgmt-fabric-dotnet` — Azure Resource Manager SDK for Fabric in .NET.
+- `sickn33-azure-mgmt-fabric-py` — Azure Fabric Management SDK for Python. Use for managing Microsoft Fabric capacities and resources.
+- `sickn33-azure-mgmt-mongodbatlas-dotnet` — Manage MongoDB Atlas Organizations as Azure ARM resources with unified billing through Azure Marketp
+- `sickn33-azure-mgmt-weightsandbiases-dotnet` — Azure Weights & Biases SDK for .NET. ML experiment tracking and model management via Azure Marketpla
+- `sickn33-azure-microsoft-playwright-testing-ts` — Run Playwright tests at scale with cloud-hosted browsers and integrated Azure portal reporting.
+- `sickn33-azure-monitor-ingestion-java` — Azure Monitor Ingestion SDK for Java. Send custom logs to Azure Monitor via Data Collection Rules (D
+- `sickn33-azure-monitor-opentelemetry-exporter-java` — Azure Monitor OpenTelemetry Exporter for Java. Export OpenTelemetry traces, metrics, and logs to Azu
+- `sickn33-azure-monitor-opentelemetry-exporter-py` — Azure Monitor OpenTelemetry Exporter for Python. Use for low-level OpenTelemetry export to Applicati
+- `sickn33-azure-monitor-opentelemetry-py` — Azure Monitor OpenTelemetry Distro for Python. Use for one-line Application Insights setup with auto
+- `sickn33-azure-monitor-opentelemetry-ts` — Auto-instrument Node.js applications with distributed tracing, metrics, and logs.
+- `sickn33-azure-postgres-ts` — Connect to Azure Database for PostgreSQL Flexible Server from Node.js/TypeScript using the pg (node-
+- `sickn33-azure-resource-manager-cosmosdb-dotnet` — Azure Resource Manager SDK for Cosmos DB in .NET.
+- `sickn33-azure-resource-manager-durabletask-dotnet` — Azure Resource Manager SDK for Durable Task Scheduler in .NET.
+- `sickn33-azure-resource-manager-mysql-dotnet` — Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments.
+- `sickn33-azure-resource-manager-playwright-dotnet` — Azure Resource Manager SDK for Microsoft Playwright Testing in .NET.
+- `sickn33-azure-resource-manager-postgresql-dotnet` — Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server de
+- `sickn33-azure-resource-manager-redis-dotnet` — Azure Resource Manager SDK for Redis in .NET.
+- `sickn33-azure-search-documents-dotnet` — Azure AI Search SDK for .NET (Azure.Search.Documents). Use for building search applications with ful
+- `sickn33-azure-search-documents-py` — Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, an
+- `sickn33-azure-search-documents-ts` — Build search applications with vector, hybrid, and semantic search capabilities.
+- `sickn33-azure-security-keyvault-keys-dotnet` — Azure Key Vault Keys SDK for .NET. Client library for managing cryptographic keys in Azure Key Vault
+- `sickn33-azure-security-keyvault-keys-java` — Azure Key Vault Keys Java SDK for cryptographic key management. Use when creating, managing, or usin
+- `sickn33-azure-security-keyvault-secrets-java` — Azure Key Vault Secrets Java SDK for secret management. Use when storing, retrieving, or managing pa
+- `sickn33-azure-servicebus-dotnet` — Azure Service Bus SDK for .NET. Enterprise messaging with queues, topics, subscriptions, and session
+- `sickn33-azure-servicebus-py` — Azure Service Bus SDK for Python messaging. Use for queues, topics, subscriptions, and enterprise me
+- `sickn33-azure-servicebus-rust` — Azure Service Bus library for Rust. Send and receive messages using queues, topics, and subscription
+- `sickn33-azure-servicebus-ts` — Enterprise messaging with queues, topics, and subscriptions.
+- `sickn33-azure-speech-to-text-rest-py` — Azure Speech to Text REST API for short audio (Python). Use for simple speech recognition of audio f
+- `sickn33-azure-storage-blob-java` — Build blob storage applications using the Azure Storage Blob SDK for Java.
+- `sickn33-azure-storage-blob-py` — Azure Blob Storage SDK for Python. Use for uploading, downloading, listing blobs, managing container
+- `sickn33-azure-storage-blob-rust` — Azure Blob Storage SDK for Rust. Use for uploading, downloading, and managing blobs and containers.
+- `sickn33-azure-storage-blob-ts` — Azure Blob Storage JavaScript/TypeScript SDK (@azure/storage-blob) for blob operations. Use for uplo
+- `sickn33-azure-storage-file-share-py` — Azure Storage File Share SDK for Python. Use for SMB file shares, directories, and file operations i
+- `sickn33-azure-storage-file-share-ts` — Azure File Share JavaScript/TypeScript SDK (@azure/storage-file-share) for SMB file share operations
+- `sickn33-azure-storage-queue-py` — Azure Queue Storage SDK for Python. Use for reliable message queuing, task distribution, and asynchr
+- `sickn33-azure-storage-queue-rust` — Azure Queue Storage library for Rust. Send, receive, and manage queue messages. Triggers: "queue sto
+- `sickn33-azure-storage-queue-ts` — Azure Queue Storage JavaScript/TypeScript SDK (@azure/storage-queue) for message queue operations. U
+- `sickn33-azure-web-pubsub-ts` — Real-time messaging with WebSocket connections and pub/sub patterns.
+- `sickn33-blender-godot-export` — Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and 
+- `sickn33-blender-unity-export` — Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision
+- `sickn33-blender-unreal-export` — Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and sk
+- `sickn33-bun-development` — Fast, modern JavaScript/TypeScript development with the Bun runtime, inspired by [oven-sh/bun](https
+- `sickn33-code-showcase-react-ui-patterns` — Use when a React list flashes a loading spinner on refresh, error handling hides a retry, or a form 
+- `sickn33-code-to-video-cpp` — Find a C++ 3D Styles recipe or working example. Direct, animate, render and review original C++ film
+- `sickn33-cpp-pro` — Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles tem
+- `sickn33-csharp-pro` — Write modern C# code with advanced features like records, pattern matching, and async/await. Use for
+- `sickn33-css-custom-property-invalid-values` — Diagnose CSS layouts and themes that lose styles after custom property substitution. Verify typed re
+- `sickn33-dbos-golang` — Guide for building reliable, fault-tolerant Go applications with DBOS durable workflows. Use when ad
+- `sickn33-dbos-python` — Guide for building reliable, fault-tolerant Python applications with DBOS durable workflows. Use whe
+- `sickn33-dbos-typescript` — Guide for building reliable, fault-tolerant TypeScript applications with DBOS durable workflows. Use
+- `sickn33-diagnose-android-overheating` — Use when diagnosing Android overheating, idle heat, thermal throttling, charging or radio heat, or a
+- `sickn33-django-access-review` — Use when reviewing Django or DRF access control: trace authorization flows, IDOR risks, object permi
+- `sickn33-django-perf-review` — Django performance code review. Use when asked to "review Django performance", "find N+1 queries", "
+- `sickn33-django-pro` — Master Django 5.x with async views, DRF, Celery, and Django Channels. Build scalable web application
+- `sickn33-dotnet-architect` — Expert .NET backend architect specializing in C#, ASP.NET Core, Entity Framework, Dapper, and enterp
+- `sickn33-dotnet-backend` — Build ASP.NET Core 8+ backend services with EF Core, auth, background jobs, and production API patte
+- `sickn33-dotnet-backend-patterns` — Master C#/.NET patterns for building production-grade APIs, MCP servers, and enterprise backends wit
+- `sickn33-dotnet-reverse` — .NET/C# binary reverse engineering: managed PE analysis, dnSpyEx debugging, de4dot deobfuscation (Co
+- `sickn33-elixir-pro` — Write idiomatic Elixir code with OTP patterns, supervision trees, and Phoenix LiveView. Masters conc
+- `sickn33-expo-animation` — Implement animation and gesture-driven transitions in Expo and React Native, then check motion on a 
+- `sickn33-expo-api-routes` — Guidelines for creating API routes in Expo Router with EAS Hosting
+- `sickn33-expo-brownfield` — Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentio
+- `sickn33-expo-cicd-workflows` — Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user a
+- `sickn33-expo-deployment` — Deploy Expo apps with EAS: build and submit iOS and Android releases, configure build and submit pro
+- `sickn33-expo-dev-client` — Build Expo app for development
+- `sickn33-expo-examples` — Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Cler
+- `sickn33-expo-module` — Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotl
+- `sickn33-expo-observe` — Set up and query EAS Observe for Expo apps, including root integration, interactive markers, route m
+- `sickn33-expo-tailwind-setup` — Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling
+- `sickn33-expo-ui` — Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android render
+- `sickn33-expo-ui-jetpack-compose` — Build Android-native Expo SDK 55 UI with Jetpack Compose views/modifiers, Host sizing and platform-s
+- `sickn33-expo-ui-swift-ui` — Build iOS-native Expo SDK 55 UI with SwiftUI views/modifiers, Host/RNHostView embedding and native r
+- `sickn33-fastapi-pro` — Build high-performance async APIs with FastAPI, SQLAlchemy 2.0, and Pydantic V2. Master microservice
+- `sickn33-fastapi-router-py` — Create FastAPI routers following established patterns with proper authentication, response models, a
+- `sickn33-fastapi-templates` — Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensiv
+- `sickn33-flutter-expert` — Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment.
+- `sickn33-fp-react` — Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Includes version
+- `sickn33-fp-ts-errors` — Handle errors as values using fp-ts Either and TaskEither for cleaner, more predictable TypeScript c
+- `sickn33-fp-ts-pragmatic` — A practical, jargon-free guide to fp-ts functional programming - the 80/20 approach that gets result
+- `sickn33-fp-ts-react` — Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Use when buildin
+- `sickn33-go-rust-reverse` — Reverse engineer stripped Go and Rust binaries: runtime recognition, pclntab/module metadata recover
+- `sickn33-godot-2d-movement` — Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion
+- `sickn33-godot-3d-essentials` — Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardM
+- `sickn33-godot-4-migration` — Specialized guide for migrating Godot 3.x projects to Godot 4 (GDScript 2.0), covering syntax change
+- `sickn33-godot-animation` — Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create
+- `sickn33-godot-audio` — Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, poly
+- `sickn33-godot-csharp` — C# and .NET in Godot 4.7: partial node classes, the PascalCase lifecycle, [Export] and [Signal], sig
+- `sickn33-godot-export` — Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line
+- `sickn33-godot-gdscript` — GDScript 2.0 for Godot 4.7: static typing, @export and @onready, await and coroutines, and porting 3
+- `sickn33-godot-gdscript-headless-testing` — Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on fa
+- `sickn33-godot-gdscript-patterns` — Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use wh
+- `sickn33-godot-multiplayer` — Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and Mul
+- `sickn33-godot-nodes-scenes` — Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for br
+- `sickn33-godot-physics` — Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals
+- `sickn33-godot-resources` — Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shar
+- `sickn33-godot-shaders` — Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins
+- `sickn33-godot-signals-groups` — Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred co
+- `sickn33-godot-tilemap` — Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling an
+- `sickn33-godot-ui-control` — Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighb
+- `sickn33-golang-pro` — Master Go 1.21+ with modern patterns, advanced concurrency, performance optimization, and production
+- `sickn33-grpc-golang` — Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designi
+- `sickn33-haskell-pro` — Design and review Haskell types, pure domain logic, parsing, exception-safe concurrency, Cabal/Stack
+- `sickn33-hosted-agents-v2-py` — Build hosted agents using Azure AI Projects SDK with HostedAgentDefinition. Use when creating contai
+- `sickn33-html-dialog-confirmation-result` — Fix reusable HTML dialogs that apply stale confirmation after a value-less close. Verify the current
+- `sickn33-html-form-submit-intent` — Preserve which HTML submit button was used when clicks, Enter, or a scripted submit choose different
+- `sickn33-html-injection-testing` — Identify and exploit HTML injection vulnerabilities that allow attackers to inject malicious HTML co
+- `sickn33-hunt-html-injection` — Hunt HTML Injection
+- `sickn33-hunt-laravel` — Hunt Laravel specific vulnerabilities
+- `sickn33-hunt-nextjs` — Hunt Next.js specific vulnerabilities
+- `sickn33-hunt-nodejs` — Hunt Node.js specific vulnerabilities
+- `sickn33-ios-appstore-preflight` — Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch c
+- `sickn33-ios-debugger-agent` — Debug the current iOS project on a booted simulator with XcodeBuildMCP.
+- `sickn33-ios-developer` — Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core
+- `sickn33-ios-flows` — Plan an iPhone app flow from how real apps handle it: onboarding, sign-up, paywalls, permissions, ca
+- `sickn33-ios-redteam-pipeline` — End-to-end iOS red-team pipeline
+- `sickn33-ios-review` — Review an iPhone app screen or flow and list what to fix, most important first: navigation, layout, 
+- `sickn33-ios-screens` — Build iPhone app screens that feel native: navigation, sheets, Dynamic Type, dark mode, permissions 
+- `sickn33-java-pro` — Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Ex
+- `sickn33-javascript-animation` — Use for javascript animation requests such as “draw every frame in JavaScript”, “make an animation w
+- `sickn33-javascript-mastery` — 33+ essential JavaScript concepts every developer should know, inspired by [33-js-concepts](https://
+- `sickn33-javascript-pro` — Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles promises, event loops,
+- `sickn33-javascript-testing-patterns` — Comprehensive guide for implementing robust testing strategies in JavaScript/TypeScript applications
+- `sickn33-javascript-typescript-typescript-scaffold` — Scaffold TypeScript projects with build tooling, type checking, testing, and configuration.
+- `sickn33-js-reverse` — Front-end JavaScript reverse engineering: locate signature chains, analyze encrypted request paramet
+- `sickn33-kotlin-coroutines-expert` — Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and
+- `sickn33-laravel-development-workflow` — Build and fix existing Laravel applications through root-cause diagnosis, repository-native implemen
+- `sickn33-laravel-expert` — Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. Fo
+- `sickn33-laravel-security-audit` — Security auditor for Laravel applications. Analyzes code for vulnerabilities, misconfigurations, and
+- `sickn33-ldraw-recipes-and-python` — Use Python and LDraw Xray recipes to highlight parts, ghost assemblies and inspect build steps.
+- `sickn33-m365-agents-dotnet` — Microsoft 365 Agents SDK for .NET. Build multichannel agents for Teams/M365/Copilot Studio with ASP.
+- `sickn33-m365-agents-py` — Microsoft 365 Agents SDK for Python. Build multichannel agents for Teams/M365/Copilot Studio with ai
+- `sickn33-m365-agents-ts` — Microsoft 365 Agents SDK for TypeScript/Node.js.
+- `sickn33-makepad-2-0-animation` — Implement Makepad 2.0 widget transitions and animator states using the syntax supported by the insta
+- `sickn33-makepad-2-0-dsl` — Read and repair Makepad 2.0 UI declarations, property assignments and bindings in the project’s DSL 
+- `sickn33-makepad-2-0-events` — Trace Makepad 2.0 widget actions, event routing and handlers when input does not reach the expected 
+- `sickn33-makepad-2-0-layout` — Diagnose Makepad 2.0 sizing, flow, clipping and scrolling using Walk and Layout settings.
+- `sickn33-makepad-2-0-widgets` — Choose and configure Makepad 2.0 widgets, including virtualized lists, using the installed widget AP
+- `sickn33-makepad-animation` — CRITICAL: Use for Makepad animation system. Triggers on: makepad animation, makepad animator, makepa
+- `sickn33-makepad-basics` — CRITICAL: Use for Makepad getting started and app structure. Triggers on: makepad, makepad getting s
+- `sickn33-makepad-deployment` — CRITICAL: Use for Makepad packaging and deployment. Triggers on: deploy, package, APK, IPA, 打包, 部署, 
+- `sickn33-makepad-dsl` — CRITICAL: Use for Makepad DSL syntax and inheritance. Triggers on: makepad dsl, live_design, makepad
+- `sickn33-makepad-event-action` — CRITICAL: Use for Makepad event and action handling. Triggers on: makepad event, makepad action, Eve
+- `sickn33-makepad-font` — CRITICAL: Use for Makepad font and text rendering. Triggers on: makepad font, makepad text, makepad 
+- `sickn33-makepad-layout` — CRITICAL: Use for Makepad layout system. Triggers on: makepad layout, makepad width, makepad height,
+- `sickn33-makepad-platform` — CRITICAL: Use for Makepad cross-platform support. Triggers on: makepad platform, makepad os, makepad
+- `sickn33-makepad-reference` — Guide to diagnosing Makepad build, widget, redraw and layout issues against the exact runtime revisi
+- `sickn33-makepad-shaders` — CRITICAL: Use for Makepad shader system. Triggers on: makepad shader, makepad draw_bg, Sdf2d, makepa
+- `sickn33-makepad-skills` — Makepad UI development skills for Rust apps: setup, patterns, shaders, packaging, and troubleshootin
+- `sickn33-makepad-splash` — CRITICAL: Use for Makepad Splash scripting language. Triggers on: splash language, makepad script, m
+- `sickn33-makepad-widgets` — Select and compose Makepad widgets, configure their properties and styling, and debug widget behavio
+- `sickn33-markstream-angular` — Integrate the alpha markstream-angular renderer into Angular 20+ applications with standalone compon
+- `sickn33-markstream-react` — Integrate the beta markstream-react renderer into React 18+ or Next.js with correct client/server en
+- `sickn33-markstream-svelte` — Integrate the beta markstream-svelte renderer into Svelte 5 or SvelteKit with runes, explicit CSS, s
+- `sickn33-markstream-vue` — Integrate markstream-vue into plain Vue 3 with renderer modes, code and DOM choices, streaming state
+- `sickn33-modern-java-guidance` — Guides agents to write Java 17/21+ and Spring Boot 3.x+ code with version detection and the mjg CLI 
+- `sickn33-modern-javascript-patterns` — Comprehensive guide for mastering modern JavaScript (ES6+) features, functional programming patterns
+- `sickn33-n8n-code-javascript` — Write JavaScript code in n8n Code nodes. Use when writing JavaScript in n8n, using $input/$json/$nod
+- `sickn33-n8n-code-python` — Write Python code in n8n Code nodes. Use when writing Python in n8n, using _input/_json/_node syntax
+- `sickn33-nestjs-expert` — You are an expert in Nest.js with deep knowledge of enterprise-grade Node.js application architectur
+- `sickn33-new-rails-project` — Create a new Rails project
+- `sickn33-nextjs-app-router-patterns` — Comprehensive patterns for Next.js 14+ App Router architecture, Server Components, and modern full-s
+- `sickn33-nextjs-best-practices` — Next.js App Router principles. Server Components, data fetching, routing patterns.
+- `sickn33-nextjs-seo-indexing` — Fix SEO indexing issues, crawl budget problems, and Search Console coverage errors for Next.js apps.
+- `sickn33-nextjs-supabase-auth` — Expert integration of Supabase Auth with Next.js App Router
+- `sickn33-nodejs-backend-patterns` — Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend app
+- `sickn33-nodejs-best-practices` — Node.js development principles and decision-making. Framework selection, async patterns, security, a
+- `sickn33-optimize-react` — Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after
+- `sickn33-php-pro` — Write idiomatic PHP code with generators, iterators, SPL data structures, and modern OOP features. U
+- `sickn33-playwright-java` — Scaffold, write, debug, and enhance enterprise-grade Playwright E2E tests in Java using Page Object 
+- `sickn33-pydantic-ai` — Build production-ready AI agents with PydanticAI — type-safe tool use, structured outputs, dependenc
+- `sickn33-pydantic-models-py` — Create Pydantic models following the multi-model pattern for clean API contracts.
+- `sickn33-pygame-core` — Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop
+- `sickn33-python-argparse-forwarded-options` — Fix Python argparse wrappers that consume options meant for a child command. Verify option ownership
+- `sickn33-python-csv-newline-preservation` — Fix extra blank rows and altered multiline fields in Python CSV files. Verify Windows newline handli
+- `sickn33-python-development` — Alias for python-development-python-scaffold. Follow that guide to scaffold Python projects with uv,
+- `sickn33-python-development-python-scaffold` — You are a Python project architecture expert specializing in scaffolding production-ready Python app
+- `sickn33-python-fastapi-development` — Python FastAPI backend development with async patterns, SQLAlchemy, Pydantic, authentication, and pr
+- `sickn33-python-multiprocessing-queue-drain` — Fix Python multiprocessing workers that hang at shutdown or lose queued results. Drain result queues
+- `sickn33-python-packaging` — Comprehensive guide to creating, structuring, and distributing Python packages using modern packagin
+- `sickn33-python-patterns` — Python development principles and decision-making. Framework selection, async patterns, type hints, 
+- `sickn33-python-performance-optimization` — Profile and optimize Python code using cProfile, memory profilers, and performance best practices. U
+- `sickn33-python-pptx-generator` — Generate complete Python scripts that build polished PowerPoint decks with python-pptx and real slid
+- `sickn33-python-pro` — Master Python 3.12+ with modern features, async programming, performance optimization, and productio
+- `sickn33-python-sqlite-batch-returning` — Fix Python sqlite3 batches that write rows but discard RETURNING records. Collect generated values a
+- `sickn33-python-sqlite-transaction-control` — Fix partial SQLite writes in Python after an error. Trace sqlite3 autocommit and executescript bound
+- `sickn33-python-subprocess-pipe-capture` — Fix Python subprocess capture that stalls on full output pipes or loses diagnostics at a timeout. Dr
+- `sickn33-python-testing-patterns` — Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven developme
+- `sickn33-python-zip-resource-lifetimes` — Fix Python package resource paths that disappear after importlib.resources.as_file exits. Verify fil
+- `sickn33-react-best-practices` — Comprehensive performance optimization guide for React and Next.js applications, adapted from Vercel
+- `sickn33-react-component-performance` — Diagnose slow React components and suggest targeted performance fixes.
+- `sickn33-react-doctor-verified-cleanup` — Fix verified React Doctor findings. Reproduce effect bugs, profile expensive updates, and confirm en
+- `sickn33-react-flow-architect` — Build production-ready ReactFlow applications with hierarchical navigation, performance optimization
+- `sickn33-react-flow-node-ts` — Create React Flow node components following established patterns with proper TypeScript types and st
+- `sickn33-react-modernization` — Master React version upgrades, class to hooks migration, concurrent features adoption, and codemods 
+- `sickn33-react-native-architecture` — Architecture and integration patterns for React Native development with Expo, including navigation, 
+- `sickn33-react-native-skills` — Review React Native and Expo rendering, lists, animations, navigation and native UI against project 
+- `sickn33-react-nextjs-development` — React and Next.js 14+ application development with App Router, Server Components, TypeScript, Tailwi
+- `sickn33-react-patterns` — Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices.
+- `sickn33-react-state-management` — Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when s
+- `sickn33-react-ui-patterns` — Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI
+- `sickn33-roblox-characters` — Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custo
+- `sickn33-roblox-datastores` — Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs Set
+- `sickn33-roblox-luau` — Roblox Luau scripting and code structure: services, Instances, Script vs LocalScript vs ModuleScript
+- `sickn33-roblox-networking` — Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server a
+- `sickn33-roblox-physics` — Roblox physics and spatial queries: assemblies, constraints, collision groups, Raycast and Shapecast
+- `sickn33-roblox-simulator-economy` — Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, re
+- `sickn33-roblox-studio-workflow` — Safely edits an existing Roblox place or Rojo project: finds the source of truth and proves changes 
+- `sickn33-roblox-ui` — Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, saf
+- `sickn33-ruby-pro` — Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specia
+- `sickn33-rust-arc-swap-snapshot-reads` — Keep related Rust ArcSwap configuration reads in one generation. Reproduce a mixed snapshot and veri
+- `sickn33-rust-async-patterns` — Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use
+- `sickn33-rust-binary-record-byte-order` — Decode fixed-width Rust binary records with the format's byte order. Diagnose bytemuck alignment err
+- `sickn33-rust-bufread-bounded-records` — Bound newline-delimited Rust BufRead records before accumulation. Verify the exact byte limit, delim
+- `sickn33-rust-bufwriter-finalization` — Surface Rust BufWriter errors before reporting output success. Check explicit flush, recover buffere
+- `sickn33-rust-c-ffi-struct-layout-testing` — Compare independently measured C and repr(C) Rust struct size, alignment and named member offsets fo
+- `sickn33-rust-cargo-feature-unification` — Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpe
+- `sickn33-rust-cargo-package-verification` — Use when a Rust crate builds in its checkout but cargo package fails, compile-time assets are missin
+- `sickn33-rust-cargo-patch-resolution` — Verify which Rust dependency Cargo selects after adding a patch. Reproduce lockfile retention and co
+- `sickn33-rust-child-stdin-eof` — Fix Rust child processes that wait for EOF after the parent takes ChildStdin. Close the owned write 
+- `sickn33-rust-clap-config-precedence` — Keep Rust Clap parser defaults from overriding file configuration. Use ArgMatches value sources to p
+- `sickn33-rust-criterion-fresh-inputs` — Fix Rust Criterion benchmarks that reuse mutated input across iterations. Keep per-iteration setup o
+- `sickn33-rust-csv-logical-records` — Fix Rust CSV imports that split quoted records across physical lines. Parse the original stream with
+- `sickn33-rust-dashmap-guard-scope` — Diagnose Rust DashMap write contention caused by a held guard. Verify same-shard keys and preserve a
+- `sickn33-rust-file-lock-lifetime` — Keep a Rust file lock alive for the protected operation. Verify a competing process sees contention 
+- `sickn33-rust-flate2-gzip-members` — Diagnose truncated Rust gzip imports with flate2. Decode all concatenated members, verify later trai
+- `sickn33-rust-globset-path-separators` — Match direct children and recursive paths explicitly with Rust globset. Check literal separators and
+- `sickn33-rust-loom-atomic-publication` — Use when a Rust reader sees a ready flag but stale data, or when atomic ordering needs a reproducibl
+- `sickn33-rust-migration` — Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibilit
+- `sickn33-rust-ndarray-row-major-output` — Preserve row-major output from Rust ndarray views. Verify shape, strides, and element order after tr
+- `sickn33-rust-petgraph-node-index-lifetimes` — Preserve Rust petgraph node lookups across removal. Reproduce compact graph index moves and verify s
+- `sickn33-rust-pro` — Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready sy
+- `sickn33-rust-rayon-par-bridge-order` — Preserve source order when Rust Rayon par_bridge processes a sequential iterator. Retain input posit
+- `sickn33-rust-reqwest-etag-revalidation` — Handle reqwest conditional GET responses using a stored ETag and JSON body. Reuse the representation
+- `sickn33-rust-roxmltree-expanded-names` — Match Rust XML elements and attributes by namespace URI and local name with roxmltree. Verify prefix
+- `sickn33-rust-semver-prerelease-selection` — Select Rust semver prereleases for a named release line. Verify VersionReq admission for preview ver
+- `sickn33-rust-serde-field-alias-conflicts` — Migrate renamed JSON fields in Rust Serde. Test alias collisions and accept agreeing old and new key
+- `sickn33-rust-serde-partial-updates` — Preserve omitted, null, and supplied fields in Rust Serde JSON partial updates. Use when a missing p
+- `sickn33-rust-slice-duplicate-key-ranges` — Find every duplicate key or a bounded window in a Rust sorted slice. Use partition_point to preserve
+- `sickn33-rust-tokio-broadcast-lag` — Recover a Tokio broadcast receiver after Lagged. Verify retained messages, resynchronize revisioned 
+- `sickn33-rust-tokio-cancellation-safe-io` — Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrup
+- `sickn33-rust-tokio-child-timeout-cleanup` — Clean up a Tokio child process after an elapsed wait. Preserve ownership, request termination, and v
+- `sickn33-rust-tokio-interval-missed-ticks` — Choose and test Tokio interval behavior after missed ticks. Prevent unintended catch-up bursts and p
+- `sickn33-rust-tokio-mpsc-send-cancellation` — Keep an owned message when a Tokio mpsc send loses a select race. Reserve capacity first and verify 
+- `sickn33-rust-tokio-notify-waiter-registration` — Prevent stranded Tokio Notify waiters in a multi-consumer queue. Register before checking state and 
+- `sickn33-rust-tokio-watch-updates` — Fix Tokio watch receivers that apply a state twice or expect every update. Handle initial snapshots,
+- `sickn33-rust-tower-service-readiness` — Repair Tower middleware that polls one Rust service handle and calls a clone. Keep readiness, backpr
+- `sickn33-rust-tracing-async-spans` — Use when Rust tracing assigns async events to the wrong request, a span guard crosses await, or spaw
+- `sickn33-rust-tree-sitter-queries` — Use when a native Tree-sitter query captures nested syntax unexpectedly, a grammar update breaks a p
+- `sickn33-rust-utf8-incremental-decoding` — Decode Rust UTF-8 across byte chunks without corrupting split characters. Verify decoder state, malf
+- `sickn33-rust-vectored-short-writes` — Repair Rust vectored writes that silently emit only part of a frame. Advance IoSlice buffers across 
+- `sickn33-rust-yrs-shared-map-identity` — Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps indepen
+- `sickn33-scala-pro` — Master enterprise-grade Scala development with functional programming, distributed systems, and big 
+- `sickn33-skill-rails-upgrade` — Analyze Rails apps and provide upgrade assessments
+- `sickn33-swift-concurrency-expert` — Review and fix Swift concurrency issues such as actor isolation and Sendable violations.
+- `sickn33-swiftui-expert-skill` — Write, review, and refactor SwiftUI for iOS or macOS, covering data flow, view composition, performa
+- `sickn33-swiftui-liquid-glass` — Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order.
+- `sickn33-swiftui-performance-audit` — Audit SwiftUI performance issues from code review and profiling evidence.
+- `sickn33-swiftui-ui-patterns` — Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens.
+- `sickn33-swiftui-view-refactor` — Refactor SwiftUI views into smaller components with stable, explicit data flow.
+- `sickn33-systems-programming-rust-project` — You are a Rust project architecture expert specializing in scaffolding production-ready Rust applica
+- `sickn33-tailwind-design-system` — Build production-ready design systems with Tailwind CSS, including design tokens, component variants
+- `sickn33-tailwind-patterns` — Tailwind CSS v4 principles. CSS-first configuration, container queries, modern patterns, design toke
+- `sickn33-temporal-golang-pro` — Use when building durable distributed systems with Temporal Go SDK. Covers deterministic workflow ru
+- `sickn33-temporal-python-pro` — Master Temporal workflow orchestration with Python SDK. Implements durable workflows, saga patterns,
+- `sickn33-temporal-python-testing` — Comprehensive testing approaches for Temporal workflows using pytest, progressive disclosure resourc
+- `sickn33-text-to-html-converter` — Text to HTML Converter. Use when working with plain text and optional structure preferences.
+- `sickn33-transformers-js` — Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScrip
+- `sickn33-trtc-chat-android` — Android Chat (IM) integration for TUIKit: View/Compose UI integration, customization, troubleshootin
+- `sickn33-trtc-chat-ios` — Integrate or troubleshoot Tencent TUIChatKit for iOS, tracing UIKit and SwiftUI components, configur
+- `sickn33-typescript-advanced-types` — Comprehensive guidance for mastering TypeScript's advanced type system including generics, condition
+- `sickn33-typescript-expert` — TypeScript and JavaScript expert. Use when diagnosing TypeScript compiler errors or slow type checks
+- `sickn33-typescript-isolated-declaration-exports` — Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a d
+- `sickn33-typescript-pro` — Master TypeScript with advanced types, generics, and strict type safety. Handles complex type system
+- `sickn33-unity-ai-game-creator` — Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene bluepr
+- `sickn33-unity-animation` — Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, 
+- `sickn33-unity-build-pipeline` — Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.
+- `sickn33-unity-build-size` — Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed textu
+- `sickn33-unity-csharp-scripting` — Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GU
+- `sickn33-unity-developer` — Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Maste
+- `sickn33-unity-ecs-patterns` — Production patterns for Unity's Data-Oriented Technology Stack (DOTS) including Entity Component Sys
+- `sickn33-unity-input-system` — Wires Unity 6.3 LTS player input with the Input System package: .inputactions assets, action maps, P
+- `sickn33-unity-navmesh` — Unity 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMe
+- `sickn33-unity-physics` — Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer 
+- `sickn33-unity-scriptableobjects` — Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runt
+- `sickn33-unity-tilemap-2d` — Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Til
+- `sickn33-unreal-behavior-trees` — Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with
+- `sickn33-unreal-blueprints` — Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event
+- `sickn33-unreal-cpp-gameplay` — Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework,
+- `sickn33-unreal-engine-cpp-pro` — Expert guide for Unreal Engine 5.x C++ development, covering UObject hygiene, performance patterns, 
+- `sickn33-unreal-enhanced-input` — Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IM
+- `sickn33-unreal-niagara` — Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Bluep
+- `sickn33-unreal-packaging` — Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunU
+- `sickn33-update-swiftui-apis` — Scan Apple's SwiftUI documentation for deprecated APIs and update the SwiftUI Expert Skill with mode
+- `sickn33-upgrading-expo` — Guidelines for upgrading Expo SDK versions and fixing dependency issues
+- `sickn33-vercel-react-view-transitions` — Guide React and Next.js view transitions, shared element animations, route transitions, transition t
+- `sickn33-wasm-component-wit-compatibility` — Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-chec
+- `sickn33-write-swift` — Write and review modern Swift with value types, concurrency, protocols, API design, memory managemen
+- `sickn33-xss-html-injection` — Execute comprehensive client-side injection vulnerability assessments on web applications to identif
+- `sickn33-zustand-store-ts` — Create Zustand stores following established patterns with proper TypeScript types and middleware.
+- `wshobson-angular-migration` — Migrate from AngularJS to Angular using hybrid mode, incremental component rewriting, and dependency
+- `wshobson-async-python-patterns` — Master Python asyncio, concurrent programming, and async/await patterns for high-performance applica
+- `wshobson-dotnet-backend-patterns` — Master C#/.NET backend development patterns for building robust APIs, MCP servers, and enterprise ap
+- `wshobson-fastapi-templates` — Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensiv
+- `wshobson-godot-gdscript-patterns` — Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use wh
+- `wshobson-javascript-testing-patterns` — Implement comprehensive testing strategies using Jest, Vitest, and Testing Library for unit tests, i
+- `wshobson-mobile-android-design` — Master Material Design 3 and Jetpack Compose patterns for building native Android apps. Use when des
+- `wshobson-mobile-ios-design` — Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. Use when de
+- `wshobson-modern-javascript-patterns` — Master ES6+ features including async/await, destructuring, spread operators, arrow functions, promis
+- `wshobson-nextjs-app-router-patterns` — Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data 
+- `wshobson-nodejs-backend-patterns` — Build production-ready Node.js backend services with Express/Fastify, implementing middleware patter
+- `wshobson-python-anti-patterns` — Use this skill when reviewing Python code for common anti-patterns to avoid. Use as a checklist when
+- `wshobson-python-background-jobs` — Python background job patterns including task queues, workers, and event-driven architecture. Use wh
+- `wshobson-python-code-style` — Python code style, linting, formatting, naming conventions, and documentation standards. Use when wr
+- `wshobson-python-configuration` — Python configuration management via environment variables and typed settings. Use when externalizing
+- `wshobson-python-design-patterns` — Python design patterns including KISS, Separation of Concerns, Single Responsibility, and compositio
+- `wshobson-python-error-handling` — Python error handling patterns including input validation, exception hierarchies, and partial failur
+- `wshobson-python-observability` — Python observability patterns including structured logging, metrics, and distributed tracing. Use wh
+- `wshobson-python-packaging` — Create distributable Python packages with proper project structure, setup.py/pyproject.toml, and pub
+- `wshobson-python-performance-optimization` — Profile and optimize Python code using cProfile, memory profilers, and performance best practices. U
+- `wshobson-python-project-structure` — Python project organization, module architecture, and public API design. Use when setting up new pro
+- `wshobson-python-resilience` — Python resilience patterns including automatic retries, exponential backoff, timeouts, and fault-tol
+- `wshobson-python-resource-management` — Python resource management with context managers, cleanup patterns, and streaming. Use when managing
+- `wshobson-python-testing-patterns` — Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven developme
+- `wshobson-python-type-safety` — Python type safety with type hints, generics, protocols, and strict type checking. Use when adding t
+- `wshobson-react-modernization` — Upgrade React applications to latest versions, migrate from class components to hooks, and adopt con
+- `wshobson-react-native-architecture` — Build production React Native apps with Expo, navigation, native modules, offline sync, and cross-pl
+- `wshobson-react-native-design` — Master React Native styling, navigation, and Reanimated animations for cross-platform mobile develop
+- `wshobson-react-state-management` — Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when s
+- `wshobson-rust-async-patterns` — Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use
+- `wshobson-tailwind-design-system` — Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsi
+- `wshobson-temporal-python-testing` — Test Temporal workflows with pytest, time-skipping, and mocking strategies. Covers unit testing, int
+- `wshobson-typescript-advanced-types` — Master TypeScript's advanced type system including generics, conditional types, mapped types, templa
+- `wshobson-unity-ecs-patterns` — Master Unity ECS (Entity Component System) with DOTS, Jobs, and Burst for high-performance game deve
+
+## Code, testing & dev tooling (380)
+
+- `ajgeddes-bmad-document-project` — BROWNFIELD planning input. Scans an existing codebase READ-ONLY and writes project-documentation.md 
+- `alirez-api-design-reviewer` — Use for any PR or spec that adds or changes REST endpoints, before approving it. Lints conventions w
+- `alirez-api-test-suite-builder` — Use when asked to write API, integration or contract tests for REST endpoints. Builds the suite from
+- `alirez-code-to-prd` — Use when asked to write a PRD or product spec from an existing codebase (reverse-engineer requiremen
+- `alirez-code-tour` — Use when asked for a CodeTour .tour file or a step-by-step code walkthrough (onboarding, architectur
+- `alirez-codebase-onboarding` — Explain an unfamiliar repo: architecture brief and onboarding docs. Use whenever someone is new to a
+- `alirez-coding-agent-rollout` — Roll out Claude Code to a team: shared or managed settings, MCP and plugin approval, layered CLAUDE.
+- `alirez-cra-readiness` — Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyb
+- `alirez-git-worktree-manager` — Use when running several branches or agents in parallel on one repo. Creates worktrees with isolated
+- `alirez-google-workspace-cli` — Use for Google Workspace admin or automation from the gws CLI (Gmail, Drive, Sheets, Calendar, Docs,
+- `alirez-mcp-oauth-triage` — Use when an MCP connector that used to authenticate now fails (tool calls 401 after a good token exc
+- `alirez-merge` — Use to land the winning AgentHub branch, archive the others and clean up worktrees.
+- `alirez-monorepo-navigator` — Use for Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds, remote caching or a mult
+- `alirez-senior-backend` — Build and fix backend services: REST or GraphQL APIs, auth, microservices, PostgreSQL queries, migra
+- `alirez-senior-frontend` — Build and review React, Next.js, TypeScript or Tailwind frontends: components, scaffolding, performa
+- `alirez-senior-fullstack` — Start a fullstack project or audit a codebase: pick a stack (Next.js, FastAPI, MERN, Django), scaffo
+- `alirez-spec-to-repo` — Use when the user says 'build me an app', 'create a project from this spec', 'scaffold a new repo', 
+- `alirez-strict-api` — Use when the user says 'no hallucinations', 'verify APIs' or 'don't invent functions', or code depen
+- `alirez-tdd-guide` — Test-first development and test generation for Jest, Pytest, JUnit, Vitest or Mocha: red-green-refac
+- `alirez-tech-debt-tracker` — Find, rank and track tech debt in a codebase. Use whenever the user asks what to refactor first, pla
+- `kwp-build-zoom-meeting-sdk-app` — Reference skill for Zoom Meeting SDK. Use after routing to a meeting-embed workflow when implementin
+- `kwp-build-zoom-rest-api-app` — Reference skill for Zoom REST API. Use after choosing an API-based workflow when you need endpoint s
+- `kwp-build-zoom-video-sdk-app` — Reference skill for Zoom Video SDK. Use after routing to a custom-session workflow when the user nee
+- `kwp-code-review` — Review code changes for security, performance, and correctness. Trigger with a PR URL or diff, "revi
+- `kwp-debug` — Structured debugging session — reproduce, isolate, diagnose, and fix. Trigger with an error message 
+- `kwp-debug-zoom` — Debug a broken Zoom integration by isolating the failure point and routing into the right Zoom refer
+- `kwp-debug-zoom-integration` — Debug broken Zoom implementations quickly. Use when auth, webhooks, SDK joins, MCP transport, or rea
+- `kwp-plan-zoom-product` — Choose the right Zoom building surface for a use case and explain the tradeoffs clearly. Use when de
+- `kwp-probe-sdk` — Reference skill for Zoom Probe SDK. Use after routing to a preflight workflow when testing browser c
+- `kwp-rivet-sdk` — Reference skill for Zoom Rivet SDK. Use after routing to a Rivet-based server workflow when implemen
+- `kwp-setup-zoom-oauth` — Implement Zoom authentication correctly. Use when setting up app credentials, choosing an OAuth gran
+- `kwp-setup-zoom-webhooks` — Reference skill for Zoom webhooks. Use after routing to an event-driven workflow when implementing s
+- `kwp-setup-zoom-websockets` — Reference skill for Zoom WebSockets. Use after routing to a low-latency event workflow when persiste
+- `kwp-tech-debt` — Identify, categorize, and prioritize technical debt. Trigger with "tech debt", "technical debt audit
+- `kwp-ui-toolkit-web` — Reference skill for Zoom Video SDK UI Toolkit. Use after routing to a web video workflow when you wa
+- `kwp-zoom-apps-sdk` — Reference skill for Zoom Apps SDK. Use after routing to an in-client app workflow when building web 
+- `kwp-zoom-cobrowse-sdk` — Reference skill for Zoom Cobrowse SDK. Use after routing to a collaborative-support workflow when im
+- `kwp-zoom-oauth` — Reference skill for Zoom authentication. Use after routing to an auth workflow when choosing app cre
+- `mohit-ai-code-review` — Review AI-authored code for its characteristic failure modes — plausible-but-wrong logic, hallucinat
+- `mohit-api-docs-writer` — Write clear, developer-facing API documentation. Use when asked to document an API endpoint, write A
+- `mohit-api-for-yourself` — Publish 'how to work with me' as a literal API spec — endpoints (what to ask me for and what you'll 
+- `mohit-api-test-plan` — Plan tests for an API endpoint or service — functional, negative, and contract. Use when asked to te
+- `mohit-api-versioning-strategy` — Write an API versioning strategy document for a service or API platform. Use when asked to define ve
+- `mohit-async-standup-compiler` — Compile the team's REAL updates into one async standup — pull what people posted in Slack (and moved
+- `mohit-cn-cross-border-unit-economics` — Work out the profit on one cross-border order for a Chinese seller (跨境单件利润核算): selling price down to
+- `mohit-cn-unit-work-summary` — Write a work summary for a department in a Chinese government body or public institution (单位工作总结): t
+- `mohit-code-explainer` — Explain what a piece of code does in plain English, at the depth the reader needs. Use when asked to
+- `mohit-code-review-checklist` — Generate a tailored code review checklist for any pull request based on the language, type of change
+- `mohit-code-review-guide` — Review a pull request or diff like a thoughtful senior engineer — prioritized, kind, and focused on 
+- `mohit-code-simplification` — Simplify code that works — remove speculative abstraction, dead flexibility, and needless indirectio
+- `mohit-debugging-log-analyser` — Parse error logs, stack traces, and crash reports into a structured root cause diagnosis. Use when a
+- `mohit-first-issue-designer` — Use when asked to create good first issues, prepare a repo for new contributors, turn a roadmap into
+- `mohit-frontend-design-pointer` — Point to Anthropic's frontend-design skill and explain when to use it. Use when asked how to install
+- `mohit-git-troubleshooter` — Diagnose a tangled git situation and give the exact, safe commands to fix it. Use when asked to undo
+- `mohit-github-repo-vitals` — Read a GitHub repository's vital signs with keyless curl — commit recency, release cadence, issue/PR
+- `mohit-i18n-readiness-review` — Review a product/codebase for internationalization readiness before you localize. Use when asked if 
+- `mohit-incremental-implementation` — Build in small, individually-verified increments that each leave the system working — instead of big
+- `mohit-microservices-decomposition` — Design a microservices decomposition for a monolith or new system, defining service boundaries, owne
+- `mohit-playwright-cli-pointer` — Point to Microsoft's playwright-cli and its skill, and explain when to use it. Use when asked how to
+- `mohit-pr-description-live` — Write a PR description grounded in the REAL diff — read the branch's actual changes via the GitHub c
+- `mohit-pr-description-writer` — Write a clear, structured pull request description from a git diff, branch summary, or commit list. 
+- `mohit-prompt-debugging` — Figure out why a prompt isn't working and fix it — diagnose the actual failure (ambiguity, missing c
+- `mohit-refactoring-plan` — Plan a safe, incremental refactor of messy code without changing behavior. Use when code needs restr
+- `mohit-regex-builder` — Build a regular expression from a plain-English description, or explain an existing one. Use when as
+- `mohit-self-host-packager` — Use when asked to make a project self-hostable, package an app for Docker, write a docker-compose se
+- `mohit-service-catalog-entry` — Write a service catalog entry for a microservice or internal platform service — covering service ide
+- `mohit-tdd-workflow` — Drive a feature with a disciplined test-driven development loop — red, green, refactor. Use when imp
+- `mohit-uk-payslip-tax-code-decoder` — Explain a UK payslip line by line and check the tax code against the person's circumstances as they 
+- `mohit-unit-economics` — Model the unit economics of a business — CAC, LTV, payback, contribution margin — from real inputs. 
+- `mohit-vuln-triage` — Triage a vulnerability or scanner finding — assess real severity, exploitability, and how urgently t
+- `phuryn-code-review` — Moved to phuryn/product-engineering, where it is maintained in the ai-shipping plugin; this copy say
+- `rebecca-frontend-design` — Create distinctive, production-grade frontend interfaces with high design quality. Covers design thi
+- `rebecca-github-readme` — Generate, audit, or update GitHub READMEs with project-type-aware structure, voice calibration, and 
+- `sickn33-a2a-card-lint` — Lint an A2A card before publishing its discovery URL.
+- `sickn33-acp-feed-lint` — Lint an ACP product feed before uploading it.
+- `sickn33-address-github-comments` — Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CL
+- `sickn33-agent-qa-debug-fix` — Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code wit
+- `sickn33-agent-storefront-lint` — Lint storefront discovery documents and advertised free routes before release.
+- `sickn33-ai-code-generation-guardrails` — Use when reviewing AI-generated code before merge or execution: plan AST/security checks, isolated b
+- `sickn33-ai-code-review-triage` — Review AI-authored pull requests when line-by-line reading no longer scales; separate defect detecti
+- `sickn33-ai-coding-agent-guardrails` — Secure AI coding agents (Claude Code, Cursor, Codex, Copilot) with permission boundaries, secret pro
+- `sickn33-ai-native-cli` — Design spec with 98 rules for building CLI tools that AI agents can safely use. Covers structured JS
+- `sickn33-animated-github-profile` — Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, a
+- `sickn33-api-analyzer` — Validates whether an API request is correct based on provided inputs (method, URL, headers, body, au
+- `sickn33-api-and-interface-design` — Guides stable API and interface design. Use when designing APIs, module boundaries, or any public in
+- `sickn33-api-contract-testing` — Design and review API contract tests across providers and consumers. Use for schema changes, compati
+- `sickn33-api-design-principles` — Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs th
+- `sickn33-api-designer` — Design a REST API from requirements. Use for resource boundaries, endpoint contracts, pagination, er
+- `sickn33-api-documentation` — API documentation workflow for generating OpenAPI specs, creating developer guides, and maintaining 
+- `sickn33-api-documentation-generator` — Generate comprehensive, developer-friendly API documentation from code, including endpoints, paramet
+- `sickn33-api-documenter` — Master API documentation with OpenAPI 3.1, AI-powered tools, and modern developer experience practic
+- `sickn33-api-endpoint-builder` — Builds reviewable REST API endpoint scaffolds with validation, error handling, authentication, and d
+- `sickn33-api-fuzzing-bug-bounty` — Provide comprehensive techniques for testing REST, SOAP, and GraphQL APIs during bug bounty hunting 
+- `sickn33-api-integration` — Designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integrat
+- `sickn33-api-integration-architect` — Design, implement, debug, and optimize API integrations with expert-level patterns for REST, GraphQL
+- `sickn33-api-onboarding` — Reduce time-to-first-API-call (TTFAC) by optimizing every step of the developer onboarding journey. 
+- `sickn33-api-patterns` — API design principles and decision-making. REST vs GraphQL vs tRPC selection, response formats, vers
+- `sickn33-api-rate-limit-handler` — Implement bounded, idempotency-aware API throttling, backoff, and retry handling for 429 and transie
+- `sickn33-api-sdk-generator` — Generates client SDK code, API wrapper libraries, request/response models, and language-specific usa
+- `sickn33-api-security` — Authorized security assessment of REST, GraphQL, WebSocket, and SOAP APIs: discovery, authentication
+- `sickn33-api-security-best-practices` — Implement secure API design patterns including authentication, authorization, input validation, rate
+- `sickn33-api-security-testing` — API security testing workflow for REST and GraphQL APIs covering authentication, authorization, rate
+- `sickn33-api-testing-observability-api-mock` — You are an API mocking expert specializing in realistic mock services for development, testing, and 
+- `sickn33-apple-container` — Build, run, and manage OCI/Linux containers as lightweight per-container VMs on Apple-silicon macOS 
+- `sickn33-awt-e2e-testing` — Specify and verify a browser scenario for a configured AI Watch Tester or Playwright runner.
+- `sickn33-babysit-pr` — Babysit a pull request through its bot review rounds: verify, fix, reply, resolve. Use for any babys
+- `sickn33-backend-architect` — Expert backend architect specializing in scalable API design, microservices architecture, and distri
+- `sickn33-backend-dev-guidelines` — You are a senior backend engineer operating production-grade services under strict architectural and
+- `sickn33-backend-development-feature-development` — Plan and implement a backend feature across services, storage and rollout stages. Use for service co
+- `sickn33-backend-security-coder` — Expert in secure backend coding practices specializing in input validation, authentication, and API 
+- `sickn33-brooks-debt` — Tech debt assessment that identifies, classifies, and prioritizes maintainability problems — helping
+- `sickn33-brooks-lint` — AI code reviewer grounded in classic software engineering books for catching design smells, coupling
+- `sickn33-bullmq-specialist` — BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in No
+- `sickn33-c4-architecture-c4-architecture` — Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bot
+- `sickn33-c4-code` — Expert C4 Code-level documentation specialist. Analyzes code directories to create comprehensive C4 
+- `sickn33-cc-skill-backend-patterns` — Backend architecture patterns, API design, database optimization, and server-side best practices for
+- `sickn33-cc-skill-coding-standards` — Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node
+- `sickn33-cc-skill-frontend-patterns` — Frontend development patterns for React, Next.js, state management, performance optimization, and UI
+- `sickn33-chatcut-video-editor` — Connect to ChatCut's official MCP server and agent plugin (pinned by commit) to edit real footage by
+- `sickn33-claimable-postgres` — Provision instant temporary Postgres databases via Claimable Postgres by Neon (neon.new) with no log
+- `sickn33-cld-api` — Build apps with the Claude API or Anthropic SDK. TRIGGER when: code imports `anthropic`/`@anthropic-
+- `sickn33-cld-code-expert` — Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, 
+- `sickn33-cld-code-guide` — To provide a comprehensive reference for configuring and using Claude Code (the agentic coding tool)
+- `sickn33-clean-code` — This skill embodies the principles of "Clean Code" by Robert C. Martin (Uncle Bob). Use it to transf
+- `sickn33-clean-code-guard` — Review generated or changed production code with Clean Code, SOLID, DRY, KISS, YAGNI, and LLM-specif
+- `sickn33-coda-automation` — Automate Coda tasks via Rube MCP (Composio): manage docs, pages, tables, rows, formulas, permissions
+- `sickn33-code-audit` — Authorized source-code security review and SAST workflows: Semgrep and CodeQL pattern hunting, dange
+- `sickn33-code-documentation-code-explain` — You are a code education expert specializing in explaining complex code through clear narratives, vi
+- `sickn33-code-documentation-doc-generate` — Compatibility alias of documentation-generation-doc-generate. Generate scoped documentation from ver
+- `sickn33-code-of-conduct` — Build a human-reviewed conduct register after context-first intake. Use when an SME needs policy ack
+- `sickn33-code-polish` — Rewrites unprofessional code comments into clear ones and performs non-semantic cleanup. Use to prof
+- `sickn33-code-refactoring-context-restore` — Compatibility alias of context-management-context-restore. Resume interrupted project work from hand
+- `sickn33-code-refactoring-refactor-clean` — You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and 
+- `sickn33-code-refactoring-tech-debt` — Identify technical debt from actual code and change history, estimate its impact, and prioritize bou
+- `sickn33-code-review` — 'Review this', 'find bugs', 'is this fix safe': review code for defects that matter, correctness fir
+- `sickn33-code-review-ai-ai-review` — Review pull requests with source inspection, available static analysis and evidence-backed AI assist
+- `sickn33-code-review-and-quality` — Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by y
+- `sickn33-code-review-checklist` — Comprehensive checklist for conducting thorough code reviews covering functionality, security, perfo
+- `sickn33-code-review-sensei` — Expert code reviewer that catches bugs, security issues, performance problems, and design flaws with
+- `sickn33-code-reviewer` — Elite code review expert specializing in modern AI-powered code
+- `sickn33-code-showcase-core-components` — Apply the ChrisWiles code-showcase component and token conventions when the target project actually 
+- `sickn33-code-showcase-systematic-debugging` — Four-phase debugging methodology with root cause analysis. Use when investigating bugs, fixing test 
+- `sickn33-code-showcase-testing-patterns` — Use when writing Jest tests for React Native screens with theme providers, mocked GraphQL hooks or r
+- `sickn33-code-simplification` — Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use wh
+- `sickn33-code-simplifier` — Simplifies and refines code for clarity, consistency, and maintainability while preserving all funct
+- `sickn33-codebase-audit-pre-push` — Deep audit before GitHub push: removes junk files, dead code, security holes, and optimization issue
+- `sickn33-codebase-aware-ui-prompts` — Transform product requirements into precise, architecture-preserving UI implementation prompts for C
+- `sickn33-codebase-cleanup-deps-audit` — Prepare a dependency cleanup report with direct and transitive risks, license findings, upgrade prio
+- `sickn33-codebase-cleanup-refactor-clean` — Prioritize technical debt across a codebase. Plan incremental refactors across modules, identify dup
+- `sickn33-codebase-cleanup-tech-debt` — Compatibility alias of code-refactoring-tech-debt. Estimate technical debt from code and change hist
+- `sickn33-codebase-design` — Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module'
+- `sickn33-codebase-onboarding` — Onboard a developer to a repository using Ontoly graph summaries. Use when asked to explain a new co
+- `sickn33-codebase-to-wordpress-converter` — Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, a
+- `sickn33-comprehensive-review-pr-enhance` — Generate structured PR descriptions from diffs, add review checklists, risk assessments, and test co
+- `sickn33-container-hardening` — Secure Docker images and container runtime configurations.
+- `sickn33-container-registries` — Manage container registries including ECR, ACR, GCR, and Docker Hub.
+- `sickn33-convex-backend` — Build reactive backends with Convex functions, schema validation, auth integration, and deployment w
+- `sickn33-copilot-sdk` — Build applications that programmatically interact with GitHub Copilot. The SDK wraps the Copilot CLI
+- `sickn33-cowork-to-code-bridge` — Use an already-installed, independently verified cowork-to-code bridge to run narrowly approved acti
+- `sickn33-create-branch` — Create a git branch following Sentry naming conventions. Use when asked to "create a branch", "new b
+- `sickn33-cypress-skill` — Generates production-grade Cypress E2E and component tests in JavaScript or TypeScript. Supports loc
+- `sickn33-debug-buttercup` — All pods run in namespace crs. Use when pods in the crs namespace are in CrashLoopBackOff, OOMKilled
+- `sickn33-debugger` — Investigate a reproducible error or failing test, test root-cause hypotheses, implement a scoped fix
+- `sickn33-debugging-and-error-recovery` — Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match ex
+- `sickn33-debugging-code` — Interactively debug source code — set breakpoints, step through execution line by line, inspect live
+- `sickn33-debugging-strategies` — Transform debugging from frustrating guesswork into systematic problem-solving with proven strategie
+- `sickn33-debugging-toolkit` — Use when working with debugging toolkit smart debug (Alias for debugging-toolkit-smart-debug)
+- `sickn33-debugging-toolkit-smart-debug` — Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scope
+- `sickn33-design-taste-frontend` — Use when building high-agency frontend interfaces with strict design taste, calibrated color, respon
+- `sickn33-distributed-debugging-debug-trace` — You are a debugging expert specializing in setting up comprehensive debugging environments, distribu
+- `sickn33-distributed-tracing` — Implement distributed tracing with Jaeger and Tempo for request flow visibility across microservices
+- `sickn33-docs-architect` — Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design
+- `sickn33-documentation-and-adrs` — Records decisions and documentation. Use when making architectural decisions, changing public APIs, 
+- `sickn33-docusign-automation` — Automate DocuSign tasks via Rube MCP (Composio): templates, envelopes, signatures, document manageme
+- `sickn33-drizzle-orm-expert` — Expert in Drizzle ORM for TypeScript — schema design, relational queries, migrations, and serverless
+- `sickn33-e2e` — Write, run and debug e2e tests for web and iOS/Android apps that mix plain-language agent steps with
+- `sickn33-e2e-testing` — End-to-end testing workflow with Playwright for browser automation, visual regression, cross-browser
+- `sickn33-e2e-testing-patterns` — Build reliable, fast, and maintainable end-to-end test suites that provide confidence to ship code q
+- `sickn33-embedded-agents-agent-sdk` — Only when the Agent SDK is asked for, an agent needs Claude Code's own tools, or the app already run
+- `sickn33-embedded-agents-messages-api` — Building, adding or wiring up an agent or an agent chat inside a Next.js app: embed Claude agents on
+- `sickn33-entropy-box` — Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into grounded workflows v
+- `sickn33-error-debugging-error-analysis` — Compatibility alias of error-diagnostics-error-analysis. Investigate distributed failures and trace 
+- `sickn33-error-debugging-error-trace` — You are an error tracking and observability expert specializing in implementing comprehensive error 
+- `sickn33-error-debugging-multi-agent-review` — Review a defined code diff from relevant correctness, authorization and performance perspectives; de
+- `sickn33-error-diagnostics-smart-debug` — Triage an incident from redacted stack traces, logs and deployment changes. Compare hypotheses and l
+- `sickn33-faf-expert` — Advanced .faf (Foundational AI-context Format) specialist. IANA-registered format, MCP server config
+- `sickn33-figma-automation` — Automate Figma tasks via Rube MCP (Composio): files, components, design tokens, comments, exports. A
+- `sickn33-finishing-a-development-branch` — Use when implementation is complete, all tests pass, and you need to decide how to integrate the wor
+- `sickn33-five-axis-code-review` — Five-axis code review checklist (correctness, security, readability, performance, test coverage) pro
+- `sickn33-fp-backend` — Functional programming patterns for Node.js/Deno backend development using fp-ts, ReaderTaskEither, 
+- `sickn33-fp-refactor` — Comprehensive guide for refactoring imperative TypeScript code to fp-ts functional patterns
+- `sickn33-framework-migration-code-migrate` — You are a code migration expert specializing in transitioning codebases between frameworks, language
+- `sickn33-frontend-api-integration-patterns` — Production-ready patterns for integrating frontend applications with backend APIs, including race co
+- `sickn33-frontend-architecture` — A portable, framework-agnostic architecture style for any React or React Native frontend. Organizes 
+- `sickn33-frontend-data-contracts` — A portable, framework-agnostic discipline for type safety at the network edge of any React or React 
+- `sickn33-frontend-design` — Design and implement a distinctive frontend within the product’s existing brand, accessibility, perf
+- `sickn33-frontend-dev-guidelines` — You are a senior frontend engineer operating under strict architectural and performance standards. U
+- `sickn33-frontend-developer` — Build React components, implement responsive layouts, and handle client-side state management. Maste
+- `sickn33-frontend-lighthouse` — Add a portable Lighthouse CI gate for production frontend builds with Core Web Vitals budgets, categ
+- `sickn33-frontend-mobile-development-component-scaffold` — Scaffold React and React Native components with TypeScript, accessibility, tests, styles, and docume
+- `sickn33-frontend-mobile-security-xss-scan` — Inspect frontend code for XSS injection points, unsafe DOM manipulation, and missing sanitization.
+- `sickn33-frontend-observability` — A portable, framework-agnostic field-side observability pattern for React or React Native integratio
+- `sickn33-frontend-optimistic-mutations` — A portable, framework-agnostic discipline for the write path of any React or React Native app using 
+- `sickn33-frontend-security-coder` — Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and 
+- `sickn33-frontend-seo` — A portable, framework-agnostic SEO system for any React or React Native-for-web frontend.
+- `sickn33-frontend-slides` — Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files.
+- `sickn33-frontend-slides-frontend-slides` — Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. U
+- `sickn33-frontend-ui-engineering` — Builds production-quality UIs. Use when building or modifying user-facing interfaces. Use when creat
+- `sickn33-gdb-cli` — GDB debugging assistant for AI agents - analyze core dumps, debug live processes, investigate crashe
+- `sickn33-gemini-api-dev` — Use this skill when building applications with Gemini API hosted models, including Gemini and Gemma 
+- `sickn33-gemini-api-integration` — Use when integrating Google Gemini API into projects. Covers model selection, multimodal inputs, str
+- `sickn33-gemini-interactions-api` — Build with the Gemini Interactions API for text, chat, multimodal generation, streaming, managed or 
+- `sickn33-gemini-live-api-dev` — Use this skill when building real-time, bidirectional streaming applications with the Gemini Live AP
+- `sickn33-gemini-omni-flash-api` — Use this skill for generative video editing, text-to-video, image-referenced video generation, and f
+- `sickn33-git-advanced-workflows` — Master advanced Git techniques to maintain clean history, collaborate effectively, and recover from 
+- `sickn33-git-archive-attribute-verification` — Fix Git source archives that include excluded files or omit required ones. Test committed export att
+- `sickn33-git-brief` — Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local 
+- `sickn33-git-commit-message` — Generates conventional-commit messages from staged changes: type prefix + English imperative subject
+- `sickn33-git-hooks-automation` — Master Git hooks setup with Husky, lint-staged, pre-commit framework, and commitlint. Automate code 
+- `sickn33-git-lfs-pointer-payload-audit` — Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local pay
+- `sickn33-git-name-status-path-parsing` — Read Git changed paths without losing quoted names or rename endpoints. Use for CI routing, change r
+- `sickn33-git-pr-review` — Generate a concise and structured PR description from commit history with minimal token usage
+- `sickn33-git-pr-workflows-git-workflow` — Orchestrate review, tests, commits, branch pushes, and pull-request creation with parallel agents. U
+- `sickn33-git-pr-workflows-onboard` — You are an **expert onboarding specialist and knowledge transfer architect** with deep experience in
+- `sickn33-git-pr-workflows-pr-enhance` — Improve pull request descriptions, reviewability, change scope, and supporting validation evidence.
+- `sickn33-git-pushing` — Safely stage, commit, and push intended git changes with conventional commit messages. Use for ordin
+- `sickn33-git-submodule-release-archive-coverage` — Compare delivered source-release member hashes with a required inventory captured from each exact pi
+- `sickn33-git-tree-path-portability-audit` — Find case and naming conflicts in a committed Git tree before a Windows, Linux, or macOS checkout ch
+- `sickn33-git-workflow` — Implement Git branching strategies, PR workflows, and release management patterns.
+- `sickn33-git-workflow-and-versioning` — Structures git workflow practices. Use when making any code change. Use when committing, branching, 
+- `sickn33-github` — Use the `gh` CLI for issues, pull requests, Actions runs, and GitHub API queries.
+- `sickn33-github-actions` — Build, test, and deploy applications using GitHub Actions workflows.
+- `sickn33-github-actions-advanced` — Design, debug, and harden GitHub Actions CI/CD workflows, including reusable workflows, matrix build
+- `sickn33-github-actions-debugger` — Specialized skill for diagnosing, analyzing, and fixing failing GitHub Actions workflows by parsing 
+- `sickn33-github-actions-templates` — Production-ready GitHub Actions workflow patterns for testing, building, and deploying applications.
+- `sickn33-github-automation` — Operate GitHub issues, pull requests, branches, checks, workflows, and permissions through Rube MCP.
+- `sickn33-github-issue-creator` — Turn error logs, screenshots, voice notes, and rough bug reports into crisp, developer-ready GitHub 
+- `sickn33-github-presence` — When the user wants to optimize their GitHub profile, README, or project discoverability. Trigger ph
+- `sickn33-github-workflow-automation` — Patterns for automating GitHub workflows with AI assistance, inspired by [Gemini CLI](https://github
+- `sickn33-gitlab-automation` — Automate GitLab project management, issues, merge requests, pipelines, branches, and user operations
+- `sickn33-gitlab-ci` — Configure GitLab CI/CD pipelines and runners for automated building, testing, and deployment.
+- `sickn33-gitlab-ci-patterns` — Comprehensive GitLab CI/CD pipeline patterns for automated testing, building, and deployment.
+- `sickn33-go-playwright` — Expert capability for robust, stealthy, and efficient browser automation using Playwright Go.
+- `sickn33-google-code-review` — Review code or prepare a change for review using Google's engineering practices: reviewer and author
+- `sickn33-google-drive-automation` — Lightweight Google Drive integration with standalone OAuth authentication. No MCP server required. F
+- `sickn33-graphql` — GraphQL gives clients exactly the data they need - no more, no less. One endpoint, typed schema, int
+- `sickn33-graphql-architect` — Master modern GraphQL with federation, performance optimization, and enterprise security. Build scal
+- `sickn33-graphql-schema` — GraphQL queries, mutations, and code generation patterns. Use when creating GraphQL operations, work
+- `sickn33-hasdata-cli` — Command-line access to search, scraping, and structured web data.
+- `sickn33-hf-cli` — Use the Hugging Face hf CLI to inspect Hub repositories, manage local downloads or prepare an author
+- `sickn33-http-status-code-tester` — HTTP Status Code Tester. Use when working with one or more HTTP(S) URLs.
+- `sickn33-hugging-face-cli` — Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, bucke
+- `sickn33-hunt-api-misconfig` — Hunt API security misconfiguration
+- `sickn33-hunt-fintech-graphql` — Hunt fintech-specific GraphQL vulnerabilities
+- `sickn33-hunt-graphql` — Hunting skill for graphql vulnerabilities.
+- `sickn33-hunt-grpc` — Hunt gRPC vulnerabilities
+- `sickn33-hunt-jwt-crypto` — Hunt JWT cryptographic failures
+- `sickn33-hunt-oauth` — Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting o
+- `sickn33-hunt-shadow-api` — Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management)
+- `sickn33-hunt-spa-api` — Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for br
+- `sickn33-hunt-websocket` — Hunt WebSocket vulnerabilities
+- `sickn33-hyperframes-cli` — Scaffold, inspect, preview and render HyperFrames projects; use local or explicitly authorized hoste
+- `sickn33-imagera-media` — Generate or edit images, video clips, voiceovers and music through the hosted Imagera MCP server, qu
+- `sickn33-improve-codebase-architecture` — Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill throug
+- `sickn33-interface-review` — Reviews a branch, pull request or uncommitted change for the interface problems it introduced or reg
+- `sickn33-jest-skill` — Generates Jest unit and integration tests in JavaScript or TypeScript. Covers mocking, snapshots, as
+- `sickn33-ldraw-cli-contracts` — CLI and output contracts: setup, review artifacts and failure behaviour, construction manuals (manua
+- `sickn33-linkedin-cli` — Use when automating LinkedIn via CLI: fetch profiles, search people/companies, send messages, manage
+- `sickn33-lint-and-validate` — Run configured lint and type checks, distinguish failures from checks that did not run, and report c
+- `sickn33-llm-api-purity-check` — Audit third-party LLM API proxies and gateways locally for hidden prompt injection, model substituti
+- `sickn33-logbrew-debug-production` — Debug a production error with LogBrew evidence: find the issue, read its stack and first release, pu
+- `sickn33-mac-api-connection-diagnostics` — Diagnose an API or website connection failure from a Mac with Kilobat's read-only JSON probes before
+- `sickn33-macos-menubar-tuist-app` — Build, refactor, or review SwiftUI macOS menubar apps that use Tuist.
+- `sickn33-markstream-vue2-cli` — Integrate markstream-vue2 into Vue CLI or Webpack 4 with export-map-safe CSS, CDN worker fallbacks, 
+- `sickn33-mcp-registry-lint` — Lint an MCP Registry manifest before publication.
+- `sickn33-microservices-patterns` — Master microservices architecture patterns including service boundaries, inter-service communication
+- `sickn33-mise-configurator` — Generate production-ready mise.toml setups for local development, CI/CD pipelines, and toolchain sta
+- `sickn33-mmx-cli` — Use mmx to generate text, images, video, speech, and music via the MiniMax AI platform. Use when the
+- `sickn33-mobbin` — Find real app screens, user flows and website sections on Mobbin through the Mobbin MCP server, to g
+- `sickn33-mongodb` — Administer MongoDB databases. Configure replica sets, sharding, and backups. Use when managing Mongo
+- `sickn33-monorepo-architect` — Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turb
+- `sickn33-monorepo-management` — Build efficient, scalable monorepos that enable code sharing, consistent tooling, and atomic changes
+- `sickn33-moodle-external-api-development` — This skill guides you through creating custom external web service APIs for Moodle LMS, following Mo
+- `sickn33-mysql` — Administer MySQL/MariaDB databases. Configure replication and optimize performance. Use when managin
+- `sickn33-n8n-code-tool` — Write and debug JavaScript or Python for the AI-callable n8n Custom Code Tool, including schemas, sa
+- `sickn33-neon-postgres` — Guides and best practices for working with Neon Serverless Postgres. Covers setup, connection method
+- `sickn33-neon-postgres-branches` — Choose and create the right Neon branch type for testing and development. Use when users ask about N
+- `sickn33-neon-postgres-egress-optimizer` — Diagnose and fix excessive Postgres egress (network data transfer) in a codebase.
+- `sickn33-npm-package-exports-audit` — Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to
+- `sickn33-npm-supply-chain-check` — Check one npm package before installing it: malware, version vulns, publisher changes, provenance ga
+- `sickn33-obsidian-cli` — Use the Obsidian CLI to read, create, search, and manage vault content, or to develop and debug Obsi
+- `sickn33-odoo-orm-expert` — Master Odoo ORM patterns: search, browse, create, write, domain filters, computed fields, and perfor
+- `sickn33-odoo-rpc-api` — Expert on Odoo's external JSON-RPC and XML-RPC APIs. Covers authentication, model calls, record CRUD
+- `sickn33-odoo-woocommerce-bridge` — Sync Odoo with WooCommerce: products, inventory, orders, and customers via WooCommerce REST API and 
+- `sickn33-openclaw-github-repo-commander` — 7-stage super workflow for GitHub repo audit, cleanup, PR review, and competitor analysis
+- `sickn33-orchestrate-batch-refactor` — Plan and execute large refactors with dependency-aware work packets and parallel analysis.
+- `sickn33-phase-gated-debugging` — Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root caus
+- `sickn33-plan-writing` — Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when im
+- `sickn33-playwright-skill` — Write and run scoped Playwright browser automation, responsive checks, screenshots and login-flow te
+- `sickn33-policy-as-code` — Implement policy as code with OPA, Sentinel, and Kyverno. Automate policy enforcement in CI/CD and i
+- `sickn33-postgres-best-practices` — Postgres performance optimization and best practices from Supabase. Use this skill when writing, rev
+- `sickn33-postgresql` — Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, perfo
+- `sickn33-postgresql-cli` — PostgreSQL interactive terminal (psql) reference and usage guide.
+- `sickn33-postgresql-devsec` — Administer PostgreSQL databases. Configure replication, backups, and performance tuning. Use when ma
+- `sickn33-postgresql-optimization` — PostgreSQL database optimization workflow for query tuning, indexing strategies, performance analysi
+- `sickn33-posthog-automation` — Automate PostHog tasks via Rube MCP (Composio): events, feature flags, projects, user profiles, anno
+- `sickn33-pr-merge-champion` — Optimize pull requests for quick approval and merging by ensuring clean diffs, comprehensive self-re
+- `sickn33-pr-writer` — Create pull requests following Sentry's engineering practices.
+- `sickn33-production-code-audit` — Audit an explicitly scoped codebase for evidenced security, correctness and performance issues; impl
+- `sickn33-push-skill-to-github` — Commit and push skill changes to the configured skills repository after review and validation.
+- `sickn33-pytest-skill` — Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and 
+- `sickn33-rayden-code` — Generate React code with Rayden UI components using correct props, tokens, and premium layout patter
+- `sickn33-receiving-code-review` — Code review requires technical evaluation, not emotional performance.
+- `sickn33-redis` — Configure Redis for caching and data storage. Set up clustering, persistence, and Sentinel. Use when
+- `sickn33-redis-cli` — Redis command-line interface (redis-cli) reference and usage guide. Use this skill whenever the user
+- `sickn33-repo-native-refactor` — Review diffs without editing, or perform evidence-based cleanup while preserving authorized behavior
+- `sickn33-requesting-code-review` — Use when completing tasks, implementing major features, or before merging to verify work meets requi
+- `sickn33-resolving-merge-conflicts` — Use when you need to resolve an in-progress git merge/rebase conflict.
+- `sickn33-robius-matrix-integration` — CRITICAL: Use for Matrix SDK integration with Makepad. Triggers on: Matrix SDK, sliding sync, Matrix
+- `sickn33-runapi-cli` — Generate AI images, videos, and music/audio from agents using the RunAPI CLI.
+- `sickn33-scrapingbee-cli` — Fetch web pages, crawl sites and get Google, Amazon, Walmart and YouTube data as JSON with the Scrap
+- `sickn33-sdk-dx` — Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experi
+- `sickn33-sendblue-api` — Send and receive iMessage, SMS, and RCS from application code via the Sendblue HTTP API — text, medi
+- `sickn33-sendblue-cli` — Send iMessage and SMS from the shell via the @sendblue/cli npm package — outbound sends, contact man
+- `sickn33-senior-frontend` — Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when b
+- `sickn33-senior-fullstack` — Coordinate full-stack implementation across interface, service, database and delivery boundaries usi
+- `sickn33-sentry-automation` — Automate Sentry tasks via Rube MCP (Composio): manage issues/events, configure alerts, track release
+- `sickn33-service-mesh` — Implement Istio and Linkerd service meshes. Configure mTLS, traffic management, and observability. U
+- `sickn33-shopify-automation` — Automate Shopify tasks via Rube MCP (Composio): products, orders, customers, inventory, collections.
+- `sickn33-simplify-code` — Review a diff for clarity and safe simplifications, then optionally apply low-risk fixes.
+- `sickn33-smart-git-automation` — Smart change detection, auto branch naming, and streamlined commit/PR workflow
+- `sickn33-spec-to-code-compliance` — Verifies code implements exactly what documentation specifies for blockchain audits. Use when compar
+- `sickn33-stripe-automation` — Automate Stripe tasks via Rube MCP (Composio): customers, charges, subscriptions, invoices, products
+- `sickn33-supabase-postgres-best-practices` — Use the Supabase agent-skills reference files for Postgres query plans, indexes, connection pooling 
+- `sickn33-super-code` — Standing house style to enforce dense, correct, and idiomatic code on all coding tasks. Minimizes co
+- `sickn33-systematic-debugging` — Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+- `sickn33-tapline-search-api` — Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON thr
+- `sickn33-tdd` — Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions 
+- `sickn33-tdd-orchestrator` — Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordina
+- `sickn33-tdd-workflow` — Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle.
+- `sickn33-tdd-workflows` — Use when working with tdd workflows tdd cycle (Alias for tdd-workflows-tdd-cycle)
+- `sickn33-tdd-workflows-tdd-cycle` — Use when working with tdd workflows tdd cycle
+- `sickn33-tdd-workflows-tdd-green` — Implement the minimal code needed to make failing tests pass in the TDD green phase.
+- `sickn33-tdd-workflows-tdd-red` — Generate failing tests for the TDD red phase to define expected behavior and edge cases.
+- `sickn33-tdd-workflows-tdd-refactor` — Use when working with tdd workflows tdd refactor
+- `sickn33-telegram-automation` — Automate Telegram tasks via Rube MCP (Composio): send messages, manage chats, share photos/documents
+- `sickn33-testdriver-e2e-testing` — Build E2E tests with TestDriver.ai, the AI code reviewer that runs every pull request in a real desk
+- `sickn33-track-management` — Use this skill when creating, managing, or working with Conductor tracks - the logical work units fo
+- `sickn33-trl-training` — Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Sup
+- `sickn33-trpc-fullstack` — Build end-to-end type-safe APIs with tRPC — routers, procedures, middleware, subscriptions, and Next
+- `sickn33-trtc` — Use for Tencent RTC (TRTC) requests: integrate, build, troubleshoot, price, migrate or query SDK/doc
+- `sickn33-trtc-sdk-log-analysis` — Manual SDK runtime troubleshooting workflow for TRTC, IM, TUI, application and crash logs.
+- `sickn33-ui-lint` — Quick automated lint — detects common design system violations in seconds
+- `sickn33-uncle-bob-craft` — Use when performing code review, writing or refactoring code, or discussing architecture; complement
+- `sickn33-unit-testing-test-generate` — Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case 
+- `sickn33-untangle-codebase` — Untangle a whole codebase in one pass, so agents working in it read less per change, break less with
+- `sickn33-upstash-redis` — Use the @upstash/redis HTTP client for caching, sessions, counters, and Redis data structures from s
+- `sickn33-using-git-worktrees` — Git worktrees create isolated workspaces sharing the same repository, allowing work on multiple bran
+- `sickn33-vexor-cli` — Semantic file discovery via `vexor`. Use whenever locating where something is implemented/loaded/def
+- `sickn33-vibe-code-auditor` — Audit rapidly generated or AI-produced code for structural flaws, fragility, and production risks.
+- `sickn33-vibe-code-cleanup` — Safe production cleanup and hardening for vibe-coded fullstack apps (Next.js, React, Node.js, etc.).
+- `sickn33-vibers-code-review` — Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, an
+- `sickn33-videodb-skills` — Upload, stream, search, edit, transcribe, and generate AI video and audio using the VideoDB SDK.
+- `sickn33-webmcp-lint` — Lint WebMCP registration evidence before deploying a page.
+- `sickn33-whatsapp-cloud-api` — Integracao com WhatsApp Business Cloud API (Meta). Mensagens, templates, webhooks HMAC-SHA256, autom
+- `sickn33-wiki-qa` — Answer repository questions grounded entirely in source code evidence. Use when user asks a question
+- `w95-code-review` — Review code for bugs, security vulnerabilities, performance issues, and maintainability. Trigger wit
+- `w95-tech-debt` — Identify, categorize, and prioritize technical debt. Trigger with "tech debt", "technical debt audit
+- `wshobson-api-design-principles` — Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs th
+- `wshobson-debugging-strategies` — Master systematic debugging techniques, profiling tools, and root cause analysis to efficiently trac
+- `wshobson-defi-protocol-templates` — Implement DeFi protocols with production-ready templates for staking, AMMs, governance, and flash lo
+- `wshobson-e2e-testing-patterns` — Master end-to-end testing with Playwright and Cypress to build reliable test suites that catch bugs,
+- `wshobson-git-advanced-workflows` — Master advanced Git workflows including rebasing, cherry-picking, bisect, worktrees, and reflog to m
+- `wshobson-github-actions-templates` — Create production-ready GitHub Actions workflows for automated testing, building, and deploying appl
+- `wshobson-gitlab-ci-patterns` — Build GitLab CI/CD pipelines with multi-stage workflows, caching, and distributed runners for scalab
+- `wshobson-microservices-patterns` — Design microservices architectures with service boundaries, event-driven communication, and resilien
+- `wshobson-monorepo-management` — Master monorepo management with Turborepo, Nx, and pnpm workspaces to build efficient, scalable mult
+- `wshobson-parallel-debugging` — Debug complex issues using competing hypotheses with parallel investigation, evidence collection, an
+- `wshobson-postgresql-table-design` — Use this skill when designing or reviewing a PostgreSQL-specific schema. Covers best-practices, data
+- `wshobson-track-management` — Use this skill when creating, managing, or working with Conductor tracks - the logical work units fo
+
+## 3D, game & hardware (148)
+
+- `sickn33-3d-science-shorts` — Create vertical science explainers with living stills or local procedural 3D, timed English narratio
+- `sickn33-3d-web-experience` — Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, Rea
+- `sickn33-blender-analog-found-footage-horror` — Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfectio
+- `sickn33-blender-animation` — Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera
+- `sickn33-blender-anime-style` — Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouett
+- `sickn33-blender-apocalypse-worlds` — Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien 
+- `sickn33-blender-asset-optimization` — Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, namin
+- `sickn33-blender-biome-worlds` — Biome and setting art direction for Blender covering underwater, desert, arctic, jungle, underground
+- `sickn33-blender-body-horror-style` — Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral ma
+- `sickn33-blender-brutalist-mood` — Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete
+- `sickn33-blender-camera-cinematography` — Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot 
+- `sickn33-blender-cartoon-style` — Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silh
+- `sickn33-blender-character-archetypes` — Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knigh
+- `sickn33-blender-character-artist` — AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animatio
+- `sickn33-blender-chibi-style` — Chibi and SD proportion art direction for Blender characters with oversized heads, simplified anatom
+- `sickn33-blender-cloth-sim` — Garment blockout, cloth simulation, pin groups, and bake to shape keys or caches for characters and 
+- `sickn33-blender-collision-proxy` — Collision proxy authoring for games including UCX/UHX naming, convex hulls, capsules, and simple col
+- `sickn33-blender-comic-book-style` — Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and hi
+- `sickn33-blender-compositing` — Blender compositor workflows for beauty stacks, render passes, color grade, glare, and delivery outp
+- `sickn33-blender-cosmic-eldritch-horror` — Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossi
+- `sickn33-blender-cozy-wholesome-mood` — Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes.
+- `sickn33-blender-creature-artist` — AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable ana
+- `sickn33-blender-dark-gritty-mood` — Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction fo
+- `sickn33-blender-director` — Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disc
+- `sickn33-blender-dream-surreal-mood` — Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood direction for Blender scenes.
+- `sickn33-blender-dream-weirdcore-style` — Dreamcore, weirdcore, and traumacore-inspired art direction for Blender with nostalgic wrongness, li
+- `sickn33-blender-environment-artist` — AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene compos
+- `sickn33-blender-export-pipeline` — Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, norm
+- `sickn33-blender-fantasy-worlds` — Fantasy world-building art direction for Blender covering medieval, high fantasy, dark fantasy, and 
+- `sickn33-blender-folk-horror-style` — Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and commun
+- `sickn33-blender-frutiger-aero-style` — Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimis
+- `sickn33-blender-genre-action-combat` — Art direction for action, hack-and-slash, beat 'em up, and fighting-game readable combat spaces and 
+- `sickn33-blender-genre-card-party-idle` — Art direction for card games, deck builders, party games, idle/incremental, educational, and rhythm 
+- `sickn33-blender-genre-metroidvania-roguelike` — Art direction for metroidvania, roguelike, and roguelite games in Blender with biome gates, room mod
+- `sickn33-blender-genre-narrative-vn` — Art direction for visual novel, interactive movie, walking simulator, and story-driven presentation 
+- `sickn33-blender-genre-open-world-sandbox` — Art direction for open world and sandbox games in Blender with biome landmarks, traversable scale, a
+- `sickn33-blender-genre-puzzle-platformer` — Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, 
+- `sickn33-blender-genre-racing-sports` — Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-sp
+- `sickn33-blender-genre-rpg` — Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blender including loot rarity reads an
+- `sickn33-blender-genre-shooter` — Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender
+- `sickn33-blender-genre-soulslike` — Art direction for soulslike games in Blender with monumental melancholy spaces, fog gates, bonfire l
+- `sickn33-blender-genre-stealth` — Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and c
+- `sickn33-blender-genre-strategy-sim` — Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim,
+- `sickn33-blender-genre-survival` — Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props
+- `sickn33-blender-geometry-nodes` — Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cable
+- `sickn33-blender-hair-groom` — Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card wor
+- `sickn33-blender-hand-painted-style` — Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and st
+- `sickn33-blender-hard-surface` — AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechani
+- `sickn33-blender-hd-2d-style` — HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and the
+- `sickn33-blender-historical-worlds` — Historical and period world art direction for Blender including Western, pirate, samurai/ninja, Viki
+- `sickn33-blender-horror-style` — Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla
+- `sickn33-blender-indie-horror-aesthetics` — Indie horror aesthetic pack for Blender covering Silent Hill, Fear to Fathom, Puppet Combo, corporat
+- `sickn33-blender-isometric-style` — Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera set
+- `sickn33-blender-lighting` — Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volume
+- `sickn33-blender-liminal-space-style` — Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong fa
+- `sickn33-blender-lod-pipeline` — Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via
+- `sickn33-blender-lookdev` — Look development loop for Blender assets combining materials, lighting, camera, and screenshot compa
+- `sickn33-blender-lowpoly-style` — Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fa
+- `sickn33-blender-manga-style` — Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screenton
+- `sickn33-blender-mascot-puppet-horror` — Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/f
+- `sickn33-blender-materials` — Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and
+- `sickn33-blender-meshy-3d` — Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing m
+- `sickn33-blender-minimalist-style` — Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and 
+- `sickn33-blender-modeler` — Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scen
+- `sickn33-blender-neon-retrofuturism` — Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, c
+- `sickn33-blender-noir-style` — Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome
+- `sickn33-blender-painterly-style` — Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pig
+- `sickn33-blender-physics-sim` — Rigid body, soft body, and destruction setups in Blender including constraints, cell fracture debris
+- `sickn33-blender-pixel-art-style` — Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-r
+- `sickn33-blender-procedural-modeling` — Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-f
+- `sickn33-blender-prop-artist` — Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable
+- `sickn33-blender-psx-horror-style` — PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and p
+- `sickn33-blender-qa-review` — Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audi
+- `sickn33-blender-realistic-style` — Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, hig
+- `sickn33-blender-rendering` — Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, 
+- `sickn33-blender-retopology` — Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and
+- `sickn33-blender-retro-16bit-style` — Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sp
+- `sickn33-blender-retro-8bit-style` — Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constrai
+- `sickn33-blender-rigging` — Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, 
+- `sickn33-blender-scene-assembly` — Large scene layout in Blender with collections, linking, overrides, streaming-friendly organization,
+- `sickn33-blender-sci-fi-punk-worlds` — Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, 
+- `sickn33-blender-sculpting` — Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha
+- `sickn33-blender-set-dressing` — Set dressing and environmental storytelling placement for interiors and exteriors using prop density
+- `sickn33-blender-stop-motion-craft-style` — Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physica
+- `sickn33-blender-stylized-style` — Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, 
+- `sickn33-blender-texture-workflow` — Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and text
+- `sickn33-blender-uv-workflow` — Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modu
+- `sickn33-blender-vector-style` — Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clari
+- `sickn33-blender-vegetation-artist` — Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and 
+- `sickn33-blender-vehicle-artist` — Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with 
+- `sickn33-blender-vfx-fx` — Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX se
+- `sickn33-blender-visual-console-eras` — Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, a
+- `sickn33-blender-voxel-style` — Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, a
+- `sickn33-firmware-analyst` — Expert firmware analyst specializing in embedded systems, IoT security, and hardware reverse enginee
+- `sickn33-gpu-server-management` — Set up and manage NVIDIA GPU servers for AI workloads
+- `sickn33-ldraw-aircraft` — Builds aircraft in any style: brief and datums, choosing a style, airframe topology (fuselage, wings
+- `sickn33-ldraw-animals-and-objects` — Design recognizable LDraw animals and objects from silhouette, joint placement and distinctive small
+- `sickn33-ldraw-buildings` — Builds buildings and streetscapes: the Copper Lane parameterized bookshop and house (storeys, roofs,
+- `sickn33-ldraw-commands` — Choose an LDraw Nova command to find parts, inspect colors, build, validate or finalize a model.
+- `sickn33-ldraw-connectors-and-snapping` — Connector evidence and snapping: LDCad shadow-library connectors loaded through pyldraw3, discoverin
+- `sickn33-ldraw-design-models` — Designs recognizable, varied models from a brief: silhouette and defining parts first, dedicated par
+- `sickn33-ldraw-engines` — Model piston and crank motion in a brick engine and check alignment through a full cycle.
+- `sickn33-ldraw-find-constructions-and-parts` — Research before and during planning: find construction lessons with knowledge search and knowledge s
+- `sickn33-ldraw-fix-build-errors` — Reads and acts on build, review and validate diagnostics: checks_passed, errors with their placement
+- `sickn33-ldraw-flexible-parts` — Builds and repairs mounted flexible parts with LSynth: hoses, pneumatic tubes, cables, bands, chains
+- `sickn33-ldraw-format` — LDraw records, transforms and specification sources: line types 0-5 syntax, transform matrices and c
+- `sickn33-ldraw-inspection-boards` — Lay out multiple LDraw inspection views on a consistent board to compare pivots, colors and assembli
+- `sickn33-ldraw-lifts-and-linkages` — Technic lifts, links and indexed controls: orientation-preserving (parallelogram) lifts, paddles, pa
+- `sickn33-ldraw-motion-studies` — Mechanism relations and the optional motion study: interface graphs, partitioning by rigidity, choos
+- `sickn33-ldraw-nova` — Build and visually check a brick model from a brief with LDraw Nova, including a parts list, assembl
+- `sickn33-ldraw-pivots-and-connections` — Inspect brick connections and test candidate pivots with fixed-camera images at several angles.
+- `sickn33-ldraw-ports-and-contracts` — Define mechanical interfaces for Technic modules and verify their joint contracts during assembly.
+- `sickn33-ldraw-reference` — Reference for the ldraw-nova command line and file formats: every ./ldraw-agent command and option, 
+- `sickn33-ldraw-render-views` — Renders a model or section with ldraw-xray render: --section, --view (home front back left right top
+- `sickn33-ldraw-review-and-deliver` — Reviews a built model visually and delivers it: review PLAN --outdir (BOM, previews, --views, --draf
+- `sickn33-ldraw-snot-construction` — Builds sideways (SNOT, studs not on top), the default construction for new models: choose a support 
+- `sickn33-ldraw-spacecraft` — Design an LDraw spacecraft around its silhouette, engine placement, cockpit and modular hull.
+- `sickn33-ldraw-suspension-steering` — Check the motion of a brick steering rack or suspension through its range of travel.
+- `sickn33-ldraw-technic` — Builds Technic models (beams, liftarms, pins, axles, gears, wheels) by naming ports: frame first, th
+- `sickn33-ldraw-transmissions` — Design and check a Technic gear train, including shaft spacing, ratios and support for worm drives.
+- `sickn33-ldraw-vehicles` — Plan an LDraw vehicle around the wheelbase and body outline, then review the proportions and dedicat
+- `sickn33-ldraw-write-plans` — Writes model.plan.json (or a generate.py that emits it): sections, steps and placements with id, ref
+- `sickn33-ldraw-xray` — Inspect a brick model in LeoCAD with cutaways, stud maps, exploded views and pose comparisons.
+- `sickn33-photopea-embedded-editor` — Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, laye
+- `sickn33-plc-program-design` — Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix
+- `sickn33-premium-3d-website` — Guidelines for building premium 3D websites, focusing on custom WebGL shaders, post-processing, phys
+- `sickn33-reel-zach-3d-films` — Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed 
+- `sickn33-remote-gpu-trainer` — Deploy, monitor, and debug long GPU jobs on RENTED/remote instances (AutoDL, RunPod, vast.ai, Lambda
+- `sickn33-scroll-3d-world` — Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through dioram
+- `sickn33-shader-glsl` — Use for shader glsl requests such as “write a fragment shader”, “make a GLSL gradient/noise/plasma b
+- `sickn33-shader-programming` — Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim an
+- `sickn33-shader-programming-glsl` — Expert guide for writing efficient GLSL shaders (Vertex/Fragment) for web and game engines, covering
+- `sickn33-spline-3d-integration` — Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding 
+- `sickn33-threejs-animation` — Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use wh
+- `sickn33-threejs-fundamentals` — Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up
+- `sickn33-threejs-geometry` — Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when 
+- `sickn33-threejs-gltf-loading` — Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and 
+- `sickn33-threejs-interaction` — Three.js interaction - raycasting, controls, mouse/touch input, object selection. Use when handling 
+- `sickn33-threejs-lighting` — Three.js lighting - light types, shadows, environment lighting. Use when adding lights, configuring 
+- `sickn33-threejs-loaders` — Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models,
+- `sickn33-threejs-materials` — Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling mesh
+- `sickn33-threejs-materials-lighting` — Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR
+- `sickn33-threejs-postprocessing` — Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effect
+- `sickn33-threejs-scene` — Builds real-time 3D websites in three.js from code alone, with no model files.
+- `sickn33-threejs-scene-setup` — Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and
+- `sickn33-threejs-shaders` — Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual e
+- `sickn33-threejs-textures` — Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working 
+- `sickn33-webgl-animation-threejs-animation` — Use for webgl animation threejs animation requests such as “build a 3D hero section or WebGL backgro
+
+## Coding-agent & repo tooling (147)
+
+- `ajgeddes-bmad-builder` — Meta-skill for scaffolding and validating custom PLANNING/ORCHESTRATION skills within the BMAD Plann
+- `alirez-boost-asio-pro` — Use for any C++ networking code with Boost.Asio or standalone Asio (TCP/UDP, SSL, timers, strands, i
+- `alirez-ci-cd-pipeline-builder` — Generate a CI/CD workflow for a repo from its detected stack: lint, test, build, deploy. Load whenev
+- `alirez-env-secrets-manager` — Use when auditing .env files, planning credential rotation, chasing a missing env var in production 
+- `alirez-extract` — Turn a fix or pattern that keeps coming up into a reusable skill with SKILL.md, reference docs and e
+- `alirez-readme-polish` — Use when an existing README must be upgraded, audited, or made scannable: polish/美化/升级/优化/打磨 README,
+- `alirez-skill-security-auditor` — Use before installing any skill or plugin from an untrusted source, or when asked if a skill is safe
+- `alirez-spinning-up-deep-rl` — Learn or apply deep reinforcement learning with OpenAI Spinning Up: policy gradients, VPG, PPO, SAC,
+- `kwp-cowork-plugin-customizer` — Customize a Claude Code plugin for a specific organization's tools and workflows. Use when: customiz
+- `lyndon-dialectical-mapping-steelmanning` — Applies thesis-antithesis-synthesis reasoning to escape false binary choices by steelmanning opposin
+- `lyndon-normalize-format` — Normalizes a single inbox file of any supported format (plain markdown, Claude.ai JSON export, Claud
+- `lyndon-skill-construction` — Methodology for building a properly structured Claude Code skill (SKILL.md + optional resources + ev
+- `lyndon-skill-creator` — Transforms documents containing theoretical knowledge or frameworks (PDFs, markdown, book notes, res
+- `mohit-acquirer-red-team` — Simulate the acquirer's diligence team hunting for reasons to cut your price — their internal red-fl
+- `mohit-context-mode` — Keep Claude Code sessions productive across resets with output filtering, session logging, and auto-
+- `mohit-contributor-guide` — Write a CONTRIBUTING guide that helps people contribute to an open-source project without friction. 
+- `mohit-demo-clip-storyboard` — Use when asked to plan a short demo video for a repo, script a 20-second clip, storyboard a GIF for 
+- `mohit-dependency-conflict-resolver` — Resolve a dependency or version conflict (npm, pip, yarn, pnpm, Maven, Go modules) step by step. Use
+- `mohit-fortnightly-release-planner` — Use when asked to plan releases for a side project or small open-source repo, turn a backlog into a 
+- `mohit-late-invoice-chaser` — Chase an overdue invoice and actually get paid — a firm-but-friendly escalation ladder that protects
+- `mohit-maintainer-triage` — Get an open-source repo's issue backlog from 400-and-drowning to triaged-and-honest in one pass — a 
+- `mohit-morning-intelligence` — Interviews you across 15 questions to capture your role, topics, sources, exclusions, and format pre
+- `mohit-notebooklm-connector` — Automates NotebookLM from Claude Code using browser automation via the Claude Chrome extension — cre
+- `mohit-package-health` — Check a package's health before you depend on it — npm and PyPI registry APIs via keyless curl: down
+- `mohit-promoter-draft` — Turn one recurring pattern from a promoter scan into a complete, reusable skill in this library's fo
+- `mohit-promoter-scan` — Find the requests you keep making to your AI assistant by scanning Claude Code transcripts and claud
+- `mohit-readme-writer` — Write a clear, well-structured README for a software project or open-source repo. Use when asked to 
+- `mohit-red-team-my-plan` — Attack your own plan the way a smart adversary would — find the weakest point, the thing you're hopi
+- `mohit-red-team-review` — Stress-test a plan, strategy, PRD, or launch by simulating hostile expert personas who attack it fro
+- `mohit-research-repo-setup` — Set up a research repository the team actually reuses — the atomic-insight format (finding + evidenc
+- `mohit-skill-vetting` — Vet an agent skill before installing it — read the SKILL.md and any scripts for the red-flag pattern
+- `mohit-spoken-brief` — Rewrite a written brief, report or update so it works when heard and not read: a 30-second spoken ve
+- `mohit-thumbnail-creator` — Generate article or newsletter thumbnail candidates using the Gemini API from inside Claude Code. Cl
+- `mohit-writing-great-skills` — Author a high-quality Agent Skill (SKILL.md) that an AI reliably triggers and executes well — strong
+- `phuryn-strategy-red-team` — Red-team a PRD, roadmap, or strategy by attacking its load-bearing assumptions before reality does. 
+- `rebecca-dep-audit` — Cross-repository dependency audit. Scans package manifests for outdated packages, security advisorie
+- `rebecca-release-notes` — Generate changelog entries and GitHub releases from git history. Categorizes commits into features, 
+- `rebecca-repo-health` — One-command GitHub repository health audit. Checks for missing standard files, GitHub configuration,
+- `rebecca-safe-push` — Pre-push hygiene check for GitHub repositories. Scans for PII, secrets, and sensitive data before pu
+- `rebecca-social-preview` — Generate Open Graph social preview images (1280x640) for GitHub repositories. Creates branded OG ima
+- `rebecca-sync-repos` — Manage public/private repository pairs. Verify parity, detect drift, run sync scripts, and validate 
+- `sickn33-10-andruia-skill-smith` — Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con 
+- `sickn33-agy-auto` — Configure agy-auto PreToolUse security gate to run Antigravity CLI (agy) unattended with layered pol
+- `sickn33-agy-delegate` — Delegate coding tasks to the Google Antigravity CLI (`agy`) only when the user explicitly requests i
+- `sickn33-alphasift` — Screen equities across 7 markets (CN/US/HK/JP/KR/TW/IN), run walk-forward pattern audits, and genera
+- `sickn33-anti-ui-slop` — Stop coding agents from shipping generic UI. Extend the product's design system, use UIZZE evidence 
+- `sickn33-antigravity-maintainer-batch-release` — Run protected AAS maintainer sweeps, PR merge batches, resumable review, immutable distribution, Cor
+- `sickn33-aomi-transact` — Use Aomi's standalone CLI or hosted Agent/Pipeline MCP to read chain state and prepare user-authoriz
+- `sickn33-apk-redteam-pipeline` — End-to-end Android APK red-team pipeline
+- `sickn33-app-store-changelog` — Generate user-facing App Store release notes from git history since the last tag.
+- `sickn33-architecture-review` — Review repository architecture using Ontoly Software Graph and MCP capabilities. Use when asked to e
+- `sickn33-ascii-animation` — Use for ascii animation requests such as “make an ASCII animation”, “build a terminal/CLI intro or l
+- `sickn33-ask-matt` — Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo.
+- `sickn33-autorekt` — Read live market data with the autorekt CLI before answering questions about prices, market moves, l
+- `sickn33-avro-schema-evolution-audit` — Audit Apache Avro writer-reader schema compatibility offline with binary encoding/decoding across de
+- `sickn33-binary-diff` — Cross-version binary symbol migration: diff updated binaries, recover function names without PDBs, a
+- `sickn33-blueprint` — Turn a one-line objective into a step-by-step construction plan any coding agent can execute cold. E
+- `sickn33-boost-asio-pro` — Use when writing asynchronous C++ networking code with Boost.Asio or standalone Asio — TCP/UDP serve
+- `sickn33-byagent` — Publish agent-written Markdown or HTML as a shareable link with the byagent CLI, then read readers' 
+- `sickn33-cld-delegate` — Delegate coding tasks to a separate Claude Code CLI process or Claude session only when the user exp
+- `sickn33-cld-settings-audit` — Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting
+- `sickn33-cline-delegate` — Delegate coding tasks to the Cline CLI (`cline`) only when the user explicitly requests it, while th
+- `sickn33-cline-pilot` — Proxy Cline CLI coding tasks: dispatch, monitor background runs via hard evidence, relay decision po
+- `sickn33-commandcode-delegate` — Delegate coding tasks to the Command Code CLI (`cmd`) only when the user explicitly requests it, whi
+- `sickn33-commit` — Prepare or create commits using Sentry-style message conventions when the repository requests them; 
+- `sickn33-copilot-delegate` — Delegate coding tasks to the GitHub Copilot CLI (`copilot`) only when the user explicitly requests i
+- `sickn33-create-design-md` — Create or update DESIGN.md from an existing product repository or public site, grounding design toke
+- `sickn33-dali-short-address-commissioner` — Commissions DALI and DALI-2 (IEC 62386) lighting buses: short-address assignment (0-63), 24-bit bina
+- `sickn33-data-structure-protocol` — Give agents persistent structural memory of a codebase — navigate dependencies, track public APIs, a
+- `sickn33-dealport-us-company-filings` — Query cited US private company, 50-state parcel, and public-filing records via Dealport MCP or CLI. 
+- `sickn33-defuddle` — Extract clean markdown content from web pages using Defuddle CLI, removing clutter and navigation to
+- `sickn33-deja-handoff` — Build a structured continuation brief from a past local coding session so another AI coding agent ca
+- `sickn33-drawio-diagrams` — Use when creating, validating, or re-exporting editable .drawio architecture, DFD, sequence, and sli
+- `sickn33-email-testing` — Check HTML email and emulate Outlook, Gmail, Apple Mail, Yahoo Mail, and AOL Mail locally with the H
+- `sickn33-faber-language` — Write, check and run Faber programs, an experimental statically typed language for coding agents and
+- `sickn33-faf-go` — Guided interview to Gold Code (100% AI-Readiness). Use when helping users improve their .faf file th
+- `sickn33-feraterra-arena-trading` — Audit Polymarket (py-clob-client) and Hyperliquid (hyperliquid-python-sdk) trading bots against a lo
+- `sickn33-geopackage-geometry-envelope-audit` — Check the bounded GeoPackageBinary standard geometry header, SRS and envelope bounds from captured b
+- `sickn33-glasser` — Search, inspect, and run third-party data APIs through one CLI when the environment has no suitable 
+- `sickn33-grok-build` — Delegate well-specified implementation tasks to xAI's Grok Build CLI running headlessly while the or
+- `sickn33-grok-delegate` — Delegate coding tasks to the Grok Build CLI only when the user explicitly requests it, while the orc
+- `sickn33-hf-mem` — Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for infer
+- `sickn33-idea-to-blueprint` — Turn a raw product, app, bot or feature idea into one evidence-backed build blueprint (researched st
+- `sickn33-invariant-guard` — Correctness-first: forces writing the function contract, loop invariant, termination argument, and e
+- `sickn33-itch-publish` — Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channe
+- `sickn33-jev-memory` — Set up an explicitly requested Claude Code memory mod using Treg and Jev, with informed consent for 
+- `sickn33-jev-social` — Run read-only, browser-grounded Instagram, TikTok, or LinkedIn research through Jev routing and soca
+- `sickn33-kaizen` — Guide for continuous improvement, error proofing, and standardization. Use this skill when the user 
+- `sickn33-kimi-delegate` — Delegate coding tasks to the Kimi Code CLI (`kimi`) only when the user explicitly requests it, while
+- `sickn33-launch-check` — Bounded pre-launch audit of a live URL for AI-built apps: exposed secret keys, open Supabase/Firebas
+- `sickn33-logic-fix-all` — Autonomous repository-wide audit-and-fix pipeline: health → review → locate/explain → fix → diff-ver
+- `sickn33-luci` — Search and summarize local desktop screen history, app activity, and bot-free meeting transcripts vi
+- `sickn33-m365-entra-attack` — Microsoft 365 / Entra ID red-team attack chain
+- `sickn33-macos-screen-recorder` — macOS screen recorder that captures the main display PLUS system audio via ScreenCaptureKit — no Bla
+- `sickn33-mid-engagement-ir-detection` — Methodology for detecting client SOC patches, attacker activity, and security-state changes that occ
+- `sickn33-minicut-film-studio` — Install and use the official MiniCut film studio skill, pinned by commit, to make multi-shot AI shor
+- `sickn33-n8n-binary-and-data` — Handle n8n files and binary data across uploads, downloads, transforms, multimodal inputs, agent too
+- `sickn33-offensive-osint` — Operational arsenal for authorized external red-team and bug-bounty recon.
+- `sickn33-okta-attack` — Okta-as-IdP red-team attack chain
+- `sickn33-openapi-spec-generation` — Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patte
+- `sickn33-openapi-spec-generator` — Generate complete, production-ready OpenAPI 3.x and Swagger 2.0 specifications from natural language
+- `sickn33-opencode-delegate` — Delegate coding tasks to the OpenCode CLI only when the user explicitly requests it, while the orche
+- `sickn33-osint-methodology` — Comprehensive OSINT methodology for external red-team operations and authorized attack-surface asses
+- `sickn33-oss-hunter` — Automatically hunt for high-impact OSS contribution opportunities in trending repositories.
+- `sickn33-papers-skill` — Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, do
+- `sickn33-pi-delegate` — Delegate coding tasks to the Pi coding agent CLI (`pi`) only when the user explicitly requests it, w
+- `sickn33-postman-newman-automation` — Generate Newman CLI commands, configuration files, Jenkins pipeline scripts, and shell automation fo
+- `sickn33-postman-openapi-converter` — Convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into complete, import-ready Postman Collecti
+- `sickn33-product-engineering-start-here` — Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an 
+- `sickn33-production-audit` — Audit a shipped repo for production-readiness gaps across RLS, webhooks, secrets, grants, Stripe ide
+- `sickn33-qoder-delegate` — Delegate coding tasks to the Qoder CLI (`qodercli`) only when the user explicitly requests it, while
+- `sickn33-radare2` — Drive the radare2 CLI for binary reconnaissance, disassembly, analysis, function locating, export, a
+- `sickn33-redteam-mindset` — Red-team operator discipline
+- `sickn33-redteam-report-template` — Client-facing red-team deliverable format
+- `sickn33-repo-launch-video` — Make a short launch or release video for a software project from its own repository.
+- `sickn33-resumable-implementation-contracts` — Create repository-based execution contracts for multi-session implementation work, with stable task 
+- `sickn33-screenstudio-alt` — Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom on click clusters, 
+- `sickn33-seo-autopilot` — Run a user-invoked SEO maintenance pass with repository change checks, ranking history, competitor s
+- `sickn33-sequenzy-email-marketing` — Operate Sequenzy email campaigns through an authorized CLI or MCP connection: inspect audiences, pre
+- `sickn33-setup-matt-pocock-skills` — Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, 
+- `sickn33-skill-seekers` — Convert approved documentation, repositories, or PDFs into an agent skill using the Skill Seekers wo
+- `sickn33-slideops` — Turn a repository into a cited HTML slide deck and detect the day it drifts from the code. Citations
+- `sickn33-spec-driven-loop` — Freeze PRD, technical design, and acceptance criteria before medium-to-large Codex work; coordinate 
+- `sickn33-supabase` — Use when doing ANY task involving Supabase.
+- `sickn33-supabase-edge-function-caller-auth` — Audit and fix who can call each Supabase Edge Function: verify_jwt settings, withSupabase auth modes
+- `sickn33-supabase-production` — A Supabase query, RPC or migration, 'db push', 'supabase link', RLS or grants, a Supabase error: ser
+- `sickn33-technical-change-tracker` — Track versioned technical changes using primary release notes and repository diffs.
+- `sickn33-three-session-setup` — Set up templates for separate planning, implementation and acceptance sessions in an existing reposi
+- `sickn33-treg` — Use the Treg CLI or MCP catalog to discover, price and call authorized external tools with team-scop
+- `sickn33-ui-skills-root` — Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI
+- `sickn33-uiverify-triage-visual-changes` — Triage a UI Verify visual regression build from your coding agent over MCP: sort changed screenshots
+- `sickn33-ultrafast` — Make or edit videos as ultrafast JSON documents with the uf CLI or its MCP tools: write, check, look
+- `sickn33-unslop` — Post-process AI-generated text through the unslop CLI to strip AI writing patterns before publishing
+- `sickn33-unslop-review` — Rewrites code review comments so they read like a human teammate wrote them. Cuts corporate-AI throa
+- `sickn33-vexor` — Locate code or documentation by intent with an existing Vexor CLI and verify candidate files against
+- `sickn33-vibe-delegate` — Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the user explicitly requests it, wh
+- `sickn33-warp-delegate` — Delegate coding tasks to the Warp Agent CLI (`oz`) only when the user explicitly requests it, while 
+- `sickn33-wp-site-health-auditor` — Turns a WordPress Site Health report into a risk-tiered, backup-first fix plan with exact WP-CLI/PHP
+- `sickn33-xvary-stock-research` — Thesis-driven equity analysis from public SEC EDGAR and market data; /analyze, /score, /compare work
+- `sickn33-yao-meta-skill` — Create, refactor, evaluate, and package agent skills from workflows, prompts, transcripts, docs, or 
+- `sickn33-zcode-delegate` — Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly requests it, while the orc
+- `sickn33-zeroize-audit` — Detects missing zeroization of sensitive data in source code and identifies zeroization removed by c
+- `wshobson-grpo-rlvr-training` — Train reasoning and verifiable-task behavior with GRPO and reinforcement learning from verifiable re
+- `wshobson-memory-safety-patterns` — Implement memory-safe programming with RAII, ownership, smart pointers, and resource management acro
+- `wshobson-multi-reviewer-patterns` — Coordinate parallel code reviews across multiple quality dimensions with finding deduplication, seve
+- `wshobson-openapi-spec-generation` — Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patte
+- `wshobson-signed-audit-trails-recipe` — Step-by-step cookbook for setting up cryptographically signed audit trails on Claude Code tool calls
+
+## DevOps, cloud & infrastructure (128)
+
+- `alirez-aws-solution-architect` — Use when designing or costing an AWS architecture (serverless, Lambda, API Gateway, DynamoDB, ECS, A
+- `alirez-azure-cloud-architect` — Use when designing or costing an Azure architecture (AKS, App Service, Functions, Cosmos DB, Bicep o
+- `alirez-docker-development` — Use for any Dockerfile or docker-compose file to write, optimize or review, before editing it. Check
+- `alirez-kubernetes-operator` — Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF)
+- `alirez-senior-devops` — Set up CI/CD pipelines, infrastructure as code, containers and deployments on AWS, GCP or Azure. Use
+- `alirez-terraform-patterns` — Use for any Terraform module, state backend, provider setup or IaC security review, before editing .
+- `mohit-cicd-playbook` — Write a CI/CD pipeline playbook for a service or team. Use when asked to document a CI/CD pipeline, 
+- `mohit-infra-as-code-review` — Write an infrastructure-as-code review checklist and conduct a structured review of Terraform, Cloud
+- `sickn33-ai-sre-incident-response` — Build AI-focused SRE incident response practices for LLM outages, degraded quality, runaway cost eve
+- `sickn33-airflow-dag-patterns` — Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deploy
+- `sickn33-argocd-gitops` — Implement GitOps with ArgoCD for declarative Kubernetes deployments.
+- `sickn33-aws-agentic-ai` — AWS Bedrock AgentCore comprehensive expert for deploying and managing AI agents at scale. Use when w
+- `sickn33-aws-cdk-development` — AWS Cloud Development Kit (CDK) expert for building cloud infrastructure with TypeScript/Python.
+- `sickn33-aws-cloudtrail` — Configure AWS CloudTrail for audit logging. Set up organization trails and event analysis. Use when 
+- `sickn33-aws-compliance-checker` — Automated compliance checking against CIS, PCI-DSS, HIPAA, and SOC 2 benchmarks
+- `sickn33-aws-cost-cleanup` — Automated cleanup of unused AWS resources to reduce costs
+- `sickn33-aws-cost-optimization` — Reduce AWS spend with rightsizing, autoscaling, commitment planning, and storage lifecycle policies.
+- `sickn33-aws-cost-optimizer` — Comprehensive AWS cost analysis and optimization recommendations using AWS CLI and Cost Explorer
+- `sickn33-aws-ec2` — Manage EC2 instances, AMIs, and auto-scaling groups. Configure security groups, key pairs, and insta
+- `sickn33-aws-ecs-fargate` — Deploy containers on ECS and Fargate. Configure task definitions, services, and load balancing. Use 
+- `sickn33-aws-iam` — Manage IAM users, roles, and policies. Implement least-privilege access and security best practices.
+- `sickn33-aws-iam-best-practices` — IAM policy review, hardening, and least privilege implementation
+- `sickn33-aws-lambda` — Build and deploy serverless functions on AWS Lambda. Configure triggers, manage permissions, and opt
+- `sickn33-aws-mcp-setup` — Set up AWS MCP for documentation search or authorized account access. Use to choose a server, review
+- `sickn33-aws-penetration-testing` — Provide comprehensive techniques for penetration testing AWS cloud environments. Covers IAM enumerat
+- `sickn33-aws-rds` — Provision and manage RDS databases. Configure backups, replication, and security. Use when deploying
+- `sickn33-aws-s3` — Configure S3 buckets, policies, and lifecycle rules. Implement versioning, replication, and security
+- `sickn33-aws-secrets-manager` — Store and rotate secrets in AWS Secrets Manager.
+- `sickn33-aws-secrets-rotation` — Automate AWS secrets rotation for RDS, API keys, and credentials
+- `sickn33-aws-security-audit` — Comprehensive AWS security posture assessment using AWS CLI and security best practices
+- `sickn33-aws-serverless` — Specialized skill for building production-ready serverless applications on AWS. Covers Lambda functi
+- `sickn33-aws-serverless-eda` — AWS serverless and event-driven architecture expert based on Well-Architected Framework. Use when bu
+- `sickn33-aws-skills` — Plan and review AWS architecture and infrastructure changes using the upstream AWS skill collection.
+- `sickn33-aws-sst-development` — SST v4 (Ion) expert for managing AWS resources as code with the Pulumi-backed framework.
+- `sickn33-aws-vpc` — Design and implement VPCs and networking. Configure subnets, route tables, and security groups. Use 
+- `sickn33-azure-aks` — Deploy and manage Azure Kubernetes Service clusters. Configure node pools, networking, and integrati
+- `sickn33-azure-devops` — Set up Azure Pipelines for CI/CD, configure build and release pipelines, manage Azure DevOps project
+- `sickn33-azure-functions` — Expert patterns for Azure Functions development including isolated worker model, Durable Functions o
+- `sickn33-azure-functions-devsec` — Build serverless applications on Azure Functions. Configure triggers, bindings, and deployment. Use 
+- `sickn33-azure-keyvault` — Manage secrets and certificates in Azure Key Vault. Configure access policies, integrate with Azure 
+- `sickn33-azure-networking` — Configure Azure VNets, NSGs, and Azure Firewall. Implement hub-spoke topology and private endpoints.
+- `sickn33-azure-vms` — Manage Azure Virtual Machines and scale sets. Configure availability sets and managed disks. Use whe
+- `sickn33-bash-defensive-patterns` — Master defensive Bash programming techniques for production-grade scripts. Use when writing robust s
+- `sickn33-bash-linux` — Bash/Linux terminal patterns. Critical commands, piping, error handling, scripting. Use when working
+- `sickn33-bash-pro` — Master of defensive Bash scripting for production automation, CI/CD pipelines, and system utilities.
+- `sickn33-bash-scripting` — Bash scripting workflow for creating production-ready shell scripts with defensive patterns, error h
+- `sickn33-cicd-automation-workflow-automate` — You are a workflow automation expert specializing in creating efficient CI/CD pipelines, GitHub Acti
+- `sickn33-cloud-devops` — Cloud infrastructure and DevOps workflow covering AWS, Azure, GCP, Kubernetes, Terraform, CI/CD, mon
+- `sickn33-cloud-k8s` — Authorized cloud, container, and Kubernetes security assessment: metadata SSRF, IAM misconfiguration
+- `sickn33-cloudflare-pages` — Deploy static sites and full-stack apps on Cloudflare Pages with previews, functions, and custom dom
+- `sickn33-cloudflare-r2` — Manage Cloudflare R2 buckets, lifecycle, and signed URLs. Use for low-egress object storage and medi
+- `sickn33-cloudflare-security-audit` — Audit authorized codebases for exploitable vulnerabilities using scoped reconnaissance, adversarial 
+- `sickn33-cloudflare-workers` — Build and deploy edge functions with Cloudflare Workers and Wrangler. Use for APIs, cron jobs, and e
+- `sickn33-cloudflare-workers-expert` — Expert in Cloudflare Workers and the Edge Computing ecosystem. Covers Wrangler, KV, D1, Durable Obje
+- `sickn33-cloudflare-zero-trust` — Protect internal apps with Cloudflare Access, device posture, and Zero Trust policies.
+- `sickn33-datadog` — Implement Datadog monitoring and APM for infrastructure and applications.
+- `sickn33-deploy-to-vercel` — Deploy applications and websites to Vercel. Use when the user requests deployment actions like "depl
+- `sickn33-devops-deploy` — DevOps e deploy de aplicacoes — Docker, CI/CD com GitHub Actions, AWS Lambda, SAM, Terraform, infrae
+- `sickn33-devops-pipeline-builder` — Design and implement CI/CD pipelines, Docker configurations, deployment strategies, and infrastructu
+- `sickn33-devops-troubleshooter` — Expert DevOps troubleshooter specializing in rapid incident response, advanced debugging, and modern
+- `sickn33-docker-compose` — Define and run multi-container Docker applications using Docker Compose.
+- `sickn33-docker-expert` — You are an advanced Docker containerization expert with comprehensive, practical knowledge of contai
+- `sickn33-docker-management` — Build, optimize, and troubleshoot Docker containers and images.
+- `sickn33-gcp-cloud-functions` — Deploy serverless functions on Google Cloud Functions. Configure triggers and manage deployments. Us
+- `sickn33-gcp-cloud-run` — Specialized skill for building production-ready serverless applications on GCP. Covers Cloud Run ser
+- `sickn33-gcp-compute` — Manage Compute Engine instances and instance templates. Configure managed instance groups and preemp
+- `sickn33-gcp-gke` — Deploy and manage Google Kubernetes Engine clusters. Configure node pools, networking, and workload 
+- `sickn33-gcp-networking` — Configure VPCs, firewall rules, and Cloud NAT. Implement shared VPC and private service connect. Use
+- `sickn33-gcp-secret-manager` — Secure secrets in Google Cloud Secret Manager. Configure IAM policies, integrate with GKE, and manag
+- `sickn33-gitops-workflow` — Complete guide to implementing GitOps workflows with ArgoCD and Flux for automated Kubernetes deploy
+- `sickn33-gpu-kubernetes-operations` — Operate GPU-backed Kubernetes clusters for AI inference and training with scheduling, autoscaling, n
+- `sickn33-hf-cloud-aws-context-discovery` — Discover the effective local AWS profile, region, account, and caller identity before any AWS task w
+- `sickn33-hunt-cicd` — Hunt CI/CD pipeline vulnerabilities
+- `sickn33-hunt-k8s` — Hunt Kubernetes & Docker
+- `sickn33-k8s-manifest-generator` — Step-by-step guidance for creating production-ready Kubernetes manifests including Deployments, Serv
+- `sickn33-k8s-security-policies` — Guide for NetworkPolicy, RBAC, and Pod Security Admission/Standards (PodSecurityPolicy was removed i
+- `sickn33-kubernetes-architect` — Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (
+- `sickn33-kubernetes-crd-storage-version-audit` — Audit Kubernetes CustomResourceDefinition storage version changes read-only against saved status.sto
+- `sickn33-kubernetes-endpointslice-readiness-audit` — Compare saved EndpointSlice ready, serving and terminating values for one Service and interpret publ
+- `sickn33-kubernetes-hardening` — Implement Kubernetes security contexts, Pod Security Standards, and network policies.
+- `sickn33-kubernetes-node-drain-inventory-review` — Review a saved Kubernetes node inventory for mirror pods, DaemonSets, ownerless workloads and emptyD
+- `sickn33-kubernetes-ops` — Deploy, scale, and manage Kubernetes workloads.
+- `sickn33-kubernetes-pdb-eviction-feasibility-review` — Review a saved Kubernetes PodDisruptionBudget snapshot for percentage rounding, stale observedGenera
+- `sickn33-lambda-lang` — Native agent-to-agent language for compact multi-agent messaging. A shared tongue agents speak direc
+- `sickn33-linux-administration` — System administration for Linux servers. Manage packages, services, and system configuration. Use wh
+- `sickn33-linux-hardening` — Apply CIS benchmarks and secure Linux servers.
+- `sickn33-linux-privilege-escalation` — Execute systematic privilege escalation assessments on Linux systems to identify and exploit misconf
+- `sickn33-linux-shell-scripting` — Provide production-ready shell script templates for common Linux system administration tasks includi
+- `sickn33-linux-troubleshooting` — Linux system troubleshooting workflow for diagnosing and resolving system issues, performance proble
+- `sickn33-microsoft-azure-webjobs-extensions-authentication-events` — Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authenticati
+- `sickn33-model-serving-kubernetes` — Deploy ML models on Kubernetes with KServe (formerly KFServing) and NVIDIA Triton Inference Server.
+- `sickn33-newman-cicd-integration` — Generate ready-to-use CI/CD pipeline configurations that install and run Newman for automated API te
+- `sickn33-odoo-docker-deployment` — Production-ready Docker and docker-compose setup for Odoo with PostgreSQL, persistent volumes, envir
+- `sickn33-podman` — Manage containers using Podman, the daemonless container engine.
+- `sickn33-posix-shell-pro` — Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in
+- `sickn33-powershell-json-timestamp-roundtrip` — Preserve timestamp strings in PowerShell JSON round trips. Choose ConvertFrom-Json DateKind explicit
+- `sickn33-powershell-native-exit-propagation` — Fix PowerShell CI wrappers that hide a failed native command after logging or post-processing. Prese
+- `sickn33-powershell-process-argument-list` — Preserve native argv when PowerShell launches a child process. Diagnose flattened Start-Process argu
+- `sickn33-powershell-whatif-child-process` — Fix PowerShell commands whose -WhatIf preview still writes through a child process. Gate child execu
+- `sickn33-powershell-windows` — PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling.
+- `sickn33-prometheus-alert-rule-testing` — Unit-test Prometheus alerting rules offline with pinned promtool test rules across pending/firing st
+- `sickn33-prometheus-configuration` — Complete guide to Prometheus setup, metric collection, scrape configuration, and recording rules.
+- `sickn33-rclone-cli` — Use when working with rclone to compare storage backends, interpret flags or plan a transfer. Verify
+- `sickn33-terraform-aws` — Provision AWS infrastructure with Terraform. Create modules, manage state, and implement IaC best pr
+- `sickn33-terraform-aws-modules` — Terraform module creation for AWS — reusable modules, state management, and HCL best practices. Use 
+- `sickn33-terraform-azure` — Provision Azure infrastructure with Terraform. Configure providers, manage state, and deploy resourc
+- `sickn33-terraform-gcp` — Provision GCP infrastructure with Terraform. Configure providers and deploy Google Cloud resources. 
+- `sickn33-terraform-infrastructure` — Terraform infrastructure as code workflow for provisioning cloud resources, creating reusable module
+- `sickn33-terraform-module-library` — Production-ready Terraform module patterns for AWS, Azure, and GCP infrastructure.
+- `sickn33-terraform-provider-lock-platform-audit` — Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform provide
+- `sickn33-terraform-skill` — Terraform infrastructure as code best practices
+- `sickn33-terraform-specialist` — Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterp
+- `sickn33-vercel-ai-sdk-expert` — Expert in the Vercel AI SDK. Covers Core API (generateText, streamText), UI hooks (useChat, useCompl
+- `sickn33-vercel-automation` — Automate Vercel tasks via Rube MCP (Composio): manage deployments, domains, DNS, env vars, projects,
+- `sickn33-vercel-cli-with-tokens` — Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel 
+- `sickn33-vercel-deployment` — Expert knowledge for deploying to Vercel with Next.js
+- `sickn33-vercel-deployments` — Deploy frontend and full-stack apps on Vercel with previews, edge functions, environment promotion, 
+- `sickn33-vercel-optimize` — Audit deployed Vercel apps for cost and performance issues using metrics, project config, code scans
+- `sickn33-vercel-vgpu` — Build and profile WGSL shaders and WebGPU passes using the installed vgpu package and version-matche
+- `sickn33-windows-agent-shell` — A coding agent on Windows: Git Bash path rewriting, PowerShell quoting and encoding, CRLF. Use when 
+- `sickn33-windows-shell-reliability` — Reliable command execution on Windows: paths, encoding, and common binary pitfalls.
+- `wshobson-airflow-dag-patterns` — Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deploy
+- `wshobson-bash-defensive-patterns` — Master defensive Bash programming techniques for production-grade scripts. Use when writing robust s
+- `wshobson-gitops-workflow` — Implement GitOps workflows with ArgoCD and Flux for automated, declarative Kubernetes deployments wi
+- `wshobson-k8s-manifest-generator` — Create production-ready Kubernetes manifests for Deployments, Services, ConfigMaps, and Secrets foll
+- `wshobson-k8s-security-policies` — Implement Kubernetes security policies including NetworkPolicy, PodSecurityPolicy, and RBAC for prod
+- `wshobson-prometheus-configuration` — Set up Prometheus for comprehensive metric collection, storage, and monitoring of infrastructure and
+- `wshobson-terraform-module-library` — Build reusable Terraform modules for AWS, Azure, GCP, and OCI infrastructure following infrastructur
+
+## AI/LLM engineering & coding agents (119)
+
+- `alirez-agent-harness` — Use when an agent should drive a goal in one of this repo's domains to a verified close, before star
+- `alirez-llm-cost-optimizer` — Use whenever an LLM feature is being built or its costs come up (model choice, prompt caching, token
+- `alirez-llm-wiki` — Use when building or maintaining an Obsidian second brain that an LLM keeps up to date, or when inge
+- `alirez-mcp-server-builder` — Use when exposing an API as an MCP server or scaffolding a new MCP server in Python or TypeScript, b
+- `alirez-rag-architect` — Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. U
+- `kwp-design-mcp-workflow` — Design a Zoom MCP workflow for Claude. Use when deciding whether Zoom MCP fits a task, when planning
+- `kwp-setup-zoom-mcp` — Decide when Zoom MCP is the right fit and produce a safe setup plan for Claude. Use when planning AI
+- `kwp-zoom-mcp` — Guidance for the bundled Zoom MCP connectors. Use after routing to an MCP workflow when planning or 
+- `lyndon-causal-inference-root-cause` — Systematically investigates causal relationships to identify true root causes rather than correlatio
+- `lyndon-embedding-fusion-strategy` — Designs embedding strategies that combine semantic (text-based) and structural (graph-based) informa
+- `mohit-llm-cost-latency-budget` — Model the cost and latency of an LLM feature before it ships and surprises the bill. Use when asked 
+- `mohit-llm-guardrails-spec` — Specify the safety and reliability guardrails for an LLM feature before it ships. Use when asked to 
+- `mohit-mcp-server-spec` — Design an MCP server for a product — the tool surface, auth model, and safety boundaries that make i
+- `mohit-rag-architecture-review` — Review an existing Retrieval-Augmented Generation system and find why it underperforms. Use when ask
+- `mohit-rag-design-doc` — Design a Retrieval-Augmented Generation system end to end. Use when asked to design a RAG pipeline, 
+- `mohit-readonly-mcp-wrapper` — Use when asked to expose a folder of notes or docs to Claude or another AI client, build an MCP serv
+- `mohit-subagent-orchestration` — Decompose work across parallel subagents properly — task slicing that avoids collisions, briefs that
+- `rebecca-llms-txt` — Generate and maintain llms.txt files for AI discoverability. Scans repos to create curated content m
+- `sickn33-agent-harness-fault-injection` — Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, chec
+- `sickn33-agentic-actions-auditor` — Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Clau
+- `sickn33-agentic-test-audit` — Audit a pytest suite: surviving mutants and untested code, flaky, order-dependent and slow tests, an
+- `sickn33-agentic-verify` — Check that a Python change is caught by tests: run every mutant of the changed lines and write tests
+- `sickn33-ai-dev-jobs-mcp` — Search indexed AI and ML jobs, inspect listings and employers, match roles, and view salary and mark
+- `sickn33-ai-inference-service-mesh` — Use verified service mesh patterns for AI inference traffic management, mTLS, canary releases, polic
+- `sickn33-asin-mcp` — Find Amazon ASINs, read current offers and price history, and manage a price watchlist with target-p
+- `sickn33-autom-mcp` — Get Google, Bing, Brave, DuckDuckGo and Yahoo results as JSON (web, news, maps, shopping, jobs, imag
+- `sickn33-brooks-harness` — Maintenance orchestrator for the brooks-lint plugin itself.
+- `sickn33-browser-harness` — Drive an existing browser through CDP for authenticated, visual, or interactive web automation.
+- `sickn33-capturekit-mcp` — Take page screenshots or PDFs, extract page content, metadata and links, or get a page summary throu
+- `sickn33-cloro-mcp` — Get Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode, Gemini 
+- `sickn33-codex-agents` — 'Ask Codex', 'check with Codex', handing Codex a build or review, or stuck between two framings: the
+- `sickn33-codex-delegate` — Delegate coding tasks to the OpenAI Codex CLI only when the user explicitly requests it, while the o
+- `sickn33-codex-fable5` — Apply Fable-inspired discipline to Codex work: inspect first, track goals and findings, ground concl
+- `sickn33-codex-profiles` — Use codex-profiles to run Codex CLI or Codex Desktop with isolated CODEX_HOME profiles for separate 
+- `sickn33-codex-review` — Review a concrete code change for reproducible defects and prepare an evidence-based changelog entry
+- `sickn33-codex-subagent` — Launch Codex CLI as an isolated subagent for bounded coding, review, or verification tasks.
+- `sickn33-cursor-delegate` — Delegate coding tasks to the Cursor Agent CLI (`cursor-agent`) only when the user explicitly request
+- `sickn33-cursor-rig` — Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like 
+- `sickn33-desearch-mcp` — Use Desearch MCP when the user chooses Desearch for web research, X posts, people discovery, or comp
+- `sickn33-ecl-harness-engineer` — Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, l
+- `sickn33-ejentum-reasoning-harness` — MCP server exposing four cognitive harness modes (reasoning, code, anti-deception, memory). Each cal
+- `sickn33-embedding-strategies` — Guide to selecting and optimizing embedding models for vector search applications.
+- `sickn33-finetune-llm` — Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash t
+- `sickn33-helium-mcp` — Connect to Helium's MCP server for news research, media bias analysis, balanced perspectives, stock/
+- `sickn33-hf-mcp` — Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details
+- `sickn33-huggingface-best` — Use when the user asks about finding the best, top, or recommended model for a task, wants to know w
+- `sickn33-huggingface-community-evals` — Evaluate Hugging Face Hub models with Inspect using local GPU inference or explicitly approved remot
+- `sickn33-huggingface-local-models` — Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers
+- `sickn33-huggingface-lora-space-builder` — Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA.
+- `sickn33-huggingface-spaces` — Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, Zer
+- `sickn33-huggingface-tool-builder` — Use this skill when the user wants to build tool/scripts or achieve a task where using data from the
+- `sickn33-huggingface-zerogpu` — AI demos and GPU compute with Gradio Spaces and Hugging Face Spaces ZeroGPU.
+- `sickn33-hunt-llm-ai` — Hunt LLM/AI feature bugs
+- `sickn33-hunt-rag-vector` — Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding We
+- `sickn33-huntapi-mcp` — Read media metadata, or download video and audio the user has the rights to, from public media URLs 
+- `sickn33-keenable-search-mcp` — Search the public web with site and date filters, and read pages with an extraction prompt, through 
+- `sickn33-langchain-architecture` — Master the LangChain framework for building sophisticated LLM applications with agents, chains, memo
+- `sickn33-langgraph` — Expert in LangGraph - the production-grade framework for building stateful, multi-actor AI applicati
+- `sickn33-llm-app-patterns` — Architecture and integration sketches for LLM applications, with explicit retrieval, tool, privacy a
+- `sickn33-llm-app-security` — Secure LLM-powered applications with input validation, output controls, tenant isolation, and abuse 
+- `sickn33-llm-application-dev-ai-assistant` — Design and implement conversational AI assistants with context management, integration boundaries, a
+- `sickn33-llm-application-dev-langchain-agent` — You are an expert LangChain agent developer specializing in production-grade AI systems using LangCh
+- `sickn33-llm-application-dev-prompt-optimize` — Improve LLM prompts using task-specific evaluation, structured instructions, and regression checks.
+- `sickn33-llm-caching` — Implement multi-layer LLM caching with exact match, semantic similarity, and provider-side prompt ca
+- `sickn33-llm-cost-optimization` — Reduce LLM API and infrastructure costs through model selection, prompt caching, batching, caching, 
+- `sickn33-llm-council` — Run Fireworks-hosted open-weight model councils that compare responses and synthesize a final answer
+- `sickn33-llm-fine-tuning` — Set up infrastructure for fine-tuning LLMs with QLoRA, LoRA, and full fine-tuning using Hugging Face
+- `sickn33-llm-gateway` — Deploy an API gateway for LLM traffic with load balancing, rate limiting, key management, semantic c
+- `sickn33-llm-inference-scaling` — Auto-scale LLM inference clusters on Kubernetes using KEDA, custom GPU metrics, and horizontal pod a
+- `sickn33-llm-ops` — LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custo
+- `sickn33-llm-prompt-optimizer` — Use when improving prompts for any LLM. Applies proven prompt engineering techniques to boost output
+- `sickn33-llm-security` — Authorized security assessment of LLM applications and AI agents: prompt injection, tool abuse, RAG 
+- `sickn33-llm-structured-output` — Get reliable JSON, enums, and typed objects from LLMs using response_format, tool_use, and schema-co
+- `sickn33-local-llm-expert` — Master local LLM inference, model selection, VRAM optimization, and local deployment using Ollama, l
+- `sickn33-mac-mini-llm-lab` — Configure a Mac mini as a reliable local LLM server with remote access, observability, and power-saf
+- `sickn33-maintain-codex-wiki` — Maintain a review-first engineering wiki with provenance, citation-aware queries, explicit capture a
+- `sickn33-mcp-builder` — Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services thro
+- `sickn33-mcp-builder-ms` — Use this skill when building MCP servers to integrate external APIs or services, whether in Python (
+- `sickn33-mcp-config-guard` — Statically audit MCP client configs and AI agent rule files for hardcoded secrets, unpinned packages
+- `sickn33-mcp-dependency-drift-audit` — Statically audit MCP configs for mutable npm/npx package references before approval or CI, without e
+- `sickn33-mcp-ledger-blitz` — Audit MCP and agent skill manifests, check directory listings for duplicates and prepare a per-desti
+- `sickn33-mcp-server` — Before adding a remote MCP server or tool to a web product, adding OAuth to it, or listing it in a d
+- `sickn33-mcp-server-security` — Secure Model Context Protocol (MCP) servers with transport encryption, tool authorization, input val
+- `sickn33-mcp-tool-developer` — Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with T
+- `sickn33-mcp-wire-check` — Check MCP initialization and tool listing before integrating an endpoint.
+- `sickn33-mercury-mcp` — Cheatsheet for the Mercury (proton) MCP tools. Use when connected to the Mercury MCP server to look 
+- `sickn33-n8n-mcp-tools-expert` — Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating confi
+- `sickn33-not-human-search-mcp` — Search AI-ready websites, inspect indexed site details, verify MCP endpoints, and discover tools and
+- `sickn33-oursmeme-bnb-perp-mcp` — Query BNB Chain perpetual markets, 0-fee or low-fee launch parameters, and build unsigned on-chain c
+- `sickn33-parallel-search-mcp` — Search the public web and verify sources with Parallel's free Search MCP. Use when the user chooses 
+- `sickn33-piloterr-mcp` — Get structured JSON from 391 Piloterr scraping endpoints (Amazon, LinkedIn, Zillow, Crunchbase, Goog
+- `sickn33-product-design-harness` — Use when a product direction, feature, workflow, experiment, launch, feedback signal, automation, or
+- `sickn33-protect-mcp-governance` — Agent governance skill for MCP tool calls — Cedar policy authoring, shadow-to-enforce rollout, and E
+- `sickn33-rag-engineer` — Expert in building Retrieval-Augmented Generation systems. Masters embedding models, vector database
+- `sickn33-rag-implementation` — RAG (Retrieval-Augmented Generation) implementation workflow covering embedding selection, vector da
+- `sickn33-rag-infrastructure` — Build and operate Retrieval-Augmented Generation (RAG) infrastructure with vector stores, embedding 
+- `sickn33-rag-observability-evals` — Monitor and evaluate RAG systems with retrieval quality metrics, groundedness checks, hallucination 
+- `sickn33-sandbase-mcp` — Discover, inspect, and invoke 2,000+ AI models and APIs through SandBase's local MCP bridge with exp
+- `sickn33-searchapi-search-mcp` — Search Google (web, News, Scholar, Images), Bing, YouTube, Amazon and 100+ engines as structured res
+- `sickn33-serply-search-mcp` — Search Google, Bing, Google News and Google Scholar, and read public pages, with the Serply MCP serv
+- `sickn33-subagent-driven-development` — Use when executing implementation plans with independent tasks in the current session
+- `sickn33-subagent-orchestrator` — Coordinate quota-aware parallel subagents for large, multi-file Antigravity tasks.
+- `sickn33-sybil-inference-optimisation` — Benchmark and tune local LLM serving against a measured ceiling with controlled comparisons, resourc
+- `sickn33-test-harness` — Writing or running tests, proving a fix, a red or flaky run, a fix that didn't land, 'is it verified
+- `sickn33-train-sentence-transformers` — Train or fine-tune SentenceTransformer, CrossEncoder, and SparseEncoder models for retrieval, simila
+- `sickn33-unsloth-finetuning` — Fine-tune and post-train LLMs with Unsloth Core on a single consumer GPU: VRAM sizing, LoRA/QLoRA, G
+- `sickn33-using-n8n-mcp-skills` — Route n8n MCP workflow design, editing, validation, testing, deployment, credential, execution, and 
+- `sickn33-veille-mcp` — Check emails, domains, phone numbers and IPs for fraud signals, and validate EU VAT numbers and IBAN
+- `sickn33-vllm-server` — Deploy and manage vLLM for high-throughput LLM inference. Configure continuous batching, tensor para
+- `sickn33-worktable-mcp` — Find, cite and update Docs, Records, HTML Docs, annotations and threads in a Worktable workspace thr
+- `w95-mcp-builder` — Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact wi
+- `wshobson-embedding-strategies` — Select and optimize embedding models for semantic search and RAG applications. Use when choosing emb
+- `wshobson-eval-harness-first` — Build the evaluation harness that gates every fine-tuning run — golden sets, per-failure-mode grader
+- `wshobson-finetuning-method-selection` — Decide whether to fine-tune at all, and route to the right method (SFT, DPO/ORPO/KTO, GRPO/RLVR, con
+- `wshobson-langchain-architecture` — Design LLM applications using LangChain 1.x and LangGraph for agents, memory, and tool integration. 
+- `wshobson-llm-evaluation` — Implement comprehensive evaluation strategies for LLM applications using automated metrics, human fe
+- `wshobson-lora-qlora-recipes` — Configure LoRA and QLoRA supervised fine-tuning with current best-practice hyperparameters. Use when
+- `wshobson-protect-mcp-setup` — Configure Cedar policy enforcement and Ed25519 signed receipts for Claude Code tool calls. Use when 
+- `wshobson-rag-implementation` — Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and se
+
+## App automations via Rube MCP / Composio (39)
+
+- `sickn33-asana-automation` — Automate Asana tasks via Rube MCP (Composio): tasks, projects, sections, teams, workspaces. Always s
+- `sickn33-basecamp-automation` — Automate Basecamp project management, to-dos, messages, people, and to-do list organization via Rube
+- `sickn33-box-automation` — Automate Box operations including file upload/download, content search, folder management, collabora
+- `sickn33-brevo-automation` — Automate Brevo (formerly Sendinblue) email marketing operations through Composio's Brevo toolkit via
+- `sickn33-cal-com-automation` — Automate Cal.com tasks via Rube MCP (Composio): manage bookings, check availability, configure webho
+- `sickn33-canva-automation` — Automate Canva tasks via Rube MCP (Composio): designs, exports, folders, brand templates, autofill. 
+- `sickn33-clickup-automation` — Automate ClickUp project management including tasks, spaces, folders, lists, comments, and team oper
+- `sickn33-close-automation` — Automate Close CRM tasks via Rube MCP (Composio): create leads, manage calls/SMS, handle tasks, and 
+- `sickn33-confluence-automation` — Automate Confluence page creation, content search, space management, labels, and hierarchy navigatio
+- `sickn33-dropbox-automation` — Automate Dropbox file management, sharing, search, uploads, downloads, and folder operations via Rub
+- `sickn33-freshdesk-automation` — Automate Freshdesk helpdesk operations including tickets, contacts, companies, notes, and replies vi
+- `sickn33-freshservice-automation` — Automate Freshservice ITSM tasks via Rube MCP (Composio): create/update tickets, bulk operations, se
+- `sickn33-hubspot-automation` — Automate HubSpot CRM operations (contacts, companies, deals, tickets, properties) via Rube MCP using
+- `sickn33-instagram-automation` — Automate Instagram tasks via Rube MCP (Composio): create posts, carousels, manage media, get insight
+- `sickn33-intercom-automation` — Automate Intercom tasks via Rube MCP (Composio): conversations, contacts, companies, segments, admin
+- `sickn33-jira-automation` — Automate Jira tasks via Rube MCP (Composio): issues, projects, sprints, boards, comments, users. Alw
+- `sickn33-klaviyo-automation` — Automate Klaviyo tasks via Rube MCP (Composio): manage email/SMS campaigns, inspect campaign message
+- `sickn33-linear-automation` — Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always searc
+- `sickn33-linkedin-automation` — Automate LinkedIn tasks via Rube MCP (Composio): create posts, manage profile, company info, comment
+- `sickn33-make-automation` — Automate Make (Integromat) tasks via Rube MCP (Composio): operations, enums, language and timezone l
+- `sickn33-microsoft-teams-automation` — Automate Microsoft Teams tasks via Rube MCP (Composio): send messages, manage channels, create meeti
+- `sickn33-miro-automation` — Automate Miro tasks via Rube MCP (Composio): boards, items, sticky notes, frames, sharing, connector
+- `sickn33-monday-automation` — Automate Monday.com work management including boards, items, columns, groups, subitems, and updates 
+- `sickn33-one-drive-automation` — Automate OneDrive file management, search, uploads, downloads, sharing, permissions, and folder oper
+- `sickn33-outlook-automation` — Automate Outlook tasks via Rube MCP (Composio): emails, calendar, contacts, folders, attachments. Al
+- `sickn33-outlook-calendar-automation` — Automate Outlook Calendar tasks via Rube MCP (Composio): create events, manage attendees, find meeti
+- `sickn33-pipedrive-automation` — Automate Pipedrive CRM operations including deals, contacts, organizations, activities, notes, and p
+- `sickn33-postmark-automation` — Automate Postmark email delivery tasks via Rube MCP (Composio): send templated emails, manage templa
+- `sickn33-reddit-automation` — Automate Reddit tasks via Rube MCP (Composio): search subreddits, create posts, manage comments, and
+- `sickn33-salesforce-automation` — Automate Salesforce tasks via Rube MCP (Composio): leads, contacts, accounts, opportunities, SOQL qu
+- `sickn33-segment-automation` — Automate Segment tasks via Rube MCP (Composio): track events, identify users, manage groups, page vi
+- `sickn33-slack-automation` — Automate Slack workspace operations including messaging, search, channel management, and reaction wo
+- `sickn33-tiktok-automation` — Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, a
+- `sickn33-todoist-automation` — Automate Todoist task management, projects, sections, filtering, and bulk operations via Rube MCP (C
+- `sickn33-trello-automation` — Automate Trello boards, cards, and workflows via Rube MCP (Composio). Create cards, manage lists, as
+- `sickn33-twitter-automation` — Automate Twitter/X tasks via Rube MCP (Composio): posts, search, users, bookmarks, lists, media. Alw
+- `sickn33-wrike-automation` — Automate Wrike project management via Rube MCP (Composio): create tasks/folders, manage projects, as
+- `sickn33-zoho-crm-automation` — Automate Zoho CRM tasks via Rube MCP (Composio): create/update records, search contacts, manage lead
+- `sickn33-zoom-automation` — Automate Zoom meeting creation, management, recordings, webinars, and participant tracking via Rube 
+
+## Security & pentesting (22)
+
+- `mohit-injection-spotter` — Spot prompt-injection in untrusted content before an agent acts on it — the anatomy of injected inst
+- `mohit-pentest-report` — Write a clear penetration-test report from findings of an authorized engagement. Use when documentin
+- `sickn33-burp-suite-testing` — Execute comprehensive web application security testing using Burp Suite's integrated toolset, includ
+- `sickn33-darkmoon-pentest` — Start, follow and triage authorized autonomous AI pentest runs on a self-hosted Darkmoon Pro instanc
+- `sickn33-dast-scanning` — Perform dynamic application security testing with OWASP ZAP, Burp Suite, and Nikto.
+- `sickn33-ffuf-web-fuzzing` — Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing wit
+- `sickn33-firmware-pentest` — Firmware penetration testing following the OWASP FSTM nine-stage flow: extraction, EMBA automation, 
+- `sickn33-hunt-ssti` — Hunt server-side template injection (SSTI) across Jinja2 (Flask/Django), Twig (Symfony), Freemarker 
+- `sickn33-hunt-xss` — Hunting skill for xss vulnerabilities.
+- `sickn33-malware-analysis` — Analyze suspected malware through static, dynamic, and behavioral techniques: IOC extraction, YARA/S
+- `sickn33-malware-analyst` — Expert malware analyst specializing in defensive malware research, threat intelligence, and incident
+- `sickn33-patch-diff-exploit` — Locate vulnerability fixes in vendor patches, diff binaries across versions, and build N-day PoCs. A
+- `sickn33-pentest-checklist` — Provide a comprehensive checklist for planning, executing, and following up on penetration tests. En
+- `sickn33-pentest-commands` — Provide a comprehensive command reference for penetration testing tools including network scanning, 
+- `sickn33-pentest-tools` — Operate 20+ penetration-testing tools (Nmap, Nuclei, SQLMap, FFUF, Hashcat, and more) through struct
+- `sickn33-prompt-injection-defense` — Defend AI systems against prompt injection and indirect prompt attacks using input controls, tool pe
+- `sickn33-sast-configuration` — Static Application Security Testing (SAST) tool setup, configuration, and custom rule creation for c
+- `sickn33-sast-scanning` — Perform static application security testing with tools like Semgrep, CodeQL, and SonarQube.
+- `sickn33-security-scanning-security-sast` — Static Application Security Testing (SAST) for code vulnerability analysis across multiple languages
+- `sickn33-vulnerability-scanner` — Advanced vulnerability analysis principles. OWASP 2025, Supply Chain Security, attack surface mappin
+- `sickn33-vulnerability-scanning` — Scan systems and dependencies for CVEs and security vulnerabilities.
+- `wshobson-sast-configuration` — Configure Static Application Security Testing (SAST) tools for automated vulnerability detection in 
+
+## Kept: data & analytics (72)
+
+- `alirez-ab-test-setup` — Use before planning or launching any A/B, split or multivariate test, or when asked if a result is s
+- `alirez-agent-regression-evals` — Use before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdic
+- `alirez-code-reviewer` — Use for any code review: a pull request, a diff, a commit, or a pasted function, handler or file in 
+- `alirez-embedded-iot-mentor` — Use for any embedded or IoT hardware project (ESP32, STM32, Arduino, Pico, firmware, PCB, MQTT, Home
+- `alirez-gcp-cloud-architect` — Design, deploy and cut the cost of Google Cloud setups: Cloud Run, GKE, Functions, Cloud SQL, BigQue
+- `alirez-helm-chart-builder` — Use for any Helm chart to create, review or harden (values.yaml, templates, subcharts, RBAC, pod sec
+- `alirez-prompt-engineer-toolkit` — Use when a marketing team's AI prompts need testing, versioning or governance, before shipping a pro
+- `alirez-saas-scaffolder` — Use when starting a new SaaS app with auth, database, Stripe billing and a dashboard (Next.js App Ro
+- `alirez-security-guidance` — Use when installing or tuning the PreToolUse security hook that warns before Claude writes command i
+- `alirez-snowflake-development` — Use for Snowflake work: SQL, Dynamic Tables, Streams and Tasks, Cortex AI functions and agents, Snow
+- `lyndon-code-data-analysis-scaffolds` — Generates structured scaffolds (frameworks, checklists, templates) for technical work — TDD test sui
+- `lyndon-financial-unit-economics` — Analyzes profitability per customer, product, or transaction to determine business model viability a
+- `mohit-agent-hiring-panel` — Hire an AI agent the way you'd hire an employee — a role spec with success criteria, a structured wo
+- `mohit-frontend-design` — Produce frontend UI that actually looks designed — a working spacing/type system, deliberate color u
+- `mohit-weather-now` — Get current weather and forecasts with zero API keys — wttr.in one-liners for humans, Open-Meteo JSO
+- `rebecca-html-report-builder` — Create polished HTML technical reports and multi-page documents for consulting deliverables. Feature
+- `sickn33-ab-test-setup` — Use when designing an A/B or split test: define the hypothesis, control and variants, estimate sampl
+- `sickn33-agent-memory-mcp` — Guide to the external agentMemory MCP server and its dashboard for persistent, searchable agent know
+- `sickn33-amplitude-automation` — Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identificatio
+- `sickn33-aws-cost-operations` — AWS cost optimization, monitoring, and operational excellence expert. Use when analyzing AWS bills, 
+- `sickn33-azure-ai-textanalytics-py` — Azure AI Text Analytics SDK for sentiment analysis, entity recognition, key phrases, language detect
+- `sickn33-azure-ai-translation-document-py` — Azure AI Document Translation SDK for batch translation of documents with format preservation. Use f
+- `sickn33-azure-monitor-audit` — Route Azure Activity Logs and resource diagnostics to Log Analytics. Use for Azure Monitor diagnosti
+- `sickn33-azure-monitor-ingestion-py` — Azure Monitor Ingestion SDK for Python. Use for sending custom logs to Log Analytics workspace via L
+- `sickn33-azure-monitor-query-java` — Azure Monitor Query SDK for Java. Execute Kusto queries against Log Analytics workspaces and query m
+- `sickn33-azure-monitor-query-py` — Azure Monitor Query SDK for Python. Use for querying Log Analytics workspaces and Azure Monitor metr
+- `sickn33-azure-resource-manager-sql-dotnet` — Azure Resource Manager SDK for Azure SQL in .NET.
+- `sickn33-azure-sql` — Provision Azure SQL Database and Cosmos DB. Configure security, backups, and replication. Use when d
+- `sickn33-azure-storage-file-datalake-py` — Azure Data Lake Storage Gen2 SDK for Python. Use for hierarchical file systems, big data analytics, 
+- `sickn33-blender-archviz` — Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composi
+- `sickn33-chartquery-mcp` — Render Chart.js charts, Mermaid and other diagrams, QR codes, barcodes and thermal printer labels (Z
+- `sickn33-code-review-excellence` — Review a defined code diff for correctness, security, performance and maintainability; report eviden
+- `sickn33-database` — Database development and operations workflow covering SQL, NoSQL, database design, migrations, optim
+- `sickn33-datadog-automation` — Automate Datadog tasks via Rube MCP (Composio): query metrics, search logs, manage monitors/dashboar
+- `sickn33-frontend-ui-dark-ts` — A modern dark-themed React UI system using Tailwind CSS and Framer Motion. Designed for dashboards, 
+- `sickn33-gcp-audit-logs` — Review Google Cloud Audit Logs, Data Access settings and export sinks. Use for Cloud Logging queries
+- `sickn33-gcp-cloud-sql` — Provision Cloud SQL databases. Configure high availability, backups, and security. Use when deployin
+- `sickn33-geospatial-python` — Process vector and raster geospatial data with GeoPandas, Shapely, PyProj, and Rasterio. Prevent CRS
+- `sickn33-google-no-code` — Design Google Forms and wire Apps Script triggers (onFormSubmit) for email alerts, spreadsheet loggi
+- `sickn33-grafana-dashboards` — Create and manage production-ready Grafana dashboards for comprehensive system observability.
+- `sickn33-helm-chart-scaffolding` — Comprehensive guidance for creating, organizing, and managing Helm charts for packaging and deployin
+- `sickn33-helm-charts` — Create, manage, and deploy Helm charts for Kubernetes package management.
+- `sickn33-hugging-face-trackio` — Track and visualize ML training experiments with Trackio. Use when logging metrics during training (
+- `sickn33-huggingface-datasets` — Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, pagin
+- `sickn33-kubernetes-deployment` — Kubernetes deployment workflow for container orchestration, Helm charts, service mesh, and productio
+- `sickn33-kubestellar-console` — Multi-cluster Kubernetes dashboard with AI-powered operations via MCP server and 10+ built-in agent 
+- `sickn33-lightweight-charts-react-components` — Build and debug React financial charts with realtime candles, viewport-preserving history, indicator
+- `sickn33-llm-evaluation` — Master comprehensive evaluation strategies for LLM applications, from automated metrics to human eva
+- `sickn33-ml-engineer` — Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model
+- `sickn33-multi-tenant-llm-hosting` — Design secure, multi-tenant LLM hosting platforms with tenant isolation, quotas, billing attribution
+- `sickn33-postgres-readonly-queries` — Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and de
+- `sickn33-product-decision-agent` — 中文产品决策 Agent。用于需求优先级、Roadmap、增长、留存、运营、数据异常、A/B Test、项目延期和跨团队协作；先判断事实、阶段、核心阻塞与主导机制，再给出下一步、停止清单和切换条件。默
+- `sickn33-prometheus-grafana` — Set up metrics collection and visualization with Prometheus and Grafana.
+- `sickn33-rust-sqlx-migration-checksums` — Repair SQLx migration checksum mismatches. Recover the applied SQL text, add a new migration, and ve
+- `sickn33-rust-sqlx-nullable-scalar-lookups` — Preserve missing rows, SQL NULL, and concrete values in Rust SQLx scalar lookups. Trace nested Optio
+- `sickn33-sankhya-dashboard-html-jsp-custom-best-pratices` — This skill should be used when the user asks for patterns, best practices, creation, or fixing of Sa
+- `sickn33-snowflake-development` — Comprehensive Snowflake development assistant covering SQL best practices, data pipeline design (Dyn
+- `sickn33-sql-injection-testing` — Execute comprehensive SQL injection vulnerability assessments on web applications to identify databa
+- `sickn33-sqlmap-database-pentesting` — Provide systematic methodologies for automated SQL injection detection and exploitation using SQLMap
+- `sickn33-sre-dashboards` — Design and operationalize SRE dashboards that surface reliability, latency, error, saturation, and c
+- `sickn33-talivia-agent-kit` — Set up and verify Talivia revenue analytics through MCP, with explicit confirmation for website chan
+- `sickn33-threejs-skills` — Create 3D scenes, interactive experiences, and visual effects using Three.js. Use when user requests
+- `sickn33-tokenwise` — Measurement-driven model router for Claude Code. Routes Haiku/Sonnet/Opus per task class, logs every
+- `sickn33-trigger-dev` — Trigger.dev expert for background jobs, AI workflows, and reliable async execution with excellent de
+- `sickn33-vibe-shield` — Audit Next.js, React, Express, Hono, Supabase SQL, Stripe webhooks, and SKILL.md or MCP configs acro
+- `sickn33-web-media-getter` — One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returnin
+- `w95-frontend-design` — Create distinctive, production-grade frontend interfaces with high design quality. Use this skill wh
+- `w95-postgres` — Execute read-only SQL queries against multiple PostgreSQL databases. Use when: (1) querying PostgreS
+- `w95-unit-economics` — description: Analyze unit economics for PE targets — ARR cohorts, LTV/CAC, net retention, payback pe
+- `wshobson-code-review-excellence` — Master effective code review practices to provide constructive feedback, catch bugs early, and foste
+- `wshobson-grafana-dashboards` — Create and manage production Grafana dashboards for real-time visualization of system and applicatio
+- `wshobson-helm-chart-scaffolding` — Design, organize, and manage Helm charts for templating and packaging Kubernetes applications with r

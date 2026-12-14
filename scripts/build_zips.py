@@ -43,6 +43,10 @@ WEB_DESCRIPTIONS = {
 # skill runs (licenses, benchmark output, eval and test fixtures, repo housekeeping)
 # are left out to stay under it.
 MAX_FILES = 20000
+# claude.ai: "The limit is 5,000" skills per plugin, nested SKILL.md files included.
+# web-exclude.txt lists the developer-only skills left out to stay under it.
+MAX_SKILLS = 5000
+EXCLUDE_FILE = ROOT / "web-exclude.txt"
 MAX_BYTES = 200 * 1000 * 1000
 # .claude-plugin / plugin.json: the uploader demands exactly one plugin manifest per zip,
 # and some vendored skills ship their own. .zip: nested archives are rejected.
@@ -130,13 +134,18 @@ def main():
         old.unlink()
     manifest = json.loads((PLUGIN / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
     manifest["description"] = "7,000+ business skills. Start with /help-me, /im-lost or /list-skills."
-    used = {d.name for d in SKILLS.iterdir() if d.is_dir()}
+    exclude = {l.strip() for l in EXCLUDE_FILE.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")}
+    skill_dirs = sorted(d for d in SKILLS.iterdir() if d.is_dir() and d.name not in exclude)
+    used = {d.name for d in skill_dirs}
+    # the routers search this, so it must only list skills that are in the zip
+    tsv = (PLUGIN / "catalog.tsv").read_text(encoding="utf-8").splitlines()
+    catalog = "\n".join([tsv[0]] + [l for l in tsv[1:] if l.split("\t", 1)[0] not in exclude]) + "\n"
     renamed = fixed_nested = 0
     raw = 0
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         z.writestr(".claude-plugin/plugin.json", json.dumps(manifest, indent=2) + "\n")
-        z.write(PLUGIN / "catalog.tsv", "catalog.tsv")
-        for skill_dir in sorted(d for d in SKILLS.iterdir() if d.is_dir()):
+        z.writestr("catalog.tsv", catalog)
+        for skill_dir in skill_dirs:
             files = [f for f in sorted(skill_dir.rglob("*")) if f.is_file() and not f.is_symlink()]
             files = [f for f in files if wanted(f.relative_to(skill_dir).as_posix())]
             # rename paths with characters outside the allowed set, and fix references to them
@@ -178,10 +187,11 @@ def main():
                     raw += f.stat().st_size
         names = z.namelist()
     problems = [n for n in names if len(n) > 472 or n.count("/") + 1 > 12 or any(len(p) > 255 for p in n.split("/"))]
-    print(f"built {OUT}: {len(used)} skills incl. nested, {len(names)} files, {raw / 1048576:.1f} MB uncompressed, "
+    skill_count = sum(1 for n in names if n.endswith("/SKILL.md"))
+    print(f"built {OUT}: {skill_count} skills incl. nested ({len(exclude)} excluded), {len(names)} files, {raw / 1048576:.1f} MB uncompressed, "
           f"{OUT.stat().st_size / 1048576:.1f} MB zipped; renamed {renamed} paths, fixed {fixed_nested} nested skills")
-    if problems or len(names) > MAX_FILES or raw > MAX_BYTES:
-        raise SystemExit(f"!! over limits: {len(problems)} bad paths, {len(names)} files, {raw} bytes")
+    if problems or len(names) > MAX_FILES or raw > MAX_BYTES or skill_count > MAX_SKILLS:
+        raise SystemExit(f"!! over limits: {len(problems)} bad paths, {len(names)} files, {raw} bytes, {skill_count} skills")
 
 
 if __name__ == "__main__":

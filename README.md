@@ -46,7 +46,7 @@ claude plugin uninstall we-brand@we-brand-skills
 
 ## claude.ai (web and desktop chat)
 
-claude.ai does not install from GitHub. The whole library goes up as one plugin zip. It holds the three starter skills (`/help-me`, `/im-lost`, `/list-skills`) and every library skill as its own `/<skill-name>` command. Descriptions are trimmed to claude.ai's 200-character limit.
+claude.ai does not install from GitHub. The whole library goes up as one plugin zip. It holds the three starter skills (`/help-me`, `/im-lost`, `/list-skills`) and every library skill as its own `/<skill-name>` command. Descriptions are trimmed to claude.ai's 200-character limit. claude.ai allows 5,000 skills per plugin, so the 2,198 developer-only skills listed in [web-exclude.txt](web-exclude.txt) are left out of this zip (about 4,900 remain). Claude Code still gets every skill.
 
 1. Build the zip (needs Python 3):
    ```bash
