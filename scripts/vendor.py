@@ -28,6 +28,14 @@ ROUTERS = {"help-me", "im-lost", "list-skills", "add-skill"}
 # Each folder is <name>/SKILL.md and is copied into the plugin like a vendored skill, under
 # that name. A name already used by a vendored skill or a router is skipped.
 TEAM = ROOT / "team-skills"
+# remove.txt: skill names left out of the library everywhere, one per line
+REMOVE_FILE = ROOT / "remove.txt"
+
+
+def removed_names():
+    if not REMOVE_FILE.exists():
+        return set()
+    return {l.strip() for l in REMOVE_FILE.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")}
 
 CATEGORIES = [
     ("marketing", ["marketing", "seo", "content", "copy", "brand", "social", "email", "campaign", "ads", "advert", "newsletter", "influenc", "growth", "funnel", "landing", "cro", "conversion", "launch", "press-release", "community", "linkedin", "tiktok", "instagram", "youtube", "twitter", "creative", "messaging", "positioning", "audience"]),
@@ -173,6 +181,7 @@ def vendor(cache, fetch_sources):
     SKILLS.mkdir(parents=True, exist_ok=True)
 
     catalog = []
+    removed = removed_names()
     for src in cfg["sources"]:
         repo_dir = fetch(src, cache) if fetch_sources else cache / src["id"]
         if not repo_dir.exists():
@@ -198,6 +207,8 @@ def vendor(cache, fetch_sources):
                     name = slug(f"{src['id']}-{base_name}", 60) + f"-{i}"
                     i += 1
             used.add(name)
+            if name in removed:
+                continue
             out = SKILLS / name
             if skill_dir:
                 shutil.copytree(skill_dir, out, symlinks=False, ignore_dangling_symlinks=True,

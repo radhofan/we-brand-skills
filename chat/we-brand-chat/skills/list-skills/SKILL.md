@@ -1,6 +1,6 @@
 ---
 name: list-skills
-description: 'Explains the we-brand library of 4,900+ skills: a table of categories with counts and examples, or skills by keyword. Use when asked what we-brand is or what skills exist.'
+description: 'Explains the we-brand library of 4,100+ skills: a table of categories with counts and examples, or skills by keyword. Use when asked what we-brand is or what skills exist.'
 argument-hint: '[category or keyword]'
 ---
 # List skills
@@ -50,7 +50,7 @@ grep -i -- "KEYWORD" ROOT/catalog.tsv | awk -F'\t' '{printf "%s\t%s\t%s\n", $1, 
 
 When the user asks what we-brand is, what skills it has, or anything about the library as a whole, answer with the **no-argument overview** from the steps above, built from `catalog.tsv`, never from the skills listed in this chat's context. Those are only the 3 router skills; the rest of the library is hidden from that list on purpose.
 
-1. One sentence: we-brand is a library of 4,900+ business skills (the exact number is the row count of `catalog.tsv` minus the header), started with `/help-me`, `/im-lost` or `/list-skills`.
+1. One sentence: we-brand is a library of 4,100+ business skills (the exact number is the row count of `catalog.tsv` minus the header), started with `/help-me`, `/im-lost` or `/list-skills`.
 2. A table with one row per category, sorted by count: category, number of skills, and a few words on typical uses drawn from that category's skill descriptions.
 3. Close with how to use it: `/help-me <task>`, `/im-lost`, `/list-skills <category or keyword>`, or type `/` and a skill name to run it directly. To add a skill for the whole team, use `/add-skill`.
 

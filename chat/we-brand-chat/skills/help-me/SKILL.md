@@ -1,6 +1,6 @@
 ---
 name: help-me
-description: Finds and runs the right skill from the we-brand library of 4,900+ business skills. Use when the user says "help me" or asks which skill fits a task.
+description: Finds and runs the right skill from the we-brand library of 4,100+ business skills. Use when the user says "help me" or asks which skill fits a task.
 argument-hint: '[what you want to get done]'
 ---
 # Help me
