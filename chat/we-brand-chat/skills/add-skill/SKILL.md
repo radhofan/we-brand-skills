@@ -34,9 +34,9 @@ Help the user turn a repeatable task into a we-brand skill and publish it for th
 
    Percent-encode every value with code execution, for example Python `urllib.parse.urlencode`, never by hand. If the encoded URL is longer than 7,000 characters, leave out the `instructions` parameter. Then give the Instructions in one fenced `markdown` block for the user to paste into that box.
 
-5. **Tell the user how to publish.** Give the link, then the steps for that form:
+5. **Tell the user how to publish.** Give the link as a short Markdown link, exactly `[Publish <name>](<full URL>)`. Never print the raw URL: it holds the whole skill and runs to thousands of characters. Then give the steps for that form:
    - **Google form:**
-     1. Open the link. Sign in with your work Google account if asked.
+     1. Click the link.
      2. Check the fields, then press **Add skill**.
      3. It's in the library in about 5 minutes. The form shows an error instead if something is wrong.
    - **GitHub form:**
