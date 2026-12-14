@@ -63,7 +63,7 @@ The same build also writes `dist/claude-ai/we-brand.zip` for **Upload a plugin**
 
 1. In Claude chat or Claude Code, type `/add-skill` and describe the skill. Claude writes it and gives a pre-filled link.
 2. Open the link and submit. With the Google form ([apps-script/](apps-script/), set up once by the repo owner) that's a work Google sign-in and **Add skill**, with no GitHub account. Without it, the link goes to a GitHub issue form: sign in to GitHub (a free account works) and press **Submit new issue**.
-3. A GitHub Action adds the skill as `team-<name>`, rebuilds both plugins, pushes, and closes the issue, usually within 5 minutes. Everyone gets it on their next sync or plugin update.
+3. A GitHub Action adds the skill under the name the author chose, rebuilds both plugins, pushes, and closes the issue, usually within 5 minutes. Everyone gets it on their next sync or plugin update.
 
 The Google form only accepts the emails or domain set in its script properties. The GitHub form only accepts usernames listed in [.github/skill-authors.txt](.github/skill-authors.txt). The repo is public and every skill reaches everyone's Claude, so issues from anyone else are closed without changes. Submitting the same name again replaces that skill. Team skills live in [team-skills/](team-skills/).
 

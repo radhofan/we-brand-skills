@@ -27,7 +27,7 @@ function doGet(e) {
 }
 
 function slug_(s) {
-  return String(s || '').toLowerCase().replace(/^team-/, '').replace(/[^a-z0-9]+/g, '-')
+  return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '').replace(/claude/g, 'cld').replace(/anthropic/g, 'anthr').slice(0, 58).replace(/-+$/, '');
 }
 
@@ -68,7 +68,7 @@ function submitSkill(form) {
     throw new Error('GitHub refused the skill (' + res.getResponseCode() + '): ' + res.getContentText().slice(0, 300));
   }
   return {
-    name: 'team-' + name,
+    name: name,
     status: 'https://github.com/' + REPO + '/actions/workflows/add-skill.yml',
   };
 }

@@ -1,6 +1,6 @@
 # "Add a skill" Google form
 
-A Google Apps Script web app that lets coworkers add skills with their work Google account, with no GitHub account. `/add-skill` gives them a pre-filled link to it. On submit, it sends the skill to GitHub with your token. The `add-skill` GitHub Action then adds it as `team-<name>` and rebuilds both plugins.
+A Google Apps Script web app that lets coworkers add skills with their work Google account, with no GitHub account. `/add-skill` gives them a pre-filled link to it. On submit, it sends the skill to GitHub with your token. The `add-skill` GitHub Action then adds it as `/<name>` and rebuilds both plugins.
 
 ## One-time setup (repo owner)
 

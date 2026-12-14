@@ -1,6 +1,6 @@
 # Team skills
 
-Skills the team adds with `/add-skill` (or the "Add a skill" issue form) land here as `team-<name>/SKILL.md`.
+Skills the team adds with `/add-skill` (or the "Add a skill" issue form) land here as `<name>/SKILL.md`.
 The bot copies them into the plugin and catalogs. After editing by hand, run:
 
 ```bash

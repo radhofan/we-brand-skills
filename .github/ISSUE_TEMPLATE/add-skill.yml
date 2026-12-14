@@ -13,7 +13,7 @@ body:
     id: name
     attributes:
       label: Skill name
-      description: A few words, lowercase. It becomes `/team-<name>`.
+      description: A few words, lowercase. It becomes `/<name>`. It can't match an existing library skill.
       placeholder: weekly sales recap
     validations:
       required: true

@@ -25,7 +25,8 @@ PLUGIN = ROOT / "plugins" / "we-brand"
 SKILLS = PLUGIN / "skills"
 ROUTERS = {"help-me", "im-lost", "list-skills", "add-skill"}
 # Skills the team adds themselves (through the "Add a skill" issue form or by hand).
-# Each folder is team-<name>/SKILL.md and is copied into the plugin like a vendored skill.
+# Each folder is <name>/SKILL.md and is copied into the plugin like a vendored skill, under
+# that name. A name already used by a vendored skill or a router is skipped.
 TEAM = ROOT / "team-skills"
 
 CATEGORIES = [
@@ -229,10 +230,11 @@ def add_team(catalog):
         skill_md = d / "SKILL.md"
         if not skill_md.is_file():
             continue
-        name = slug(d.name if d.name.startswith("team-") else f"team-{d.name}")
+        name = slug(d.name)
         out = SKILLS / name
-        if out.exists():
-            shutil.rmtree(out)
+        if name in ROUTERS or out.exists():
+            print(f"!! team skill {d.name} skipped: the name is already taken", file=sys.stderr)
+            continue
         shutil.copytree(d, out, symlinks=False, ignore_dangling_symlinks=True,
                         ignore=shutil.ignore_patterns(".git", ".DS_Store"))
         text = skill_md.read_text(encoding="utf-8", errors="replace")

@@ -18,7 +18,7 @@ Help the user turn a repeatable task into a we-brand skill and publish it for th
 2. **Check for duplicates.** Search the library catalog for skills that already do this (see "Where the catalog lives"). If one fits closely, name it, then ask whether to still add a new one.
 
 3. **Write the skill.** Produce these four fields:
-   - **Skill name**: 2–5 lowercase words joined by hyphens, like `weekly-sales-recap`. Don't add `team-`: the bot adds it, and the command becomes `/team-<name>`.
+   - **Skill name**: 2–5 lowercase words joined by hyphens, like `weekly-sales-recap`. The command becomes `/<name>`. It must not match an existing library skill: check the catalog, and pick another name if it does.
    - **Category**: exactly one of `marketing`, `strategy`, `research`, `product`, `business-analysis`, `sales`, `finance`, `people-ops`, `legal-compliance`, `design`, `data`, `writing-docs`, `engineering`, `other`.
    - **When to use it**: one or two sentences, at most 200 characters, no `<` or `>`. Say what it does and when to use it. The routers match tasks against this text.
    - **Instructions**: the Markdown body Claude follows when the skill runs. Write it as direct steps: what to ask for if missing, how to do the work, the output format, and quality checks. Keep the user's own rules and examples. No frontmatter.
@@ -44,7 +44,7 @@ Help the user turn a repeatable task into a we-brand skill and publish it for th
      2. Check the fields, then press **Submit new issue**.
      3. The bot adds the skill and closes the issue with a comment, usually within 5 minutes. If something is wrong, it comments with the reason. Edit the issue to try again.
 
-   Either way, the new skill reaches claude.ai on the next marketplace sync (or right away with **Check for updates** on the marketplace), and Claude Code on the next plugin update. Run it with `/team-<name>`, or ask `/help-me`.
+   Either way, the new skill reaches claude.ai on the next marketplace sync (or right away with **Check for updates** on the marketplace), and Claude Code on the next plugin update. Run it with `/<name>`, or ask `/help-me`.
 
 To change a team skill later, submit the form again with the same name. The new version replaces the old one.
 

@@ -20,7 +20,7 @@
 <h2>Add a we-brand skill</h2>
 <p>Easiest: type <code>/add-skill</code> in Claude. It fills this form for you. Press <b>Add skill</b> and it's in the library for everyone in about 5 minutes. Using an existing name replaces that skill.</p>
 <form id="f" onsubmit="return send(event)">
-  <label>Skill name <span class="hint">a few words; it becomes /team-&lt;name&gt;</span>
+  <label>Skill name <span class="hint">a few words; it becomes /&lt;name&gt;</span>
     <input name="name" required value="<?= p.name || '' ?>"></label>
   <label>Category
     <select name="category">
