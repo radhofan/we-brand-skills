@@ -23,8 +23,10 @@ ROUTERS = {"help-me", "im-lost", "list-skills"}
 # skill runs (licenses, benchmark output, eval and test fixtures, repo housekeeping),
 # so leaving them out keeps every skill working while staying under the cap.
 MAX_FILES = 20000
-SKIP_DIRS = {"benchmarks", "evals", "tests", "test", "__pycache__", "node_modules"}
-SKIP_FILES = re.compile(r"^(licen[cs]e.*|changelog.*|\.gitkeep|\.gitignore|\.ds_store|package-lock\.json)$", re.I)
+# .claude-plugin / plugin.json: claude.ai's uploader demands exactly one plugin manifest per zip,
+# and some vendored skills ship their own.
+SKIP_DIRS = {"benchmarks", "evals", "tests", "test", "__pycache__", "node_modules", ".claude-plugin"}
+SKIP_FILES = re.compile(r"^(licen[cs]e.*|changelog.*|\.gitkeep|\.gitignore|\.ds_store|package-lock\.json|plugin\.json|marketplace\.json|.*\.plugin)$", re.I)
 
 
 def wanted(f, skill_dir):
