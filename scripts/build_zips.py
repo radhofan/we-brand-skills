@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build one zip for claude.ai (Plugins > Upload a plugin).
+"""Build one zip for claude.ai (Customize > Plugins > Upload a plugin).
 
 Usage:
   python3 scripts/build_zips.py
@@ -7,9 +7,18 @@ Usage:
 Output: dist/claude-ai/we-brand.zip, a plugin with the same layout as the
 Claude Code plugin, so every skill is its own slash command on claude.ai too:
   .claude-plugin/plugin.json
-  catalog.tsv                  the skill index the routers search
-  skills/help-me/ im-lost/ list-skills/   router skills
-  skills/<name>/...            every library skill, runnable as /<name>
+  catalog.tsv                            the skill index the routers search
+  skills/help-me/ im-lost/ list-skills/  router skills
+  skills/<name>/...                      every library skill, runnable as /<name>
+
+The upload rules it applies come from the Plugins API "Upload requirements"
+(platform.claude.com/docs/en/manage-claude/plugins-api):
+  - every SKILL.md, nested ones included, needs frontmatter `name` (lowercase
+    letters, digits, hyphens, max 64) and `description`, with no XML tags,
+    and no two skills may share a name
+  - paths use only letters, digits, spaces and _ . - / ( ) ,
+  - path depth max 12, path length max 472, names max 255
+  - no nested .zip files, no symlinks
 """
 import json
 import re
@@ -23,34 +32,47 @@ PLUGIN = ROOT / "plugins" / "we-brand"
 SKILLS = PLUGIN / "skills"
 OUT = ROOT / "dist" / "claude-ai" / "we-brand.zip"
 ROUTERS = {"help-me", "im-lost", "list-skills"}
-# claude.ai caps skill descriptions at 200 characters
+# claude.ai's skill form caps descriptions at 200 characters
 DESC_LIMIT = 200
 WEB_DESCRIPTIONS = {
     "help-me": "Finds and runs the right skill from the we-brand library of 7,000+ business skills. Use when the user says \"help me\" or asks which skill fits a task.",
     "im-lost": "Asks up to 3 quick questions, then picks and runs a we-brand skill. Use when the user is lost, unsure where to start, or vague.",
     "list-skills": "Lists we-brand library skills by category or keyword. Use when the user asks what skills exist or wants to browse them.",
 }
-# claude.ai rejects zips with more than 20,000 files. These are never read when a
-# skill runs (licenses, benchmark output, eval and test fixtures, repo housekeeping),
-# so leaving them out keeps every skill working while staying under the cap.
+# The 20,000-file cap is enforced by the upload form itself. Files never read when a
+# skill runs (licenses, benchmark output, eval and test fixtures, repo housekeeping)
+# are left out to stay under it.
 MAX_FILES = 20000
-# .claude-plugin / plugin.json: claude.ai's uploader demands exactly one plugin manifest per zip,
-# and some vendored skills ship their own.
+MAX_BYTES = 200 * 1000 * 1000
+# .claude-plugin / plugin.json: the uploader demands exactly one plugin manifest per zip,
+# and some vendored skills ship their own. .zip: nested archives are rejected.
 SKIP_DIRS = {"benchmarks", "evals", "tests", "test", "__pycache__", "node_modules", ".claude-plugin"}
-SKIP_FILES = re.compile(r"^(licen[cs]e.*|changelog.*|\.gitkeep|\.gitignore|\.ds_store|package-lock\.json|plugin\.json|marketplace\.json|.*\.plugin)$", re.I)
+SKIP_FILES = re.compile(r"^(licen[cs]e.*|changelog.*|\.gitkeep|\.gitignore|\.ds_store|package-lock\.json|plugin\.json|marketplace\.json|.*\.plugin|.*\.zip)$", re.I)
 FIND_CATALOG = "`find / -name catalog.tsv -not -path '/proc/*' 2>/dev/null` and use the one whose folder also holds `skills/help-me/`"
+TEXT_EXT = {".md", ".txt", ".py", ".js", ".mjs", ".ts", ".tsx", ".json", ".yaml", ".yml", ".sh", ".html", ".css", ".csv", ".toml"}
 
 
-def wanted(f, skill_dir):
-    rel = f.relative_to(skill_dir)
-    if any(part in SKIP_DIRS for part in rel.parts[:-1]):
+def wanted(rel):
+    parts = rel.split("/")
+    if any(p in SKIP_DIRS for p in parts[:-1]):
         return False
-    return not SKIP_FILES.match(f.name)
+    return not SKIP_FILES.match(parts[-1])
+
+
+def safe_part(part):
+    # letters of any alphabet are allowed; everything else outside the set becomes "-"
+    return "".join(ch if (ch.isalnum() or ch in " _.-(),") else "-" for ch in part)
 
 
 def split(text):
-    m = re.match(r"^---\n(.*?)\n---\n(.*)$", text, re.S)
-    return yaml.safe_load(m.group(1)), m.group(2)
+    m = re.match(r"^﻿?---\s*\n(.*?)\n---\s*\n?(.*)$", text, re.S)
+    if not m:
+        return {}, text
+    try:
+        meta = yaml.safe_load(m.group(1))
+    except yaml.YAMLError:
+        meta = None
+    return (meta if isinstance(meta, dict) else {}), m.group(2)
 
 
 def join(meta, body):
@@ -59,12 +81,25 @@ def join(meta, body):
 
 
 def short(desc):
-    # skill descriptions may not contain XML-like tags
+    # descriptions may not contain XML-like tags
     desc = " ".join(str(desc).replace("<", "").replace(">", "").split())
     if len(desc) <= DESC_LIMIT:
         return desc
-    cut = desc[: DESC_LIMIT - 1].rsplit(" ", 1)[0].rstrip(",;:-")
-    return cut + "…"
+    return desc[: DESC_LIMIT - 1].rsplit(" ", 1)[0].rstrip(",;:-") + "…"
+
+
+def slug(s, limit=64):
+    s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+    s = s.replace("claude", "cld").replace("anthropic", "anthr")
+    return s[:limit].strip("-") or "skill"
+
+
+WEB_RUN_NOTE = """
+
+## On claude.ai
+
+Every skill in the catalog is also its own slash command here. To run the one you picked, invoke it by name (`/<name>`) if you can. Otherwise read `ROOT/skills/<name>/SKILL.md` as described above. If `ROOT` isn't known, find it with `find / -path '*/skills/<name>/SKILL.md' -not -path '/proc/*' 2>/dev/null | head -1` and treat that file's folder as the skill's base directory.
+"""
 
 
 def web_router(name):
@@ -72,39 +107,81 @@ def web_router(name):
     meta, body = split((SKILLS / name / "SKILL.md").read_text(encoding="utf-8"))
     meta["description"] = WEB_DESCRIPTIONS[name]
     body = re.sub(r"`find ~/.claude/plugins -path '\*we-brand/catalog.tsv' 2>/dev/null \| head -1`", FIND_CATALOG, body)
-    return join(meta, body.replace("/we-brand:", "/"))
-
-
-def web_skill(path):
-    """Fit a library skill's frontmatter to claude.ai's limits."""
-    meta, body = split(path.read_text(encoding="utf-8"))
-    meta["description"] = short(meta.get("description", ""))
+    body = body.replace("/we-brand:", "/").rstrip() + WEB_RUN_NOTE
     return join(meta, body)
+
+
+def web_skill_md(text, name):
+    """Make a SKILL.md pass claude.ai's frontmatter rules."""
+    meta, body = split(text)
+    if not meta.get("description"):
+        first = next((l.strip("# ").strip() for l in body.splitlines() if l.strip()), name)
+        meta["description"] = first
+    meta["name"] = name
+    meta["description"] = short(meta["description"])
+    ordered = {"name": meta.pop("name"), "description": meta.pop("description")}
+    ordered.update(meta)
+    return join(ordered, body)
 
 
 def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    for old in OUT.parent.glob("*.zip"):
+        old.unlink()
     manifest = json.loads((PLUGIN / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
     manifest["description"] = "7,000+ business skills. Start with /help-me, /im-lost or /list-skills."
-    count = 0
+    used = {d.name for d in SKILLS.iterdir() if d.is_dir()}
+    renamed = fixed_nested = 0
+    raw = 0
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         z.writestr(".claude-plugin/plugin.json", json.dumps(manifest, indent=2) + "\n")
         z.write(PLUGIN / "catalog.tsv", "catalog.tsv")
-        for skill_dir in sorted(p for p in SKILLS.iterdir() if p.is_dir()):
-            for f in sorted(skill_dir.rglob("*")):
-                if not f.is_file() or not wanted(f, skill_dir):
-                    continue
-                arc = f"skills/{skill_dir.name}/{f.relative_to(skill_dir).as_posix()}"
-                if f == skill_dir / "SKILL.md":
-                    z.writestr(arc, web_router(skill_dir.name) if skill_dir.name in ROUTERS else web_skill(f))
+        for skill_dir in sorted(d for d in SKILLS.iterdir() if d.is_dir()):
+            files = [f for f in sorted(skill_dir.rglob("*")) if f.is_file() and not f.is_symlink()]
+            files = [f for f in files if wanted(f.relative_to(skill_dir).as_posix())]
+            # rename paths with characters outside the allowed set, and fix references to them
+            new_rel = {}
+            for f in files:
+                rel = f.relative_to(skill_dir).as_posix()
+                safe = "/".join(safe_part(p) for p in rel.split("/"))
+                new_rel[f] = safe
+                if safe != rel:
+                    renamed += 1
+            swaps = {f.name: Path(new_rel[f]).name for f in files if f.name != Path(new_rel[f]).name}
+            for f in files:
+                rel = new_rel[f]
+                arc = f"skills/{skill_dir.name}/{rel}"
+                if rel == "SKILL.md":
+                    text = web_router(skill_dir.name) if skill_dir.name in ROUTERS else web_skill_md(f.read_text(encoding="utf-8", errors="replace"), skill_dir.name)
+                elif f.name == "SKILL.md":
+                    # nested skills are validated too: give each a valid, unique name
+                    sub = slug(f"{skill_dir.name}-{Path(rel).parent.as_posix()}")
+                    name, i = sub, 2
+                    while name in used:
+                        name = f"{sub[:60]}-{i}"
+                        i += 1
+                    used.add(name)
+                    text = web_skill_md(f.read_text(encoding="utf-8", errors="replace"), name)
+                    fixed_nested += 1
+                elif swaps and f.suffix.lower() in TEXT_EXT:
+                    text = f.read_text(encoding="utf-8", errors="replace")
+                else:
+                    text = None
+                if text is not None:
+                    for old, new in swaps.items():
+                        text = text.replace(old, new)
+                    data = text.encode("utf-8")
+                    z.writestr(arc, data)
+                    raw += len(data)
                 else:
                     z.write(f, arc)
-            count += 1
-        files = len(z.namelist())
-    size_mb = OUT.stat().st_size / 1048576
-    print(f"built {OUT} with {count} skills, {files} files, {size_mb:.1f} MB")
-    if files > MAX_FILES:
-        raise SystemExit(f"!! {files} files is over the claude.ai limit of {MAX_FILES}")
+                    raw += f.stat().st_size
+        names = z.namelist()
+    problems = [n for n in names if len(n) > 472 or n.count("/") + 1 > 12 or any(len(p) > 255 for p in n.split("/"))]
+    print(f"built {OUT}: {len(used)} skills incl. nested, {len(names)} files, {raw / 1048576:.1f} MB uncompressed, "
+          f"{OUT.stat().st_size / 1048576:.1f} MB zipped; renamed {renamed} paths, fixed {fixed_nested} nested skills")
+    if problems or len(names) > MAX_FILES or raw > MAX_BYTES:
+        raise SystemExit(f"!! over limits: {len(problems)} bad paths, {len(names)} files, {raw} bytes")
 
 
 if __name__ == "__main__":
