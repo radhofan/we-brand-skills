@@ -209,7 +209,7 @@ def vendor(cache, fetch_sources):
             out = SKILLS / name
             if skill_dir:
                 shutil.copytree(skill_dir, out, symlinks=False, ignore_dangling_symlinks=True,
-                                ignore=shutil.ignore_patterns(".git", ".DS_Store"))
+                                ignore=shutil.ignore_patterns(".git", ".DS_Store", ".claude-plugin"))
             else:
                 out.mkdir(parents=True)
             new_text, desc = rewrite_skill_md(text, name)
@@ -244,7 +244,7 @@ def add_team(catalog):
             print(f"!! team skill {d.name} skipped: the name is already taken", file=sys.stderr)
             continue
         shutil.copytree(d, out, symlinks=False, ignore_dangling_symlinks=True,
-                        ignore=shutil.ignore_patterns(".git", ".DS_Store"))
+                        ignore=shutil.ignore_patterns(".git", ".DS_Store", ".claude-plugin"))
         text = skill_md.read_text(encoding="utf-8", errors="replace")
         fm_raw, body = split_frontmatter(text)
         meta = parse_meta(fm_raw)
