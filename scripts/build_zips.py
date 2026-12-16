@@ -44,7 +44,7 @@ DESC_LIMIT = 200
 WEB_DESCRIPTIONS = {
     "help-me": "Finds and runs the right skill from the we-brand library of {count} business skills. Use when the user says \"help me\" or asks which skill fits a task.",
     "im-lost": "Asks up to 3 quick questions, then picks and runs a we-brand skill. Use when the user is lost, unsure where to start, or vague.",
-    "add-skill": "Adds a new skill to the we-brand library for the whole team: interviews the user, writes it, and gives a pre-filled link that publishes it. Use when asked to add or create a skill.",
+    "add-skill": "Adds a new skill to the we-brand library for the whole team: writes it and gives a pre-filled link that publishes it. Use when asked to add or create a skill.",
     "list-skills": "Explains the we-brand library of {count} skills: a table of categories with counts and examples, or skills by keyword. Use when asked what we-brand is or what skills exist.",
 }
 # The 20,000-file cap is enforced by the upload form itself. Files never read when a
