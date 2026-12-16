@@ -15,19 +15,9 @@ If the base directory is not shown, find it with `find / -name catalog.tsv -not 
 
 ## Steps
 
-**No argument.** Print the category overview:
+**No argument, or the user asks what we-brand is or what skills exist.** Read `OVERVIEW.md` in this skill's base directory and output it exactly as written: the same sentence, table, rows, order, numbers and wording. Never recount the catalog, rename or reorder categories, or rewrite the "Typical uses" text. If the user writes in another language, translate only the first sentence, the "Typical uses" cells and the bullet text; keep category labels, names, numbers and commands unchanged.
 
-```bash
-tail -n +2 ROOT/catalog.tsv | cut -f2 | sort | uniq -c | sort -rn
-```
-
-Show it as a short list: category and count. Under it, say:
-- `/list-skills <category>` lists a category.
-- `/list-skills <keyword>` searches all skills.
-- `/help-me <task>` picks a skill for a task.
-- `/im-lost` asks a few questions first.
-
-**Argument is a category name** (`marketing`, `strategy`, `research`, `business-analysis`, `product`, `sales`, `finance`, `people-ops`, `legal-compliance`, `design`, `writing-docs`, `data`, `engineering`, `other`):
+**Argument is a category name** (`marketing`, `writing-docs`, `strategy`, `system-design-structural-thinking`, `research`, `business-analysis`, `operations`, `product`, `sales`, `finance`, `people-ops`, `legal-compliance`, `design`, `data`, `productivity`, `engineering`):
 
 ```bash
 awk -F'\t' -v c="CATEGORY" '$2==c {printf "%s\t%s\n", $1, substr($4,1,110)}' ROOT/catalog.tsv
@@ -48,11 +38,7 @@ grep -i -- "KEYWORD" ROOT/catalog.tsv | awk -F'\t' '{printf "%s\t%s\t%s\n", $1, 
 
 ## How to answer "what is we-brand?" on claude.ai
 
-When the user asks what we-brand is, what skills it has, or anything about the library as a whole, answer with the **no-argument overview** from the steps above, built from `catalog.tsv`, never from the skills listed in this chat's context. Those are only the 3 router skills; the rest of the library is hidden from that list on purpose.
-
-1. One sentence: we-brand is a library of 2,500+ business skills (the exact number is the row count of `catalog.tsv` minus the header), started with `/help-me`, `/im-lost` or `/list-skills`.
-2. A table with one row per category, sorted by count: category, number of skills, and a few words on typical uses drawn from that category's skill descriptions.
-3. Close with how to use it: `/help-me <task>`, `/im-lost`, `/list-skills <category or keyword>`, or type `/` and a skill name to run it directly. To add a skill for the whole team, use `/add-skill`.
+When the user asks what we-brand is, what skills it has, or anything about the library as a whole, output `OVERVIEW.md` from this skill's base directory exactly as described in the no-argument step above. Never build the answer from the skills listed in this chat's context: those are only the router skills, and the rest of the library is hidden from that list on purpose.
 
 
 ## On claude.ai

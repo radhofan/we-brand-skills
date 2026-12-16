@@ -4,6 +4,7 @@
 Usage:
   python3 scripts/vendor.py --cache /path/to/clone-cache   # clones/updates sources, rebuilds skills
   python3 scripts/vendor.py --cache DIR --no-fetch          # rebuild from existing clones
+  python3 scripts/vendor.py --recategorize                   # re-apply categories.json only
 
 Each vendored skill is renamed to <source-id>-<skill-name> so overlapping skills
 from different sources never collide. Router skills (help-me, im-lost, list-skills)
@@ -37,21 +38,15 @@ def removed_names():
         return set()
     return {l.strip() for l in REMOVE_FILE.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")}
 
-CATEGORIES = [
-    ("marketing", ["marketing", "seo", "content", "copy", "brand", "social", "email", "campaign", "ads", "advert", "newsletter", "influenc", "growth", "funnel", "landing", "cro", "conversion", "launch", "press-release", "community", "linkedin", "tiktok", "instagram", "youtube", "twitter", "creative", "messaging", "positioning", "audience"]),
-    ("strategy", ["strateg", "competit", "swot", "porter", "okr", "vision", "business-model", "moat", "war-gam", "scenario", "portfolio", "board", "ceo", "c-level", "executive", "transformation", "operating-model", "pricing", "value-prop"]),
-    ("research", ["research", "market", "survey", "interview", "persona", "insight", "trend", "tam", "segment", "customer-discovery", "user-research", "ux-research", "jobs-to-be-done", "jtbd"]),
-    ("product", ["product", "prd", "roadmap", "feature", "backlog", "user-stor", "epic", "sprint", "product-manag", "prioritiz", "discovery", "mvp", "spec", "requirement", "release"]),
-    ("business-analysis", ["business-analys", "analyst", "process", "bpmn", "stakeholder", "gap-analysis", "business-case", "kpi", "metric", "dashboard", "bmad", "brief"]),
-    ("sales", ["sales", "deal", "prospect", "outbound", "crm", "pipeline", "account", "cold-", "pitch", "proposal", "negotiat", "revops", "partner"]),
-    ("finance", ["financ", "budget", "forecast", "invest", "fundrais", "valuation", "accounting", "tax", "cfo", "revenue", "cash", "p&l", "pnl", "unit-econ", "cap-table", "audit"]),
-    ("people-ops", ["hr", "hiring", "recruit", "interview-guide", "onboard", "people", "team", "culture", "performance-review", "feedback", "career", "coach", "leadership", "meeting", "operations", "ops", "playbook", "sop", "vendor", "procurement", "project-manag"]),
-    ("legal-compliance", ["legal", "contract", "compliance", "gdpr", "privacy", "policy", "regulat", "iso", "soc2", "risk", "qms", "hipaa", "terms"]),
-    ("design", ["design", "ui", "ux", "figma", "visual", "logo", "illustrat", "presentation", "slide", "deck", "brand-identity", "typography", "color"]),
-    ("data", ["data", "analytics", "sql", "excel", "spreadsheet", "chart", "statistic", "ab-test", "experiment", "business-intelligence", "tableau"]),
-    ("writing-docs", ["writ", "doc", "report", "memo", "summar", "edit", "story", "narrative", "blog", "article", "translat"]),
-    ("engineering", ["code", "dev", "engineer", "api", "python", "javascript", "typescript", "react", "test", "debug", "deploy", "cloud", "aws", "kubernetes", "docker", "security", "database", "backend", "frontend", "llm", "agent", "mcp", "git", "devops", "infra", "rust", "golang", "java"]),
-]
+# categories.json is the single source of truth for the fixed category list.
+# "overrides" pins each existing skill to a category; keywords only sort new skills.
+CATEGORIES_FILE = ROOT / "categories.json"
+_CAT_DATA = json.loads(CATEGORIES_FILE.read_text(encoding="utf-8"))
+CATEGORY_INFO = _CAT_DATA["categories"]
+CATEGORIES = [(c["name"], c["keywords"]) for c in CATEGORY_INFO]
+CATEGORY_NAMES = [c["name"] for c in CATEGORY_INFO]
+OVERRIDES = _CAT_DATA.get("overrides", {})
+FALLBACK_CATEGORY = "productivity"
 
 
 def slug(s, limit=64):
@@ -62,6 +57,8 @@ def slug(s, limit=64):
 
 
 def categorize(name, desc):
+    if name in OVERRIDES:
+        return OVERRIDES[name]
     # strip the "<source-id>-" prefix so source names don't skew the match
     name_words = re.findall(r"[a-z0-9&]+", name.split("-", 1)[-1])
     desc_words = re.findall(r"[a-z0-9&]+", desc.lower())
@@ -73,7 +70,7 @@ def categorize(name, desc):
             return kw in text
         return any(w.startswith(kw) for w in words)
 
-    best, score = "other", 0
+    best, score = FALLBACK_CATEGORY, 0
     for cat, kws in CATEGORIES:
         n = sum(3 for k in kws if hits(k, name_words, name_text)) + sum(1 for k in kws if hits(k, desc_words, desc_text))
         if n > score:
@@ -235,7 +232,7 @@ def vendor(cache, fetch_sources):
 
 def add_team(catalog):
     """Copy team-skills/<name>/ into the plugin and add catalog entries. Returns the count."""
-    valid = {c for c, _ in CATEGORIES} | {"other"}
+    valid = set(CATEGORY_NAMES)
     count = 0
     for d in sorted(TEAM.iterdir()) if TEAM.exists() else []:
         skill_md = d / "SKILL.md"
@@ -269,23 +266,47 @@ def add_team(catalog):
 
 
 def write_catalogs(catalog):
-    catalog.sort(key=lambda e: (e["category"], e["name"]))
+    bad = sorted({e["category"] for e in catalog} - set(CATEGORY_NAMES))
+    if bad:
+        raise SystemExit(f"!! categories not in categories.json: {bad}")
+    catalog.sort(key=lambda e: (CATEGORY_NAMES.index(e["category"]), e["name"]))
     (PLUGIN / "catalog.json").write_text(json.dumps(catalog, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     # one line per skill, so the router skills can grep it instead of loading 3 MB of JSON
     tsv = ["name\tcategory\tsource\tdescription"]
     tsv += ["\t".join([e["name"], e["category"], e["source"], " ".join(e["description"].split())]) for e in catalog]
     (PLUGIN / "catalog.tsv").write_text("\n".join(tsv) + "\n", encoding="utf-8")
     write_catalog_md(catalog)
+    (SKILLS / "list-skills" / "OVERVIEW.md").write_text(overview_md([e["category"] for e in catalog], "/we-brand:"), encoding="utf-8")
     print(f"total      {len(catalog):>5} skills")
 
 
+def overview_md(categories, prefix):
+    """The fixed category table /list-skills prints verbatim. Built at build time, never by Claude."""
+    counts = {c: categories.count(c) for c in CATEGORY_NAMES}
+    lines = [f"we-brand is a library of {len(categories):,} skills in {len(CATEGORY_NAMES)} categories.", "",
+             "| Category | Name | Skills | Typical uses |", "|---|---|---|---|"]
+    lines += [f"| {c['label']} | `{c['name']}` | {counts[c['name']]:,} | {c['uses']} |" for c in CATEGORY_INFO]
+    lines += ["", f"- `{prefix}list-skills <name>` lists one category.", f"- `{prefix}list-skills <keyword>` searches all skills.",
+              f"- `{prefix}help-me <task>` picks a skill for a task.", f"- `{prefix}im-lost` asks a few questions first.",
+              f"- `{prefix}add-skill` adds a skill for the whole team."]
+    return "\n".join(lines) + "\n"
+
+
+def recategorize():
+    """Re-apply categories.json to the current catalog, without fetching sources."""
+    catalog = json.loads((PLUGIN / "catalog.json").read_text(encoding="utf-8"))
+    for e in catalog:
+        e["category"] = categorize(e["name"], e["description"])
+    write_catalogs(catalog)
+
+
 def write_catalog_md(catalog):
-    by_cat = {}
+    by_cat = {c: [] for c in CATEGORY_NAMES}
     for e in catalog:
         by_cat.setdefault(e["category"], []).append(e)
     lines = ["# Skill catalog", "", f"{len(catalog)} skills. Run any with `/we-brand:<name>`, or ask `/we-brand:help-me`.", ""]
-    lines += [f"- [{c}](#{c}) ({len(v)})" for c, v in sorted(by_cat.items())]
-    for cat, entries in sorted(by_cat.items()):
+    lines += [f"- [{c}](#{c}) ({len(v)})" for c, v in by_cat.items()]
+    for cat, entries in by_cat.items():
         lines += ["", f"## {cat}", "", "| Skill | Source | What it does |", "|---|---|---|"]
         for e in entries:
             d = e["description"].replace("|", "\\|")
@@ -295,8 +316,14 @@ def write_catalog_md(catalog):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cache", required=True, type=Path, help="directory holding source clones")
+    ap.add_argument("--cache", type=Path, help="directory holding source clones")
     ap.add_argument("--no-fetch", action="store_true", help="use existing clones, no git calls")
+    ap.add_argument("--recategorize", action="store_true", help="only re-apply categories.json to the current catalog")
     a = ap.parse_args()
+    if a.recategorize:
+        recategorize()
+        sys.exit()
+    if not a.cache:
+        ap.error("--cache is required")
     a.cache.mkdir(parents=True, exist_ok=True)
     vendor(a.cache.resolve(), not a.no_fetch)

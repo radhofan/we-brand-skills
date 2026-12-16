@@ -66,7 +66,7 @@ def write_skill(v):
     if len(body) < 20:
         fail("'Instructions' is too short. Write the steps Claude should follow.")
     category = v.get("category", "").strip().lower()
-    valid = {c for c, _ in vendor.CATEGORIES} | {"other"}
+    valid = set(vendor.CATEGORY_NAMES)
     team = {e["name"] for e in json.loads((vendor.PLUGIN / "catalog.json").read_text(encoding="utf-8")) if e["source"] == "team"}
     if name in vendor.ROUTERS or ((vendor.SKILLS / name).exists() and name not in team):
         fail(f"The name '{name}' is already used by a library skill. Pick another name.")

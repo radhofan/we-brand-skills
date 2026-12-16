@@ -40,14 +40,14 @@
 <script>
   // The Apps Script web app that sends the skill to GitHub (apps-script/Code.gs, doPost).
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwStD2q-GkKXAgnGutYn6_TIqY8aWzZR2XsADCxSCqFhYE5uvutX6VEy671naprsVFRmQ/exec';
-  var CATEGORIES = ['marketing', 'strategy', 'research', 'product', 'business-analysis', 'sales', 'finance',
-    'people-ops', 'legal-compliance', 'design', 'data', 'writing-docs', 'engineering', 'other'];
+  var CATEGORIES = ['marketing', 'writing-docs', 'strategy', 'system-design-structural-thinking', 'research', 'business-analysis', 'operations',
+    'product', 'sales', 'finance', 'people-ops', 'legal-compliance', 'design', 'data', 'productivity', 'engineering'];
   var f = document.getElementById('f'), b = document.getElementById('b'), m = document.getElementById('msg');
   var q = new URLSearchParams(location.search);
   CATEGORIES.forEach(function (c) {
     var o = document.createElement('option'); o.textContent = c; f.category.appendChild(o);
   });
-  f.category.value = CATEGORIES.indexOf(q.get('category')) >= 0 ? q.get('category') : 'other';
+  f.category.value = CATEGORIES.indexOf(q.get('category')) >= 0 ? q.get('category') : 'productivity';
   ['name', 'description', 'instructions'].forEach(function (k) { if (q.get(k)) f[k].value = q.get(k); });
 
   f.addEventListener('submit', function (e) {

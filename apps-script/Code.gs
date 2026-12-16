@@ -10,8 +10,8 @@
  * with Contents: Read and write.
  */
 const REPO = 'radhofan/we-brand-skills';
-const CATEGORIES = ['marketing', 'strategy', 'research', 'product', 'business-analysis', 'sales', 'finance',
-  'people-ops', 'legal-compliance', 'design', 'data', 'writing-docs', 'engineering', 'other'];
+const CATEGORIES = ['marketing', 'writing-docs', 'strategy', 'system-design-structural-thinking', 'research', 'business-analysis', 'operations',
+  'product', 'sales', 'finance', 'people-ops', 'legal-compliance', 'design', 'data', 'productivity', 'engineering'];
 
 function doGet(e) {
   const t = HtmlService.createTemplateFromFile('Form');
@@ -44,7 +44,7 @@ function submitSkill(form) {
   const name = slug_(form.name);
   const description = String(form.description || '').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim();
   const instructions = String(form.instructions || '').trim();
-  const category = CATEGORIES.indexOf(form.category) >= 0 ? form.category : 'other';
+  const category = CATEGORIES.indexOf(form.category) >= 0 ? form.category : '';
   if (!name) throw new Error('Skill name is empty.');
   if (description.length < 10) throw new Error('"When to use it" is too short.');
   if (instructions.length < 20) throw new Error('"Instructions" is too short.');

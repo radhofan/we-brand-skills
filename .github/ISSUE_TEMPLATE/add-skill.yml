@@ -23,19 +23,21 @@ body:
       label: Category
       options:
         - marketing
+        - writing-docs
         - strategy
+        - system-design-structural-thinking
         - research
-        - product
         - business-analysis
+        - operations
+        - product
         - sales
         - finance
         - people-ops
         - legal-compliance
         - design
         - data
-        - writing-docs
+        - productivity
         - engineering
-        - other
     validations:
       required: true
   - type: textarea

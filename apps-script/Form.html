@@ -25,7 +25,7 @@
   <label>Category
     <select name="category">
       <? for (var i = 0; i < categories.length; i++) { ?>
-        <option <?= categories[i] === (p.category || 'other') ? 'selected' : '' ?>><?= categories[i] ?></option>
+        <option <?= categories[i] === (p.category || 'productivity') ? 'selected' : '' ?>><?= categories[i] ?></option>
       <? } ?>
     </select></label>
   <label>When to use it <span class="hint">what it does and when to use it, max 200 characters</span>

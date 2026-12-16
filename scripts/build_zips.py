@@ -29,6 +29,10 @@ from pathlib import Path
 
 import yaml
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import vendor  # noqa: E402  categories.json and the fixed overview table
+
 ROOT = Path(__file__).resolve().parent.parent
 PLUGIN = ROOT / "plugins" / "we-brand"
 SKILLS = PLUGIN / "skills"
@@ -110,11 +114,7 @@ WEB_OVERVIEW = """
 
 ## How to answer "what is we-brand?" on claude.ai
 
-When the user asks what we-brand is, what skills it has, or anything about the library as a whole, answer with the **no-argument overview** from the steps above, built from `catalog.tsv`, never from the skills listed in this chat's context. Those are only the 3 router skills; the rest of the library is hidden from that list on purpose.
-
-1. One sentence: we-brand is a library of {count} business skills (the exact number is the row count of `catalog.tsv` minus the header), started with `/help-me`, `/im-lost` or `/list-skills`.
-2. A table with one row per category, sorted by count: category, number of skills, and a few words on typical uses drawn from that category's skill descriptions.
-3. Close with how to use it: `/help-me <task>`, `/im-lost`, `/list-skills <category or keyword>`, or type `/` and a skill name to run it directly. To add a skill for the whole team, use `/add-skill`.
+When the user asks what we-brand is, what skills it has, or anything about the library as a whole, output `OVERVIEW.md` from this skill's base directory exactly as described in the no-argument step above. Never build the answer from the skills listed in this chat's context: those are only the router skills, and the rest of the library is hidden from that list on purpose.
 """
 
 WEB_RUN_NOTE = """
@@ -166,6 +166,7 @@ def main():
     # the routers search this, so it must only list skills that are in the zip
     tsv = (PLUGIN / "catalog.tsv").read_text(encoding="utf-8").splitlines()
     catalog = "\n".join([tsv[0]] + [l for l in tsv[1:] if l.split("\t", 1)[0] not in exclude]) + "\n"
+    chat_categories = [l.split("\t")[1] for l in catalog.splitlines()[1:] if l]
     renamed = fixed_nested = 0
     raw = 0
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
@@ -186,7 +187,9 @@ def main():
             for f in files:
                 rel = new_rel[f]
                 arc = f"skills/{skill_dir.name}/{rel}"
-                if rel == "SKILL.md":
+                if skill_dir.name == "list-skills" and rel == "OVERVIEW.md":
+                    text = vendor.overview_md(chat_categories, "/")
+                elif rel == "SKILL.md":
                     text = web_router(skill_dir.name, count) if skill_dir.name in ROUTERS else web_skill_md(f.read_text(encoding="utf-8", errors="replace"), skill_dir.name)
                 elif f.name == "SKILL.md":
                     # nested skills are validated too: give each a valid, unique name

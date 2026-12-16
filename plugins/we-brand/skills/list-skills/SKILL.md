@@ -16,19 +16,9 @@ If the base directory is not shown, find it with `find ~/.claude/plugins -path '
 
 ## Steps
 
-**No argument.** Print the category overview:
+**No argument, or the user asks what we-brand is or what skills exist.** Read `OVERVIEW.md` in this skill's base directory and output it exactly as written: the same sentence, table, rows, order, numbers and wording. Never recount the catalog, rename or reorder categories, or rewrite the "Typical uses" text. If the user writes in another language, translate only the first sentence, the "Typical uses" cells and the bullet text; keep category labels, names, numbers and commands unchanged.
 
-```bash
-tail -n +2 ROOT/catalog.tsv | cut -f2 | sort | uniq -c | sort -rn
-```
-
-Show it as a short list: category and count. Under it, say:
-- `/we-brand:list-skills <category>` lists a category.
-- `/we-brand:list-skills <keyword>` searches all skills.
-- `/we-brand:help-me <task>` picks a skill for a task.
-- `/we-brand:im-lost` asks a few questions first.
-
-**Argument is a category name** (`marketing`, `strategy`, `research`, `business-analysis`, `product`, `sales`, `finance`, `people-ops`, `legal-compliance`, `design`, `writing-docs`, `data`, `engineering`, `other`):
+**Argument is a category name** (`marketing`, `writing-docs`, `strategy`, `system-design-structural-thinking`, `research`, `business-analysis`, `operations`, `product`, `sales`, `finance`, `people-ops`, `legal-compliance`, `design`, `data`, `productivity`, `engineering`):
 
 ```bash
 awk -F'\t' -v c="CATEGORY" '$2==c {printf "%s\t%s\n", $1, substr($4,1,110)}' ROOT/catalog.tsv
