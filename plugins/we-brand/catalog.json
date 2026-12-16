@@ -4928,14 +4928,6 @@
   "path": "skills/mohit-public-speaking-prep/SKILL.md"
  },
  {
-  "name": "mohit-qbr-deck",
-  "source": "mohitagw15856/pm-claude-skills",
-  "source_path": "skills/qbr-deck",
-  "category": "writing-docs",
-  "description": "Build a Quarterly Business Review (QBR) deck structure and narrative for a customer account. Use when asked to prepare a QBR, business review meeting, executive review, or quarterly check-in with a customer. Produces a slide-by-slide QBR structure with talking points, metrics review, value narrative",
-  "path": "skills/mohit-qbr-deck/SKILL.md"
- },
- {
   "name": "mohit-reply-in-their-tone",
   "source": "mohitagw15856/pm-claude-skills",
   "source_path": "skills/reply-in-their-tone",
@@ -9928,14 +9920,6 @@
   "path": "skills/alirez-cs-onboard/SKILL.md"
  },
  {
-  "name": "alirez-customer-success-manager",
-  "source": "alirezarezvani/claude-skills",
-  "source_path": "business-growth/skills/customer-success-manager",
-  "category": "sales",
-  "description": "Use when reviewing customer accounts for health, churn risk or expansion. Scores health with health_score_calculator.py, churn with churn_risk_analyzer.py and upsell with expansion_opportunity_scorer.py.",
-  "path": "skills/alirez-customer-success-manager/SKILL.md"
- },
- {
   "name": "alirez-deal-desk",
   "source": "alirezarezvani/claude-skills",
   "source_path": "commercial/skills/deal-desk",
@@ -10064,14 +10048,6 @@
   "path": "skills/kwp-account-context/SKILL.md"
  },
  {
-  "name": "kwp-account-plan",
-  "source": "anthropics/knowledge-work-plugins",
-  "source_path": "sales/skills/account-plan",
-  "category": "sales",
-  "description": "Build or refresh a strategic account plan - current state, goals, stakeholder coverage, opportunity map, risks, and the action plan - written to a doc and key fields synced to the CRM. Use when the user says \"build an account plan for [account]\", \"update the [account] plan\", \"account planning for [a",
-  "path": "skills/kwp-account-plan/SKILL.md"
- },
- {
   "name": "kwp-account-research",
   "source": "anthropics/knowledge-work-plugins",
   "source_path": "sales/skills/account-research",
@@ -10136,14 +10112,6 @@
   "path": "skills/kwp-customer-escalation/SKILL.md"
  },
  {
-  "name": "kwp-customer-health",
-  "source": "anthropics/knowledge-work-plugins",
-  "source_path": "sales/skills/customer-health",
-  "category": "sales",
-  "description": "Health check on a customer account and QBR-ready prep - relationship strength, engagement trend, risk signals, value delivered, and the agenda that makes the review worth their time. Use when the user asks \"how healthy is [account]\", \"customer health check\", \"prep the [account] QBR\", \"business revie",
-  "path": "skills/kwp-customer-health/SKILL.md"
- },
- {
   "name": "kwp-deal-advance-gap",
   "source": "anthropics/knowledge-work-plugins",
   "source_path": "sales/skills/deal-advance-gap",
@@ -10158,14 +10126,6 @@
   "category": "sales",
   "description": "Deep-dive on a single opportunity - signal-adjusted health score, risks, gaps in qualification, and recommended next actions. Use when the user asks \"review the [account] deal\", \"deal review on [opp]\", \"is [opp] going to close\", or \"what's the risk on [deal]\".",
   "path": "skills/kwp-deal-review/SKILL.md"
- },
- {
-  "name": "kwp-deal-signals",
-  "source": "anthropics/knowledge-work-plugins",
-  "source_path": "sales/skills/deal-signals",
-  "category": "sales",
-  "description": "Proactive watch over your book - deals gone quiet, close dates slipping into view, champion changes, renewal windows opening, competitor mentions - surfaced as a short alert digest you can act on. Use when the user asks \"what changed in my book\", \"any deals gone quiet\", \"what should I be worried abo",
-  "path": "skills/kwp-deal-signals/SKILL.md"
  },
  {
   "name": "kwp-deal-slip-scenario",
@@ -10198,14 +10158,6 @@
   "category": "sales",
   "description": "Instant lead enrichment. Drop a name, company, LinkedIn URL, or email and get the full contact card with email, phone, title, company intel, and next actions.",
   "path": "skills/kwp-enrich-lead/SKILL.md"
- },
- {
-  "name": "kwp-expansion-whitespace",
-  "source": "anthropics/knowledge-work-plugins",
-  "source_path": "sales/skills/expansion-whitespace",
-  "category": "sales",
-  "description": "Find the expansion whitespace in an account or a book - what they own vs. what they could own, the evidence for each play, and the open opps to create. Use when the user asks \"what's the whitespace at [account]\", \"where can I expand [account]\", \"upsell opportunities in my book\", or \"which customers ",
-  "path": "skills/kwp-expansion-whitespace/SKILL.md"
  },
  {
   "name": "kwp-forecast",
@@ -10304,14 +10256,6 @@
   "path": "skills/kwp-reactivate/SKILL.md"
  },
  {
-  "name": "kwp-renewal-radar",
-  "source": "anthropics/knowledge-work-plugins",
-  "source_path": "sales/skills/renewal-radar",
-  "category": "sales",
-  "description": "Upcoming renewals with timing, risk, and uplift potential - and the renewal opportunity records to keep them honest. Use when the user asks \"what renewals are coming up\", \"renewal radar\", \"is [account] going to renew\", \"prep the [account] renewal\", or \"which renewals are at risk\".",
-  "path": "skills/kwp-renewal-radar/SKILL.md"
- },
- {
   "name": "kwp-rep-context",
   "source": "anthropics/knowledge-work-plugins",
   "source_path": "sales/skills/rep-context",
@@ -10326,14 +10270,6 @@
   "category": "sales",
   "description": "Decide who owns an unrouted lead or opportunity and manage the handoff - deterministic routing by the org's own rules, a routing card the human router accepts or overrides, and drafted handoff notes. Use when the user says \"route this lead\", \"who should own [lead/opp]\", \"work the routing queue\", \"as",
   "path": "skills/kwp-route-lead/SKILL.md"
- },
- {
-  "name": "kwp-stakeholder-map",
-  "source": "anthropics/knowledge-work-plugins",
-  "source_path": "sales/skills/stakeholder-map",
-  "category": "sales",
-  "description": "Map the people in a deal or account - roles, influence, sentiment, who's missing, and your best access path to the people you haven't reached. Use when the user asks \"who are the players at [account]\", \"who's my way in\", \"am I single-threaded on [deal]\", \"map the stakeholders\", or \"who else should I",
-  "path": "skills/kwp-stakeholder-map/SKILL.md"
  },
  {
   "name": "kwp-team-pipeline",
@@ -10432,14 +10368,6 @@
   "path": "skills/mohit-cs-escalation-brief/SKILL.md"
  },
  {
-  "name": "mohit-cs-health-scorecard",
-  "source": "mohitagw15856/pm-claude-skills",
-  "source_path": "skills/cs-health-scorecard",
-  "category": "sales",
-  "description": "Build a customer health scorecard for a specific account. Use when asked to score account health, assess renewal risk, build a health dashboard, or evaluate an account's likelihood to renew or expand. Produces a structured health scorecard with a RAG status, dimension scores, key risks, and recommen",
-  "path": "skills/mohit-cs-health-scorecard/SKILL.md"
- },
- {
   "name": "mohit-csat-nps-analysis",
   "source": "mohitagw15856/pm-claude-skills",
   "source_path": "skills/csat-nps-analysis",
@@ -10478,14 +10406,6 @@
   "category": "sales",
   "description": "Write clear customer-facing outage and service-disruption notifications. Use when asked to write an outage notice, a status-page update, a service-disruption email, a maintenance notice, or an incident update sequence. Produces status-page updates for each phase (investigating → identified → monitor",
   "path": "skills/mohit-customer-outage-notice/SKILL.md"
- },
- {
-  "name": "mohit-customer-success-plan",
-  "source": "mohitagw15856/pm-claude-skills",
-  "source_path": "skills/customer-success-plan",
-  "category": "sales",
-  "description": "Build a joint customer success plan for a specific account. Use when asked to create a success plan, joint success plan, mutual action plan, or customer onboarding plan. Produces a structured success plan with business goals, milestones, success metrics, ownership, and a 90-180 day roadmap.",
-  "path": "skills/mohit-customer-success-plan/SKILL.md"
  },
  {
   "name": "mohit-demo-script",
@@ -10566,22 +10486,6 @@
   "category": "sales",
   "description": "Design a recurring service or maintenance plan for a local business: what is included at each visit, frequency, the price built from the owner's own costs, terms, and how to offer it to existing customers. Use when asked to create a maintenance plan, design a regular service package, work out a mont",
   "path": "skills/mohit-recurring-service-plan-offer/SKILL.md"
- },
- {
-  "name": "mohit-renew-or-churn-call",
-  "source": "mohitagw15856/pm-claude-skills",
-  "source_path": "skills/renew-or-churn-call",
-  "category": "sales",
-  "description": "Score an account's renewal likelihood on a five-level scale with probabilities, and name the next move for the account owner. Use when asked will this account renew, what's the churn risk on this account, should we run a save play, or when a renewal is 30–120 days out and the owner needs a calibrate",
-  "path": "skills/mohit-renew-or-churn-call/SKILL.md"
- },
- {
-  "name": "mohit-renewal-playbook",
-  "source": "mohitagw15856/pm-claude-skills",
-  "source_path": "skills/renewal-playbook",
-  "category": "sales",
-  "description": "Build a structured renewal playbook for a customer account. Use when asked to plan a renewal, structure a renewal negotiation, prepare for an expansion conversation, or build a renewal strategy for at-risk or healthy accounts. Produces a renewal brief with health assessment, negotiation strategy, ob",
-  "path": "skills/mohit-renewal-playbook/SKILL.md"
  },
  {
   "name": "mohit-rfp-response",
@@ -10718,14 +10622,6 @@
   "category": "sales",
   "description": "Find the real reason to NOT do the exciting thing you're about to commit to — the honest case against, before the excitement carries you in. Use when asked talk me out of this, should I really do this, what's the case against, or I'm excited but is this a mistake. Produces the strongest honest argum",
   "path": "skills/mohit-the-strong-no/SKILL.md"
- },
- {
-  "name": "mohit-winback-playbook",
-  "source": "mohitagw15856/pm-claude-skills",
-  "source_path": "skills/winback-playbook",
-  "category": "sales",
-  "description": "Turn an at-risk or churned account into a save play — root-cause hypothesis, the offer ladder, the outreach sequence, and the honest call on when to let go. Use when asked to save a churning customer, build a win-back plan, re-engage a lost account, or stop a renewal from slipping. Produces the chur",
-  "path": "skills/mohit-winback-playbook/SKILL.md"
  },
  {
   "name": "phuryn-competitive-battlecard",
@@ -10984,14 +10880,6 @@
   "path": "skills/startup-closing-deals/SKILL.md"
  },
  {
-  "name": "stratarts-retention-optimization-expert",
-  "source": "maigentic/stratarts",
-  "source_path": "stratarts/commands/retention-optimization-expert.md",
-  "category": "sales",
-  "description": "Reduce churn and improve retention through cohort analysis, at-risk user identification, win-back campaigns, and customer success strategies. Generate comprehensive HTML reports with retention curves, health scores, churn analysis, and 90-day implementation roadmaps.",
-  "path": "skills/stratarts-retention-optimization-expert/SKILL.md"
- },
- {
   "name": "w95-canned-responses",
   "source": "w95/awesome-claude-corporate-skills",
   "source_path": "06-legal-compliance/canned-responses",
@@ -11024,14 +10912,6 @@
   "path": "skills/w95-escalation/SKILL.md"
  },
  {
-  "name": "w95-qbr-builder",
-  "source": "w95/awesome-claude-corporate-skills",
-  "source_path": "11-customer-success/qbr-builder",
-  "category": "sales",
-  "description": "Create Quarterly Business Reviews with account health scores, usage analytics, ROI analysis, expansion opportunities, and risk mitigation",
-  "path": "skills/w95-qbr-builder/SKILL.md"
- },
- {
   "name": "w95-response-drafting",
   "source": "w95/awesome-claude-corporate-skills",
   "source_path": "11-customer-success/response-drafting",
@@ -11046,6 +10926,126 @@
   "category": "sales",
   "description": "Create Request for Proposals with requirements specifications, evaluation criteria, scoring rubrics, timelines, and compliance requirements",
   "path": "skills/w95-rfp-builder/SKILL.md"
+ },
+ {
+  "name": "alirez-customer-success-manager",
+  "source": "alirezarezvani/claude-skills",
+  "source_path": "business-growth/skills/customer-success-manager",
+  "category": "key-account-management",
+  "description": "Use when reviewing customer accounts for health, churn risk or expansion. Scores health with health_score_calculator.py, churn with churn_risk_analyzer.py and upsell with expansion_opportunity_scorer.py.",
+  "path": "skills/alirez-customer-success-manager/SKILL.md"
+ },
+ {
+  "name": "kwp-account-plan",
+  "source": "anthropics/knowledge-work-plugins",
+  "source_path": "sales/skills/account-plan",
+  "category": "key-account-management",
+  "description": "Build or refresh a strategic account plan - current state, goals, stakeholder coverage, opportunity map, risks, and the action plan - written to a doc and key fields synced to the CRM. Use when the user says \"build an account plan for [account]\", \"update the [account] plan\", \"account planning for [a",
+  "path": "skills/kwp-account-plan/SKILL.md"
+ },
+ {
+  "name": "kwp-customer-health",
+  "source": "anthropics/knowledge-work-plugins",
+  "source_path": "sales/skills/customer-health",
+  "category": "key-account-management",
+  "description": "Health check on a customer account and QBR-ready prep - relationship strength, engagement trend, risk signals, value delivered, and the agenda that makes the review worth their time. Use when the user asks \"how healthy is [account]\", \"customer health check\", \"prep the [account] QBR\", \"business revie",
+  "path": "skills/kwp-customer-health/SKILL.md"
+ },
+ {
+  "name": "kwp-deal-signals",
+  "source": "anthropics/knowledge-work-plugins",
+  "source_path": "sales/skills/deal-signals",
+  "category": "key-account-management",
+  "description": "Proactive watch over your book - deals gone quiet, close dates slipping into view, champion changes, renewal windows opening, competitor mentions - surfaced as a short alert digest you can act on. Use when the user asks \"what changed in my book\", \"any deals gone quiet\", \"what should I be worried abo",
+  "path": "skills/kwp-deal-signals/SKILL.md"
+ },
+ {
+  "name": "kwp-expansion-whitespace",
+  "source": "anthropics/knowledge-work-plugins",
+  "source_path": "sales/skills/expansion-whitespace",
+  "category": "key-account-management",
+  "description": "Find the expansion whitespace in an account or a book - what they own vs. what they could own, the evidence for each play, and the open opps to create. Use when the user asks \"what's the whitespace at [account]\", \"where can I expand [account]\", \"upsell opportunities in my book\", or \"which customers ",
+  "path": "skills/kwp-expansion-whitespace/SKILL.md"
+ },
+ {
+  "name": "kwp-renewal-radar",
+  "source": "anthropics/knowledge-work-plugins",
+  "source_path": "sales/skills/renewal-radar",
+  "category": "key-account-management",
+  "description": "Upcoming renewals with timing, risk, and uplift potential - and the renewal opportunity records to keep them honest. Use when the user asks \"what renewals are coming up\", \"renewal radar\", \"is [account] going to renew\", \"prep the [account] renewal\", or \"which renewals are at risk\".",
+  "path": "skills/kwp-renewal-radar/SKILL.md"
+ },
+ {
+  "name": "kwp-stakeholder-map",
+  "source": "anthropics/knowledge-work-plugins",
+  "source_path": "sales/skills/stakeholder-map",
+  "category": "key-account-management",
+  "description": "Map the people in a deal or account - roles, influence, sentiment, who's missing, and your best access path to the people you haven't reached. Use when the user asks \"who are the players at [account]\", \"who's my way in\", \"am I single-threaded on [deal]\", \"map the stakeholders\", or \"who else should I",
+  "path": "skills/kwp-stakeholder-map/SKILL.md"
+ },
+ {
+  "name": "mohit-cs-health-scorecard",
+  "source": "mohitagw15856/pm-claude-skills",
+  "source_path": "skills/cs-health-scorecard",
+  "category": "key-account-management",
+  "description": "Build a customer health scorecard for a specific account. Use when asked to score account health, assess renewal risk, build a health dashboard, or evaluate an account's likelihood to renew or expand. Produces a structured health scorecard with a RAG status, dimension scores, key risks, and recommen",
+  "path": "skills/mohit-cs-health-scorecard/SKILL.md"
+ },
+ {
+  "name": "mohit-customer-success-plan",
+  "source": "mohitagw15856/pm-claude-skills",
+  "source_path": "skills/customer-success-plan",
+  "category": "key-account-management",
+  "description": "Build a joint customer success plan for a specific account. Use when asked to create a success plan, joint success plan, mutual action plan, or customer onboarding plan. Produces a structured success plan with business goals, milestones, success metrics, ownership, and a 90-180 day roadmap.",
+  "path": "skills/mohit-customer-success-plan/SKILL.md"
+ },
+ {
+  "name": "mohit-qbr-deck",
+  "source": "mohitagw15856/pm-claude-skills",
+  "source_path": "skills/qbr-deck",
+  "category": "key-account-management",
+  "description": "Build a Quarterly Business Review (QBR) deck structure and narrative for a customer account. Use when asked to prepare a QBR, business review meeting, executive review, or quarterly check-in with a customer. Produces a slide-by-slide QBR structure with talking points, metrics review, value narrative",
+  "path": "skills/mohit-qbr-deck/SKILL.md"
+ },
+ {
+  "name": "mohit-renew-or-churn-call",
+  "source": "mohitagw15856/pm-claude-skills",
+  "source_path": "skills/renew-or-churn-call",
+  "category": "key-account-management",
+  "description": "Score an account's renewal likelihood on a five-level scale with probabilities, and name the next move for the account owner. Use when asked will this account renew, what's the churn risk on this account, should we run a save play, or when a renewal is 30–120 days out and the owner needs a calibrate",
+  "path": "skills/mohit-renew-or-churn-call/SKILL.md"
+ },
+ {
+  "name": "mohit-renewal-playbook",
+  "source": "mohitagw15856/pm-claude-skills",
+  "source_path": "skills/renewal-playbook",
+  "category": "key-account-management",
+  "description": "Build a structured renewal playbook for a customer account. Use when asked to plan a renewal, structure a renewal negotiation, prepare for an expansion conversation, or build a renewal strategy for at-risk or healthy accounts. Produces a renewal brief with health assessment, negotiation strategy, ob",
+  "path": "skills/mohit-renewal-playbook/SKILL.md"
+ },
+ {
+  "name": "mohit-winback-playbook",
+  "source": "mohitagw15856/pm-claude-skills",
+  "source_path": "skills/winback-playbook",
+  "category": "key-account-management",
+  "description": "Turn an at-risk or churned account into a save play — root-cause hypothesis, the offer ladder, the outreach sequence, and the honest call on when to let go. Use when asked to save a churning customer, build a win-back plan, re-engage a lost account, or stop a renewal from slipping. Produces the chur",
+  "path": "skills/mohit-winback-playbook/SKILL.md"
+ },
+ {
+  "name": "stratarts-retention-optimization-expert",
+  "source": "maigentic/stratarts",
+  "source_path": "stratarts/commands/retention-optimization-expert.md",
+  "category": "key-account-management",
+  "description": "Reduce churn and improve retention through cohort analysis, at-risk user identification, win-back campaigns, and customer success strategies. Generate comprehensive HTML reports with retention curves, health scores, churn analysis, and 90-day implementation roadmaps.",
+  "path": "skills/stratarts-retention-optimization-expert/SKILL.md"
+ },
+ {
+  "name": "w95-qbr-builder",
+  "source": "w95/awesome-claude-corporate-skills",
+  "source_path": "11-customer-success/qbr-builder",
+  "category": "key-account-management",
+  "description": "Create Quarterly Business Reviews with account health scores, usage analytics, ROI analysis, expansion opportunities, and risk mitigation",
+  "path": "skills/w95-qbr-builder/SKILL.md"
  },
  {
   "name": "alirez-business-investment-advisor",

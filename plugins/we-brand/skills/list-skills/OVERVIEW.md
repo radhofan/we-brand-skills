@@ -1,16 +1,17 @@
-we-brand is a library of 4,795 skills in 16 categories.
+we-brand is a library of 4,795 skills in 17 categories.
 
 | Category | Name | Skills | Typical uses |
 |---|---|---|---|
 | Marketing & Brand | `marketing` | 490 | Brand guidelines, social posts, SEO/AEO, campaign launches, ad copy |
-| Writing & Docs | `writing-docs` | 210 | Drafting documents, editing, summaries, slide decks, meeting notes |
+| Writing & Docs | `writing-docs` | 209 | Drafting documents, editing, summaries, slide decks, meeting notes |
 | Strategy | `strategy` | 133 | Strategic options, competitor analysis, pricing, OKRs, transformation roadmaps |
 | System Design & Structural Thinking | `system-design-structural-thinking` | 13 | Systems thinking, first-principles breakdowns, MECE issue trees, system design |
 | Market & User Research | `research` | 149 | Market sizing, customer interviews, personas, trend scans, critical reviews |
 | Business Analyst | `business-analysis` | 20 | Requirements and BRDs, process mapping, gap analysis, business cases, stakeholder maps |
 | Operations & Projects | `operations` | 134 | Meeting briefs, SOPs, project plans, procurement, month-end routines |
 | Product | `product` | 87 | PRDs, epics and user stories, roadmaps, release readiness checks |
-| Sales & Customers | `sales` | 145 | Deal reviews, pitch prep, partnerships, customer success plans |
+| Sales & Customers | `sales` | 131 | Deal reviews, pitch prep, prospecting, partnerships |
+| Key Account Management | `key-account-management` | 15 | Account plans, health scores, expansion whitespace, renewals, QBRs |
 | Finance | `finance` | 164 | Budgets, financial projections, investment analysis, CFO-style advice |
 | People & HR | `people-ops` | 119 | Hiring, team capacity planning, performance reviews, coaching |
 | Legal & Compliance | `legal-compliance` | 113 | Contract review, policies, privacy and data rules, compliance checks |

@@ -11,7 +11,7 @@
  */
 const REPO = 'radhofan/we-brand-skills';
 const CATEGORIES = ['marketing', 'writing-docs', 'strategy', 'system-design-structural-thinking', 'research', 'business-analysis', 'operations',
-  'product', 'sales', 'finance', 'people-ops', 'legal-compliance', 'design', 'data', 'productivity', 'engineering'];
+  'product', 'sales', 'key-account-management', 'finance', 'people-ops', 'legal-compliance', 'design', 'data', 'productivity', 'engineering'];
 
 function doGet(e) {
   const t = HtmlService.createTemplateFromFile('Form');

@@ -31,6 +31,7 @@ body:
         - operations
         - product
         - sales
+        - key-account-management
         - finance
         - people-ops
         - legal-compliance

@@ -89,7 +89,7 @@ Cloud sessions run on a GitHub repo. To use these skills there, add this to that
 ## How it works
 
 - Every skill lives in `plugins/we-brand/skills/<source>-<name>/`. The `<source>` prefix keeps same-named skills from different sources apart, so overlapping skills are all kept.
-- Categories are fixed in [categories.json](categories.json): 16 categories, each with a label and a "Typical uses" line, plus `overrides` that pin every existing skill to one category. Keywords only sort new skills. The build writes `skills/list-skills/OVERVIEW.md`, and `/list-skills` prints it word for word, so the category answer is the same every time. To re-apply after editing the file, run `python3 scripts/vendor.py --recategorize`, then `python3 scripts/build_zips.py`.
+- Categories are fixed in [categories.json](categories.json): 17 categories, each with a label and a "Typical uses" line, plus `overrides` that pin every existing skill to one category. Keywords only sort new skills. The build writes `skills/list-skills/OVERVIEW.md`, and `/list-skills` prints it word for word, so the category answer is the same every time. To re-apply after editing the file, run `python3 scripts/vendor.py --recategorize`, then `python3 scripts/build_zips.py`.
 - Vendored skills are set to `disable-model-invocation: true`. With 4,700+ skills, Claude can't keep every description in view, so the starter skills do the matching. They search `plugins/we-brand/catalog.tsv` and then load the chosen skill.
 - `catalog.json`, `catalog.tsv` and `CATALOG.md` are generated. Don't edit them by hand.
 

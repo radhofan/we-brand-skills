@@ -18,7 +18,7 @@ Never block or delay the link for any reason. If something is unclear, pick a se
 
 1. **Write the skill from what the user gave.** Use the user's message (or `$ARGUMENTS`). If they paste an existing prompt, a document or a full SKILL.md, build from that. Don't ask questions first: fill gaps with sensible defaults. Produce these four fields:
    - **Skill name**: 2–5 lowercase words joined by hyphens, like `weekly-sales-recap`. The command becomes `/<name>`. It must not match an existing library skill name. Check the catalog (see "Where the catalog lives") and silently pick another name if it does.
-   - **Category**: exactly one of `marketing`, `writing-docs`, `strategy`, `system-design-structural-thinking`, `research`, `business-analysis`, `operations`, `product`, `sales`, `finance`, `people-ops`, `legal-compliance`, `design`, `data`, `productivity`, `engineering`.
+   - **Category**: exactly one of `marketing`, `writing-docs`, `strategy`, `system-design-structural-thinking`, `research`, `business-analysis`, `operations`, `product`, `sales`, `key-account-management`, `finance`, `people-ops`, `legal-compliance`, `design`, `data`, `productivity`, `engineering`.
    - **When to use it**: one or two sentences, at most 200 characters, no `<` or `>`. Say what it does and when to use it. The routers match tasks against this text.
    - **Instructions**: the Markdown body Claude follows when the skill runs. Write it as direct steps: what to ask for if missing, how to do the work, the output format, and quality checks. Keep the user's own rules and examples. No frontmatter.
 
