@@ -130,7 +130,7 @@ def web_router(name, count):
     meta, body = split((SKILLS / name / "SKILL.md").read_text(encoding="utf-8"))
     meta["description"] = WEB_DESCRIPTIONS[name].format(count=count)
     body = re.sub(r"`find ~/.claude/plugins -path '\*we-brand/catalog.tsv' 2>/dev/null \| head -1`", FIND_CATALOG, body)
-    body = body.replace("/we-brand:", "/").replace("6,300+", count).rstrip()
+    body = body.replace("/we-brand:", "/").replace("4,700+", count).rstrip()
     if name == "list-skills":
         body += WEB_OVERVIEW.format(count=count)
     if name != "add-skill":

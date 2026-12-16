@@ -1,6 +1,6 @@
 # WE brand skills
 
-6,300+ Claude skills for marketing, brand, strategy, market research, business analysis, product, sales, finance, ops, design, writing and engineering. All of them come in one Claude Code plugin, with three starter skills that find the right one for you.
+4,700+ Claude skills for marketing, brand, strategy, market research, business analysis, product, sales, finance, ops, design, writing and engineering. All of them come in one Claude Code plugin, with three starter skills that find the right one for you.
 
 | Command | What it does |
 |---|---|
@@ -46,7 +46,7 @@ claude plugin uninstall we-brand@we-brand-skills
 
 ## claude.ai (web and desktop chat)
 
-claude.ai installs the `we-brand-chat` plugin from this repo as a marketplace and syncs updates from GitHub, so nobody re-uploads anything. It holds the three starter skills (`/help-me`, `/im-lost`, `/list-skills`) and every library skill as its own `/<skill-name>` command. Descriptions are trimmed to claude.ai's 200-character limit. claude.ai allows 5,000 skills per plugin, so the 2,198 developer-only skills listed in [web-exclude.txt](web-exclude.txt) are left out (about 4,100 remain). Claude Code still gets every skill.
+claude.ai installs the `we-brand-chat` plugin from this repo as a marketplace and syncs updates from GitHub, so nobody re-uploads anything. It holds the three starter skills (`/help-me`, `/im-lost`, `/list-skills`) and every library skill as its own `/<skill-name>` command. Descriptions are trimmed to claude.ai's 200-character limit. claude.ai allows 5,000 skills per plugin, so the 2,198 developer-only skills listed in [web-exclude.txt](web-exclude.txt) are left out (about 2,500 remain). Claude Code still gets every skill.
 
 **Install (once per person):**
 1. In claude.ai, go to **Settings → Capabilities** and turn on **Code execution and file creation**.
@@ -89,7 +89,7 @@ Cloud sessions run on a GitHub repo. To use these skills there, add this to that
 ## How it works
 
 - Every skill lives in `plugins/we-brand/skills/<source>-<name>/`. The `<source>` prefix keeps same-named skills from different sources apart, so overlapping skills are all kept.
-- Vendored skills are set to `disable-model-invocation: true`. With 6,300+ skills, Claude can't keep every description in view, so the starter skills do the matching. They search `plugins/we-brand/catalog.tsv` and then load the chosen skill.
+- Vendored skills are set to `disable-model-invocation: true`. With 4,700+ skills, Claude can't keep every description in view, so the starter skills do the matching. They search `plugins/we-brand/catalog.tsv` and then load the chosen skill.
 - `catalog.json`, `catalog.tsv` and `CATALOG.md` are generated. Don't edit them by hand.
 
 ## Maintainers: refresh from sources

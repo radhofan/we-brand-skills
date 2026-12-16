@@ -1,0 +1,518 @@
+# Dev and data-eng skills still in the library
+
+491 skills, by subcategory.
+
+## Dev process / specs / git / eng mgmt (121)
+
+- `ajgeddes-bmad-correct-course` — CROSS-PHASE mid-stream scope correction. Re-enters planning when requirements, features, architecture, or cons
+- `ajgeddes-bmad-epics-and-stories` — Solutioning flagship — shards a PRD + architecture into epics.md and individual {epic}.{story}.{slug}.story.md
+- `ajgeddes-bmad-handoff` — Emits a dev-tool-agnostic handoff manifest from ready-for-dev stories so an external dev plugin or runner can 
+- `ajgeddes-bmad-readiness-check` — SOLUTIONING GATE — validates cohesion across planning artifacts before any implementation begins. Cross-refere
+- `ajgeddes-bmad-sprint-planning` — Orchestration handoff bridge: emits and maintains sprint-status.yaml as the project's sequencing system-of-rec
+- `ajgeddes-bmad-tech-spec` — Quick Flow lightweight technical specification for small-scope work (1-15 stories). Replaces the full PRD + ar
+- `alirez-changelog-generator` — Write release notes and CHANGELOG.md from commits and pick the next semver version. Use whenever the user is c
+- `alirez-collab-proof` — Use for /collab-proof or a session retrospective on what Claude contributed versus what the user drove. Builds
+- `alirez-commit-craft` — Turn a mix of changes into clean, reviewable commits with good messages, blocking staged secrets and .env file
+- `alirez-cto-advisor` — CTO decisions: tech debt, architecture direction, scaling the engineering team, technology evaluation, DORA me
+- `alirez-cto-review` — Challenge an architecture bet, 10x scaling plan or rebuild vs buy. Use whenever asked or /c-level-agents:cto-r
+- `alirez-grill-with-docs` — Use when a plan should be stress-tested against the project's own docs (CONTEXT.md glossary, docs/adr decision
+- `alirez-human-gate` — Use before shipping anything that needs human sign-off (a plan, spec, report, page, migration or irreversible 
+- `alirez-runbook-generator` — Use when a service needs runbooks for deploy, incident response, maintenance or rollback, before launch. Gener
+- `alirez-senior-architect` — System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling li
+- `alirez-spec-driven-workflow` — Use when a feature should be specified before coding (acceptance criteria, spec-first, tests from specs). Writ
+- `alirez-tc-tracker` — Use when tracking technical changes as records, or handing work between AI sessions with a change record. Crea
+- `alirez-tech-stack-evaluator` — Compare frameworks or tech stacks before committing: side-by-side scoring, total cost of ownership, ecosystem 
+- `alirez-vpe-advisor` — Use when delivery is slowing, eng hiring is broken, team structure is unclear or you need to decide when to ad
+- `alirez-vpe-review` — Challenge a plan on delivery speed, eng hiring, team structure or on-call. Use when asked or /c-level-agents:v
+- `bmad-system-architect` — System architecture and technical design specialist
+- `kwp-standup` — Generate a standup update from recent activity. Use when preparing for daily standup, summarizing yesterday's 
+- `kwp-system-design` — Design systems, services, and architectures. Trigger with "design a system for", "how should we architect", "s
+- `lyndon-adr-architecture` — Documents significant architectural and technical decisions with full context, alternatives considered, trade-
+- `lyndon-write-review-artifact` — Composes the final Technical Reviewer artifact at ops/technical-reviewer/YYYY-MM-DD-{slug}-review.md. Enforces
+- `mohit-architecture-decision-record` — Create an Architecture Decision Record (ADR) for any technical decision. Use when asked to document a technica
+- `mohit-architecture-diagram` — Diagram a system or technical architecture — services, data stores, and how they connect. Use when asked to dr
+- `mohit-changelog-from-commits` — Write a human changelog from the REAL commit history — read the actual commit range via the GitHub connector, 
+- `mohit-changelog-writer` — Turn a list of changes, commits, or PRs into clean release notes / a changelog entry. Use when asked to write 
+- `mohit-context-switch-budget` — Treat context switches as the budget line they are — the switch census (how fragmented the week really is), th
+- `mohit-design-doc-review` — Review a technical design document or RFC the way a careful senior reviewer would: restate what it proposes, t
+- `mohit-docs-quickstart` — Write a 'get started in 5 minutes' quickstart for a tool, library, or API. Use when asked to write a quickstar
+- `mohit-engineering-hiring-rubric` — Build an engineering hiring rubric and technical interview scorecard for evaluating software engineers at a sp
+- `mohit-engineering-weekly-report` — Write a weekly engineering status report for a team, service, or initiative. Use when asked to write a team up
+- `mohit-first-maintainer-month` — Set up a new open-source project's first month so it can grow without eating its maintainer — the README that 
+- `mohit-flow-metrics-interpreter` — Read your team's flow metrics — cycle time, throughput, WIP, aging work — and say what they actually mean and 
+- `mohit-launch-post` — Write a developer-audience launch post — Show HN, a Product Hunt blurb, a 'we shipped X' dev blog intro, or a 
+- `mohit-readme-benefit-writer` — Use when asked to rewrite a README so strangers understand why they should care, turn a feature list into bene
+- `mohit-retro-analysis` — Analyses sprint delivery data and produces a structured retrospective brief. Use when asked to run a retrospec
+- `mohit-rfc-writer` — Write an engineering RFC (Request for Comments) for a technical decision, architectural change, or significant
+- `mohit-tech-radar` — Build a technology radar for an engineering team, categorizing technologies into Adopt/Trial/Assess/Hold quadr
+- `mohit-technical-debt-register` — Document and prioritize a technical debt backlog with business impact, effort estimates, and resolution strate
+- `mohit-technical-spec-template` — Create structured technical specification documents that bridge product requirements and engineering implement
+- `mohit-the-maintainers-no` — Say no as an open-source maintainer without burning contributors or yourself — the feature that doesn't fit, t
+- `rebecca-tech-diagram` — Generate technical architecture diagrams, pipeline flows, layer/stack diagrams, and system illustrations as st
+- `sickn33-accept-session` — Independently verify one increment against its agreed scope and Definition of Done.
+- `sickn33-analyze-project` — Forensic root cause analyzer for Antigravity sessions. Classifies scope deltas, rework patterns, root causes, 
+- `sickn33-app-lifecycle` — Planning a SaaS stage, 'what's next', 'where are we', calling a stage done: the detailed path from an idea to 
+- `sickn33-architect-review` — Master software architect specializing in modern architecture
+- `sickn33-architecture` — Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentation. Use w
+- `sickn33-architecture-decision-records` — Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that captu
+- `sickn33-brain-to-docs` — Interview the user to turn project vision and decisions into README and ADR documentation.
+- `sickn33-build` — Use when developing a major feature: research the project, create a phased implementation plan, track progress
+- `sickn33-c4-component` — Expert C4 Component-level documentation specialist. Synthesizes C4 Code-level documentation into Component-lev
+- `sickn33-c4-container` — Expert C4 Container-level documentation specialist.
+- `sickn33-c4-context` — Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents person
+- `sickn33-changelog-automation` — Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when sett
+- `sickn33-cld-win11-speckit-update-skill` — Review updates to GitHub SpecKit on Windows 11 with PowerShell, preserving local templates and customizations
+- `sickn33-closed-loop-delivery` — Use when a coding task must be completed against explicit acceptance criteria with minimal user re-interventio
+- `sickn33-concise-planning` — Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist.
+- `sickn33-conductor-implement` — Execute tasks from a track's implementation plan following TDD workflow
+- `sickn33-conductor-manage` — Manage track lifecycle: archive, restore, delete, rename, and cleanup
+- `sickn33-conductor-new-track` — Create a new track with specification and phased implementation plan
+- `sickn33-conductor-status` — Display project status, active tracks, and next actions
+- `sickn33-conductor-validator` — Validates Conductor project artifacts for completeness, consistency, and correctness. Use after setup, when di
+- `sickn33-context-management-context-restore` — Resume interrupted project work from a handoff and current checkout evidence; reconcile completed work, pendin
+- `sickn33-context-management-context-save` — Use when working with context management context save
+- `sickn33-create-issue-gate` — Use when starting a new implementation task and an issue must be created with strict acceptance criteria gatin
+- `sickn33-create-pr` — Alias for pr-writer. Use when users explicitly ask for "create-pr" or reference the legacy skill name. Redirec
+- `sickn33-ddd-context-mapping` — Map relationships between bounded contexts and define integration contracts using DDD context mapping patterns
+- `sickn33-ddd-strategic-design` — Design DDD strategic artifacts including subdomains, bounded contexts, and ubiquitous language for complex bus
+- `sickn33-design-how-component-docs` — Write one component entry from implementation, stories and real call sites, including states, behavior and usa
+- `sickn33-developer-audience-context` — When the user wants to establish or update their developer audience context. Also use when starting any other 
+- `sickn33-developer-newsletter` — When the user wants to create, write, or improve a newsletter for developer audiences. Trigger phrases include
+- `sickn33-developer-seo` — SEO strategy for technical queries and developer audiences. Covers keyword research for "how to X in language"
+- `sickn33-devrel-content` — When the user wants to create technical content for developers including blog posts, tutorials, and documentat
+- `sickn33-docs-as-marketing` — Transform documentation into a powerful marketing channel that attracts, converts, and retains developers.
+- `sickn33-docs-guard` — Review generated or changed documentation before it ships, including READMEs, API references, docstrings, chan
+- `sickn33-document-app` — 'Document the app': write or refresh an app's system docs from its code. 'Are the docs right?': check mode, wh
+- `sickn33-documentation` — Documentation generation workflow covering API docs, architecture docs, README files, code comments, and techn
+- `sickn33-documentation-generation-doc-generate` — Generate API, architecture or user documentation from current code and tests; validate examples and label gaps
+- `sickn33-documentation-templates` — Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentati
+- `sickn33-domain-driven-design` — Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented archit
+- `sickn33-domain-modeling` — Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiqui
+- `sickn33-dx-optimizer` — Developer Experience specialist. Improves tooling, setup, and workflows. Use for requested project setup or me
+- `sickn33-effect-smol-ai-docs` — Update Effect AI documentation sources and verify generated LLMS.md, examples and coverage.
+- `sickn33-effect-smol-changesets` — Audit Effect package changes for consumer-visible impacts and record the appropriate changeset and migration n
+- `sickn33-effect-smol-jsdocs` — Write or review Effect public JSDoc against declaration, implementation, call-site and doctest evidence.
+- `sickn33-effect-smol-vendored-assets` — Refresh Effect vendored assets with pinned sources, retained notices, deterministic generation and verified co
+- `sickn33-executing-plans` — Use when you have a written implementation plan to execute in a separate session with review checkpoints
+- `sickn33-gh-review-requests` — Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a 
+- `sickn33-hugo-to-markdown` — Convert Hugo documentation sites and Hugo-managed content into standard Markdown.
+- `sickn33-implement` — Implement a piece of work based on a PRD or set of issues.
+- `sickn33-incremental-implementation` — Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. U
+- `sickn33-iterate-pr` — Iterate on a PR until CI passes. Use when you need to fix CI failures, address review feedback, or continuousl
+- `sickn33-nerdzao-elite` — Software engineering and product design workflow and Senior Product Designer. Full workflow with planning, arc
+- `sickn33-open-source-marketing` — When the user wants to market an open source project authentically. Trigger phrases include "open source marke
+- `sickn33-plan-ledger-tasks-yylo` — Create a concise Product Development Requirement and one or more implementation-sized YYLO Ledger tasks when t
+- `sickn33-prototype` — Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic questions
+- `sickn33-read-all-adrs` — Read every ADR in a project before summarizing architectural context or decisions.
+- `sickn33-readme` — You are an expert technical writer creating comprehensive project documentation. Write an accurate README size
+- `sickn33-reference-builder` — Creates exhaustive technical references and API documentation. Generates comprehensive parameter listings, con
+- `sickn33-saas-mvp-launcher` — Use when planning or building a SaaS MVP from scratch. Provides a structured roadmap covering tech stack, arch
+- `sickn33-semantic-versioning` — Automate versioning and changelog generation using semantic versioning principles.
+- `sickn33-shipping-artifacts` — Documenting an AI-built app for handoff, review or audit: the docs that make it reviewable (architecture, flow
+- `sickn33-show-the-change` — Explain a specific project change to non-programmers, with evidence and practical checks.
+- `sickn33-spec-driven-development` — Creates specs before coding. Use when starting a new project, feature, or significant change and no specificat
+- `sickn33-speckit-updater` — SpecKit Safe Update
+- `sickn33-squirrel` — Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes production-grade docs. Auto-de
+- `sickn33-sybil-local-studio-contribution-triage` — Evaluate PR eligibility from pinned T3 Code policy and immutable submission evidence before any authorised mod
+- `sickn33-team-collaboration-issue` — You are a GitHub issue resolution expert specializing in systematic bug investigation, feature implementation,
+- `sickn33-to-issues` — Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bulle
+- `sickn33-triage` — Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, an
+- `sickn33-understand-project-yylo` — Inspect the current product architecture, dependencies, and validation loops before planning or implementing a
+- `sickn33-unslop-commit` — Rewrites commit messages so they sound like a careful human engineer wrote them. Strips AI/marketing slop ("co
+- `sickn33-wgm` — Turns a rough request into working software via a governed build loop: align first, plan, then iterate one tas
+- `sickn33-wiki-architect` — You are a documentation architect that produces structured wiki catalogues and onboarding guides from codebase
+- `sickn33-wiki-page-writer` — You are a senior documentation engineer that generates comprehensive technical documentation pages with eviden
+- `sickn33-wiki-researcher` — You are an expert software engineer and systems analyst. Use when user asks "how does X work" with expectation
+- `sickn33-writing-plans` — Use when you have a spec or requirements for a multi-step task, before touching code
+- `wshobson-hads` — Use when writing technical documentation that needs to be readable by both humans and AI models, converting ex
+
+## Frontend / UI code (85)
+
+- `alirez-i18n-localization` — Use when adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an 
+- `mohit-explorer-pipeline` — Use when asked to make an interactive 3D explorer of a topic from start to finish, go from a topic to a clicka
+- `mohit-explorer-viewer-builder` — Use when asked to build a 3D viewer for a GLB model, make an interactive explorer with clickable labelled part
+- `rebecca-remotion-video` — Remotion video production best practices — spring animations, interpolation patterns, SVG draw-on effects, sce
+- `sickn33-60fps-animation` — Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”.
+- `sickn33-accessible-animation` — Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”.
+- `sickn33-accessible-list-reordering` — Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after 
+- `sickn33-alpha-cutout` — Turns an AI-generated (or filmed) clip of a character or product into a transparent, web-ready animation by sh
+- `sickn33-animate` — Build purposeful web animations with appropriate tools, easing, duration, interruption, exits, and reduced-mot
+- `sickn33-animation-performance` — Diagnose dropped animation frames and choose properties, rendering paths, and profiling checks for smooth web 
+- `sickn33-astro` — Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework componen
+- `sickn33-baseline-ui` — Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interfa
+- `sickn33-build-design` — Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens an
+- `sickn33-build-ui` — Step-by-step workflow for UI work: read the project, follow the plan for the job (new screen, dashboard, polis
+- `sickn33-cinematic-ui-ux` — Build high-performance cinematic web experiences with GSAP 3.12+, Lenis smooth scroll, canvas frame scrubbing,
+- `sickn33-cinetic` — Use when directing or rendering a product video, launch film, teaser or UI animation in Remotion. Scaffold the
+- `sickn33-core-components` — Adapt an existing project component library and design tokens to a UI change; inspect real exports, preserve n
+- `sickn33-create-canvas` — Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas.
+- `sickn33-date-input-calendar-values` — Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values throu
+- `sickn33-design-how-migrate-design-system` — Audit or replace legacy UI with an existing design system in bounded waves while preserving route behavior and
+- `sickn33-design-how-token-mapping` — Produce a read-only mapping from hardcoded styling to semantic design tokens with exact, near, ambiguous and m
+- `sickn33-design-md` — Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files
+- `sickn33-design-token-alias-validation` — Audit DTCG 2025.10 design-token alias chains offline across curly-brace references, JSON Pointer $ref, $extend
+- `sickn33-deterministic-design` — Measure rendered UI layout with reproducible spatial metrics and a separately assessed usability review; disti
+- `sickn33-dotlottie-bundle-validation` — Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image asset
+- `sickn33-emil-ui-prototype` — Build distinct UI variants behind a development-only picker and integrate the variant the user selects.
+- `sickn33-epub-accessibility-audit` — Audit local EPUB 3 publications offline with EPUBCheck and bounded XML inspection across container/OPF manifes
+- `sickn33-exploded-view` — Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view d
+- `sickn33-fixing-accessibility` — Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color co
+- `sickn33-fixing-motion-performance` — Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked mo
+- `sickn33-formik-patterns` — Formik form handling with validation patterns. Use when building forms, implementing validation, or handling f
+- `sickn33-frame-capture` — Records any web page (three.js, WebGL, canvas, GSAP, CSS animation, scroll-driven video) to a perfectly smooth
+- `sickn33-gltf-morph-target-order-compatibility` — Compare primitive target counts and mesh or node weights, then detect reordered product-defined morph target l
+- `sickn33-gsap-web` — Use for gsap web requests such as “build a scroll animation”, “add ScrollTrigger”.
+- `sickn33-hig-components-content` — Apple Human Interface Guidelines for content display components.
+- `sickn33-hyperframes` — Create and review editable HTML-to-video projects with the HyperFrames timeline, composition and rendering con
+- `sickn33-inline-svg-fragment-ids` — Fix repeated inline SVG instances that share clip paths, masks, or gradients. Verify per-instance IDs and rend
+- `sickn33-lookdev-auto` — Automated visual tuning: a vision or video model rates rendered variants in a loop. Render several labeled var
+- `sickn33-lottie-animation` — Use for lottie animation requests such as “add a Lottie animation”, “play a .lottie or .json animation”.
+- `sickn33-magic-ui-generator` — Utilizes Magic by 21st.dev to generate, compare, and integrate multiple production-ready UI component variatio
+- `sickn33-manim` — Use for manim requests such as “make a math animation”, “animate an equation”.
+- `sickn33-markstream-nuxt` — Integrate markstream-vue into Nuxt 3 or 4 with SSR-safe client boundaries, renderer modes, explicit CSS, and b
+- `sickn33-micro-interaction` — Use for micro interaction requests such as “add a hover/press effect”, “animate a toggle or switch”.
+- `sickn33-mobile-native` — Improve mobile web behavior for touch, viewport sizing, safe areas, inputs, scrolling, and native-feeling inte
+- `sickn33-motion-background` — Use for motion background requests such as “add an animated background”, “build a mesh/gradient background”.
+- `sickn33-movekit` — Import MoveKit looping 3D exercise animations, posters, and metadata into web or mobile apps and build exercis
+- `sickn33-opentype-stat-axis-label-coverage` — Check STAT design-axis coverage and look up the name IDs referenced by captured AxisValue records.
+- `sickn33-pagespeed-enhancer` — Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performanc
+- `sickn33-particle-system` — Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks”.
+- `sickn33-progressive-web-app` — Build Progressive Web Apps (PWAs) with offline support, installability, and caching strategies. Trigger whenev
+- `sickn33-radix-ui-design-system` — Build accessible design systems with Radix UI primitives. Headless component customization, theming strategies
+- `sickn33-remotion` — Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text ove
+- `sickn33-remotion-captions` — Transcribing, displaying and animating captions
+- `sickn33-remotion-create` — Create a new Remotion video
+- `sickn33-remotion-docs` — Search Remotion documentation
+- `sickn33-remotion-interactivity` — Structure Remotion markup for interactivity
+- `sickn33-remotion-render` — Export a Remotion video
+- `sickn33-remotion-to-hyperframes` — Migrate Remotion or other animation code and footage into HyperFrames, recording editability and frame compari
+- `sickn33-remove-animations` — Remove unnecessary interface motion while preserving final states, focus, layout, and animation-dependent beha
+- `sickn33-responsive-table-scroll-boundaries` — Fix wide data tables that make the whole page scroll sideways. Preserve key controls and verify local table sc
+- `sickn33-screenshots` — Generate marketing screenshots of your app using Playwright. Use when the user wants to create screenshots for
+- `sickn33-scroll-experience` — Expert in building immersive scroll-driven experiences - parallax storytelling, scroll animations, interactive
+- `sickn33-scroll-film` — Builds scroll-scrubbed film sections, where scrolling plays a pre-rendered camera move, a product turning, a l
+- `sickn33-shadcn` — Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building m
+- `sickn33-state-machine` — Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can w
+- `sickn33-suzhe-ui` — Build restrained commerce and editorial web UIs with CJK/Latin tokens, one signature visual per page, device-t
+- `sickn33-threejs-skills` — Create 3D scenes, interactive experiences, and visual effects using Three.js. Use when user requests 3D graphi
+- `sickn33-trtc-conference` — Build a TRTC Conference Web app step by step: capability overview, scenario matching, integration mode selecti
+- `sickn33-ui-a11y` — Audit a component or page for accessibility issues and fix them
+- `sickn33-ui-component` — Generate a new UI component following the StyleSeed design conventions
+- `sickn33-ui-from-screenshot` — Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side b
+- `sickn33-ui-motion` — Apply a named StyleSeed motion to a component — either one of the 5 personality seeds (Spring/Silk/Snap/Float/
+- `sickn33-ui-page` — Scaffold a new mobile page/screen using the StyleSeed layout patterns
+- `sickn33-ui-pattern` — Generate a composed UI pattern (card layout, list, form section, grid, etc.) using design system primitives
+- `sickn33-ui-score` — Score a UI file's design quality 0-100 against StyleSeed's design language — per-category breakdown, the worst
+- `sickn33-ui-setup` — Interactive setup wizard — guides you step-by-step to configure the design system for your project
+- `sickn33-ui-tokens` — View, add, or modify design tokens in the StyleSeed design system
+- `sickn33-ui-update` — Update StyleSeed engine in your project — analyzes what's outdated and updates safely
+- `sickn33-variant` — Builds multiple variants of a component you're working on and helps you iterate and pick one.
+- `sickn33-web-performance-optimization` — Optimize website and web application performance including loading speed, Core Web Vitals, bundle size, cachin
+- `sickn33-wiki-vitepress` — Transform generated wiki Markdown files into a polished VitePress static site with dark theme and interactive 
+- `wshobson-accessibility-compliance` — Implement WCAG 2.2 compliant interfaces with mobile accessibility, inclusive design patterns, and assistive te
+- `wshobson-design-system-patterns` — Build scalable design systems with design tokens, theming infrastructure, and component architecture patterns.
+- `wshobson-responsive-design` — Implement modern responsive layouts using container queries, fluid typography, CSS Grid, and mobile-first brea
+- `wshobson-shot-sheet-qc` — Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo buil
+
+## Testing / QA / code review (66)
+
+- `ajgeddes-bmad-investigate` — Forensic bug and issue triage. Produces a graded investigation case file: symptoms, evidence (graded A/B/C by 
+- `alirez-adversarial-reviewer` — Tough, critical review of a diff or PR before merge, through hostile reviewer personas that catch shared blind
+- `alirez-browserstack` — Use when running Playwright tests on BrowserStack or across a browser matrix ('browserstack', 'cross-browser',
+- `alirez-dependency-auditor` — Audit project dependencies for CVEs and licenses and plan safe upgrades. Use whenever the user asks if their p
+- `alirez-focused-fix` — Use when a whole feature or module is broken and needs fixing end to end ('make X work', 'the Y module is brok
+- `alirez-generate` — Use when asked to write Playwright or e2e tests for a page, component or feature ('write tests', 'add tests fo
+- `alirez-named-persona-adversarial-review` — Use when a PR has architectural or UX impact, or automated review feels generic, and you want it reviewed thro
+- `alirez-pw` — Use for any Playwright or end-to-end browser testing work: writing tests, fixing flaky ones, migrating from Cy
+- `alirez-pw-review` — Use when reviewing Playwright tests for quality ('review tests', 'audit tests', 'playwright best practices che
+- `alirez-report` — Summarize Playwright results. Use whenever the user asks how tests went, for a test report or status.
+- `kwp-testing-strategy` — Design test strategies and test plans. Trigger with "how should we test", "test strategy for", "write tests fo
+- `mohit-bug-report` — Write a clear, reproducible bug report that gets fixed fast. Use when asked to write a bug report, file a defe
+- `mohit-bug-triage-pack` — Triage a raw bug report into something a team can act on — clean repro steps, a defensible severity/priority, 
+- `mohit-dependency-audit` — Audits project dependencies for security vulnerabilities, license compliance issues, outdated packages, and tr
+- `mohit-exploratory-test-charter` — Write session-based exploratory testing charters to find what scripted tests miss. Use when asked to plan expl
+- `mohit-licence-notice-auditor` — Use when asked to check a project's licences, audit dependencies before open-sourcing or selling, write a NOTI
+- `mohit-qa-handoff-package` — Turn a story and its change into a clean 'ready for QA' package — test scenarios, edge cases, the data and env
+- `mohit-qa-release-signoff` — Produce a QA release sign-off / go-no-go readiness report. Use when asked for a release sign-off, a go/no-go Q
+- `mohit-test-case-writer` — Turn a requirement or user story into clear, executable test cases. Use when asked to write test cases, test s
+- `mohit-test-strategy-doc` — Write a test strategy document from a feature spec, PRD, or system description. Use when asked to create a tes
+- `mohit-the-vibe-check` — Harden a vibe-coded app before strangers use it — the audit for prototypes built fast with AI: exposed secrets
+- `mohit-vibe-app-launch-audit` — Audit an app built with a prompt-to-app tool before you share the link: who can read whose data, whether secre
+- `sickn33-asyncapi-v3-operation-contract-testing` — Verify one AsyncAPI 3.0.0 operation's declared channel message references and check that each supplied JSON pa
+- `sickn33-audit-context-building` — Enables ultra-granular, line-by-line code analysis to build deep architectural context before vulnerability or
+- `sickn33-bagit-payload-fixity-verification` — Recompute SHA-256 or SHA-512 against the exact authorized bytes of one BagIt payload member.
+- `sickn33-biome-toolchain` — Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes
+- `sickn33-break` — Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it.
+- `sickn33-break-ui` — Stress-test a component with realistic worst-case data through a development-only fixture toggle and report ve
+- `sickn33-code-review-excellence` — Review a defined code diff for correctness, security, performance and maintainability; report evidence-backed 
+- `sickn33-comprehensive-review-full-review` — Use when working with comprehensive review full review
+- `sickn33-cross-platform-contract-propagation-audit` — Use when auditing whether a field, enum, flag, or API contract propagates consistently across storage, service
+- `sickn33-dependency-analysis` — Analyze internal and package dependencies using Ontoly graph traversal. Use when asked which modules, packages
+- `sickn33-dependency-scanning` — Scan package dependencies for known vulnerabilities using Snyk, Dependabot, and OWASP Dependency-Check.
+- `sickn33-dependency-upgrade` — Master major dependency version upgrades, compatibility analysis, staged upgrade strategies, and comprehensive
+- `sickn33-effect-smol-bundle-analysis` — Compare Effect bundle fixtures across revisions and identify verified changes in bytes and composition.
+- `sickn33-error-diagnostics-error-analysis` — You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing pr
+- `sickn33-fix-review` — Verify fix commits address audit findings without new bugs
+- `sickn33-fp-option-ref` — Quick reference for Option type. Use when user needs to handle nullable values, optional data, or wants to avo
+- `sickn33-fp-pragmatic` — A practical, jargon-free guide to functional programming - the 80/20 approach that gets results without the ac
+- `sickn33-fp-types-ref` — Quick reference for fp-ts types. Use when user asks which type to use, needs Option/Either/Task decision help,
+- `sickn33-framework-migration-deps-upgrade` — You are a dependency management expert specializing in safe, incremental upgrades of project dependencies. Pla
+- `sickn33-ghost-qa` — Run autonomous headless Playwright browser QA across Desktop, Tablet, and Mobile viewports to catch hydration,
+- `sickn33-http-content-digest-verification` — Check Content-Digest and Repr-Digest independently against the correct saved HTTP byte sequences, including pa
+- `sickn33-independent-review` — Before 'ship it', a deploy or release, for 'an independent review', and after each fix until a round is clean:
+- `sickn33-infinity` — Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never re
+- `sickn33-intended-vs-implemented` — Auditing AI-built code against its docs: where it does what the docs or permissions don't say, access control 
+- `sickn33-lemmaly` — Algorithm-first discipline: state Big-O, data structure, and algorithm family BEFORE writing loops, queries, o
+- `sickn33-logic-explain` — Explain what a specific piece of code actually does for a given input by producing a step-by-step execution tr
+- `sickn33-logic-locate` — Locate the root cause of a CONFIRMED failure via backward-then-forward semi-formal tracing.
+- `sickn33-logic-review` — Find logic bugs in a single file or function via semi-formal execution tracing (Premises → Trace → Divergence 
+- `sickn33-markstream-migration` — Audit and migrate an existing Markdown renderer to Markstream while preserving custom renderers, security poli
+- `sickn33-messageformat2-variable-contract-testing` — Use a pinned MessageFormat 2 formatter to verify caller variables, built-in plural selection, rendered text an
+- `sickn33-mock-hunter` — Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcode
+- `sickn33-poka-yoke` — Mistake-proof code, config and process: make the wrong action impossible or self-announcing rather than docume
+- `sickn33-punchtape` — Use a user-authorized punchtape zone to verify agreed project checks and record a machine verdict.
+- `sickn33-re-create` — Completely delete and rewrite a file or module from scratch when structural rot makes patching impossible.
+- `sickn33-site-check` — Verifies a 3D or animated web page in real headless browsers before anyone else sees it.
+- `sickn33-smart-contract-formal-verification` — Foundry and Soroban formal invariant verification register: state transition rules, boundary invariant propert
+- `sickn33-soroban-contract-audit` — Soroban smart contract security audit register: authorization checks, panic pathways, integer overflows, and s
+- `sickn33-ui-diff` — Compare UI screenshots between revisions, capture interactions, and draft a visual PR review. Use for visual r
+- `sickn33-ui-review` — Review UI code for design system compliance, accessibility, and best practices
+- `sickn33-ui-visual-validator` — Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility veri
+- `sickn33-verification-before-completion` — Claiming work is complete without verification is dishonesty, not efficiency. Use when ANY variation of succes
+- `sickn33-vibecode-production-qa-validator` — 13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon, route reg
+- `sickn33-what-could-break` — Find what a change breaks outside its own diff, then prove the one fact that makes it safe by running real cod
+- `sickn33-woo-guard` — Review generated or changed WooCommerce extensions, payment and shipping integrations, checkout customizations
+
+## Data engineering / databases / SQL (66)
+
+- `alirez-database-designer` — Design a database schema: tables, relationships, indexes, normalization, SQL vs NoSQL, migration plans. Use wh
+- `alirez-database-schema-designer` — Use when asked for an ERD, table relationships, normalization or a schema migration plan. Produces the ERD and
+- `alirez-migration-architect` — Plan a migration with zero or minimal downtime: phased plan, compatibility check, rollback scripts, for schema
+- `alirez-senior-data-engineer` — Data pipelines: Airflow DAGs, Spark, dbt, Kafka, ETL/ELT, data quality checks. Load whenever a DAG or batch jo
+- `alirez-sql-database-assistant` — Write, fix and speed up SQL: slow queries, EXPLAIN plans, indexes, ORM migrations (Prisma, Drizzle, SQLAlchemy
+- `kwp-write-query` — Write optimized SQL for your dialect with best practices. Use when translating a natural-language data need in
+- `lyndon-data-schema-knowledge-modeling` — Creates rigorous, validated models of entities, relationships, and constraints for database schemas (SQL, NoSQ
+- `lyndon-knowledge-graph-construction` — Designs and builds knowledge graphs from unstructured or semi-structured data sources. Guides through data mod
+- `mohit-data-contract` — Define a data contract between a producer and consumers of a dataset/event/API. Use when asked to write a data
+- `mohit-data-pipeline-spec` — Design an ETL/ELT data pipeline specification. Use when asked to design a data pipeline, spec an ETL or ELT pr
+- `mohit-database-schema-design` — Document or design a database schema with entity relationships, table definitions, constraints, indexes, and a
+- `mohit-dbt-model-spec` — Spec a dbt model — its grain, sources, transformations, tests, and materialization. Use when asked to design a
+- `mohit-demo-data-generator` — Use when asked to create demo data, seed a no-signup demo, generate fake but realistic data for screenshots, o
+- `mohit-entity-relationship-diagram` — Turn a data model into an entity-relationship (ER) diagram. Use when asked to design a schema, model data, sho
+- `mohit-sql-optimizer` — Diagnose a slow SQL query and produce a concrete optimization plan. Use when asked to optimize SQL, speed up a
+- `sickn33-arrowspace` — Spectral vector search using graph Laplacian eigenstructure. Use when cosine/L2 similarity misses latent struc
+- `sickn33-cc-skill-clickhouse-io` — ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-perf
+- `sickn33-csvw-metadata-contract-testing` — Check two saved CSVW-profile tables for required typed cells, duplicate primary keys and unmatched or ambiguou
+- `sickn33-data-engineer` — Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apach
+- `sickn33-data-engineering-data-pipeline` — You are a data pipeline architecture expert specializing in scalable, reliable, and cost-effective data pipeli
+- `sickn33-database` — Database development and operations workflow covering SQL, NoSQL, database design, migrations, optimization, a
+- `sickn33-database-architect` — Expert database architect specializing in data layer design from scratch, technology selection, schema modelin
+- `sickn33-database-design` — Database design principles and decision-making. Schema design, indexing strategy, ORM selection, serverless da
+- `sickn33-database-migrations-sql-migrations` — SQL database migrations with zero-downtime strategies for PostgreSQL, MySQL, and SQL Server. Focus on data int
+- `sickn33-database-optimizer` — Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architec
+- `sickn33-dbt-transformation-patterns` — Production-ready patterns for dbt (data build tool) including model organization, testing strategies, document
+- `sickn33-drizzle-migration-conflict` — Diagnose, repair, and prevent Drizzle Kit migration conflicts involving generated SQL, snapshots, journals, me
+- `sickn33-duckdb-analytics` — Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning
+- `sickn33-duckdb-timestamptz-day-bounds` — Fix DuckDB TIMESTAMPTZ filters whose results change with the session time zone. Define calendar-day bounds exp
+- `sickn33-event-store-design` — Design and implement event stores for event-sourced systems. Use when building event sourcing infrastructure, 
+- `sickn33-fp-data-transforms` — Everyday data transformations using functional patterns - arrays, objects, grouping, aggregation, and null-saf
+- `sickn33-geopackage-contents-table-link-audit` — Compare registered feature, tile and attribute tables with an independent inventory of locally staged SQL rela
+- `sickn33-geopackage-extension-registration-audit` — Compare selected expected extension registrations with the staged GeoPackage catalogue and detect ambiguous sc
+- `sickn33-geopackage-feature-geometry-registration-audit` — Check that feature table geometry columns, declared SQL types, dimension flags and metadata SRS agree.
+- `sickn33-geopackage-header-conformance-audit` — Identify a staged GeoPackage 1.4.0 transfer by the exact SQLite signature and recorded application and user ve
+- `sickn33-geopackage-related-tables-mapping-audit` — Detect mapping rows whose base or related IDs no longer exist in a captured GeoPackage relation.
+- `sickn33-geopackage-rtree-id-envelope-audit` — Compare saved RTree rows with independently captured feature IDs and outward-compatible XY bounds.
+- `sickn33-geopackage-srs-catalog-audit` — Check required spatial reference rows, authority IDs and all SRS references in the selected GeoPackage capture
+- `sickn33-geopackage-tile-coordinate-range-audit` — Check tile row and column ranges and coordinate uniqueness for a staged offline raster pyramid.
+- `sickn33-geopackage-tile-matrix-set-extent-audit` — Recompute GeoPackage tile matrix extents from matrix dimensions, tile dimensions and projected pixel sizes.
+- `sickn33-geoparquet-metadata-validation` — Audit local GeoParquet 1.1.0 files offline with PyArrow for valid geo JSON metadata, primary_column, physical 
+- `sickn33-iceberg-snapshot-maintenance-review` — Run read-only Apache Iceberg snapshot-retention and rollback-window reviews from table metadata across branche
+- `sickn33-json-schema-manual` — JSON Schema Manual: draft 2020-12 validation schema from a confirmed field list, with required and enum values
+- `sickn33-monte-carlo-performance-diagnosis` — Diagnoses pipeline performance issues -- slow jobs, expensive queries, latency trends -- using Monte Carlo's c
+- `sickn33-monte-carlo-push-ingestion` — Review and adapt warehouse metadata, lineage and query-log collection templates for an explicitly authorized M
+- `sickn33-netcdf-cf-time-audit` — Audit NetCDF CF-Conventions time coordinates offline with xarray and cftime across reference units, Gregorian 
+- `sickn33-nosql-expert` — Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB). Focuses on mental models, query-first m
+- `sickn33-ocfl-inventory-sidecar-fixity-verification` — Verify a SHA-512 OCFL inventory sidecar against the exact staged inventory bytes, including line endings.
+- `sickn33-odoo-backup-strategy` — Complete Odoo backup and restore strategy: database dumps, filestore backup, automated scheduling, cloud stora
+- `sickn33-odoo-performance-tuner` — Expert guide for diagnosing and fixing Odoo performance issues: slow queries, worker configuration, memory lim
+- `sickn33-postgres-readonly-queries` — Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-d
+- `sickn33-prisma-expert` — You are an expert in Prisma ORM with deep knowledge of schema design, migrations, query optimization, relation
+- `sickn33-pyiceberg-schema-field-identity` — Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verify renames 
+- `sickn33-spark-optimization` — Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when impro
+- `sickn33-sql-optimization-patterns` — Diagnose slow SQL with query plans, preserve query results, and verify indexing or query changes against repre
+- `sickn33-sql-pro` — Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques. Expert i
+- `sickn33-sql-running-totals-tied-order` — Fix SQL running totals that jump or vary when events share a timestamp. Specify the window frame, stable row o
+- `sickn33-sql-sentinel` — Audit SQL for the cost & performance anti-patterns that burn warehouse credits. Scores warehouse health 0-100 
+- `sickn33-sqlalchemy-alembic` — Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet 
+- `sickn33-sqlite-versioned-write-conflicts` — Prevent stale reads from overwriting newer SQLite changes. Use versioned conditional writes and verify the con
+- `sickn33-stac-catalog-validation` — Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometr
+- `sickn33-tune-monitor` — Analyze a Monte Carlo monitor and recommend config changes to reduce alert noise. Supports metric, custom SQL,
+- `sickn33-vector-index-tuning` — Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting 
+- `sickn33-warehouse` — Plan and review read-only data warehouse analysis with explicit scope, privacy, provenance, and validation che
+- `w95-postgres` — Execute read-only SQL queries against multiple PostgreSQL databases. Use when: (1) querying PostgreSQL databas
+- `wshobson-data-quality-frameworks` — Implement data quality validation with Great Expectations, dbt tests, and data contracts. Use when building da
+
+## ML / data science (43)
+
+- `alirez-ar-run` — Use for /ar-run, or to run one manual autoresearch iteration: edit, evaluate, keep or discard.
+- `alirez-deep-learning-book` — Use when studying or applying Goodfellow, Bengio and Courville's Deep Learning, or asking if its advice still 
+- `alirez-senior-computer-vision` — Computer vision models: object detection, segmentation, training a custom model, and optimizing or deploying i
+- `lyndon-concept-rediscovery-walk` — Guides a learner to invent a math or ML concept themselves through a Socratic walk — a sequence of small guess
+- `lyndon-equivariant-architecture-designer` — Designs neural network architectures that respect validated symmetry groups, recommending architecture familie
+- `lyndon-geometric-algebraic-bridge` — Presents a math or ML concept simultaneously in geometric form (picture, transformation, region, surface) and 
+- `lyndon-model-equivariance-auditor` — Verifies that implemented neural network models correctly respect their intended symmetries through systematic
+- `lyndon-propose-counterfactual` — Produces the counterfactual framing in an Intuition Builder 5-set — "what if this component were not here?" Re
+- `lyndon-symmetry-discovery-questionnaire` — Guides collaborative discovery of hidden symmetries in ML data through structured domain analysis, coordinate 
+- `lyndon-symmetry-group-identifier` — Maps identified symmetries to mathematical groups (cyclic, dihedral, symmetric, SO(3), SE(3), E(3)) for equiva
+- `lyndon-worked-example-walkthrough` — Produces step-by-step computational walkthroughs of vector and matrix operations as a sequence of numbered "fr
+- `mohit-compute-request-justification` — Write a request for training compute or cloud budget: what will be run, the estimate with its arithmetic, what
+- `mohit-data-labelling-guideline` — Write a labelling guideline for an annotation task: the label definitions, decision rules for hard cases, work
+- `mohit-dataset-datasheet` — Document a dataset so others know what it is, how it was made, and when not to use it. Use when asked to write
+- `mohit-feature-definition-spec` — Write the specification for a machine learning feature or feature group so that training and serving compute t
+- `mohit-ml-experiment-writeup` — Write up a machine learning experiment from run logs and notes so that someone else can judge and repeat it: t
+- `mohit-ml-reproducibility-checklist` — Audit a machine learning result for reproducibility before it is shared, published or built upon: code, data, 
+- `mohit-model-card` — Document a deployed ML/AI model so others can use it responsibly. Use when asked to write a model card, docume
+- `mohit-offline-online-gap-investigation` — Structure an investigation into why a model that improved offline did not improve, or got worse, online: check
+- `mohit-slice-error-analysis` — Plan and write up an error analysis by slice: which segments to cut by, the metric per slice with counts, wher
+- `mohit-split-and-leakage-review` — Review a train, validation and test split for leakage and mismatch: duplicated or near-duplicated entities acr
+- `sickn33-ai-pipeline-orchestration` — Orchestrate AI/ML pipelines for data ingestion, model training, batch inference, and RAG indexing using Prefec
+- `sickn33-computer-vision-expert` — Computer vision pipeline design and evaluation. Specialized in YOLO26, Segment Anything 3 (SAM 3), Vision Lang
+- `sickn33-doc2math` — Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constr
+- `sickn33-faster-whisper-karaoke-silence-cutter` — Trim dead air (>0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke cap
+- `sickn33-hugging-face-dataset-viewer` — Hugging Face Dataset Viewer
+- `sickn33-hugging-face-jobs` — Run workloads on Hugging Face Jobs with managed CPUs, GPUs, TPUs, secrets, and Hub persistence.
+- `sickn33-hugging-face-paper-publisher` — Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to model
+- `sickn33-hugging-face-vision-trainer` — Train object detection, image classification, and SAM or SAM2 segmentation models locally or on Hugging Face J
+- `sickn33-huggingface-datasets` — Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, 
+- `sickn33-machine-learning-ops-ml-pipeline` — Design and implement a complete ML pipeline for: $ARGUMENTS
+- `sickn33-ml-engineer` — Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model serving, 
+- `sickn33-ml-pipeline-workflow` — Complete end-to-end MLOps pipeline orchestration from data preparation through model deployment.
+- `sickn33-onnx-opset-compatibility-audit` — Audit ONNX graph validity, IR/opset domain boundaries, CPU ONNX Runtime session creation, known-output numeric
+- `sickn33-vibe-abliteration` — Run Heretic directional abliteration to reduce a model's refusals: set up, optimize, read the Pareto front, ve
+- `sickn33-voxcpm-local-voice-design-clone` — Run OpenBMB/VoxCPM (Apache-2.0) and VoxCPM2 locally for 48 kHz multilingual Voice Design, controllable voice c
+- `sickn33-whisperx-diarized-captions` — Run WhisperX (BSD-2-Clause) locally for forced phoneme word-level alignment and pyannote speaker diarization, 
+- `sickn33-xarray-coordinate-alignment` — Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scient
+- `wshobson-recsys-pipeline-architect` — Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Score
+- `wshobson-spark-environment-setup` — Set up a working ML training/inference environment on NVIDIA DGX Spark (GB10, aarch64, CUDA 13). Use when inst
+- `wshobson-spark-memory-thermal-ops` — Manage unified memory and thermals during long-running ML jobs on NVIDIA DGX Spark. Use when planning memory h
+- `wshobson-spark-training-gotchas` — Preflight and diagnose the ten known failure modes for ML training on NVIDIA DGX Spark. Use when a training ru
+- `wshobson-vision-sft` — Fine-tune vision-language models (VLMs) with supervised learning on image+text data. Use when adapting a VLM t
+
+## Backend / APIs / languages (42)
+
+- `mohit-database-migration-plan` — Write a safe, zero-downtime database migration plan for a schema change. Use when asked to plan a database mig
+- `mohit-system-design-interview` — Structure a complete system design answer for interview questions or real architecture sessions. Use when aske
+- `sickn33-auth-implementation-patterns` — Implement or review authentication and authorization with explicit token, session and resource-access boundari
+- `sickn33-block-ai-scrapers` — Protect authorized web routes against abusive automation with scoped rate limits, verified crawler handling an
+- `sickn33-c-pro` — Review and implement C systems code with explicit memory ownership, pointer bounds, error handling, and measur
+- `sickn33-chat-widget` — Build a real-time support chat system with a floating widget for users and an admin dashboard for support staf
+- `sickn33-clerk-auth` — Expert patterns for Clerk auth implementation, middleware, organizations, webhooks, and user sync
+- `sickn33-complexity-cuts` — Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code
+- `sickn33-cqrs-implementation` — Implement Command Query Responsibility Segregation for scalable architectures. Use when separating read and wr
+- `sickn33-effect-smol-dependency-maintenance` — Synchronize Effect workspace dependency changes across manifests, lockfile and the affected validation matrix.
+- `sickn33-email-systems` — Design transactional and marketing email delivery, queues, templates, authentication, suppression and monitori
+- `sickn33-error-handling-patterns` — Build resilient applications with robust error handling strategies that gracefully handle failures and provide
+- `sickn33-event-sourcing-architect` — Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection
+- `sickn33-fp-async` — Practical async patterns using TaskEither - clean pipelines instead of try/catch hell, with real API examples
+- `sickn33-fp-either-ref` — Quick reference for Either type. Use when user needs error handling, validation, or operations that can fail w
+- `sickn33-fp-pipe-ref` — Quick reference for pipe and flow. Use when user needs to chain functions, compose operations, or build data p
+- `sickn33-fp-taskeither-ref` — Quick reference for TaskEither. Use when user needs async error handling, API calls, or Promise-based operatio
+- `sickn33-full-stack-orchestration-full-stack-feature` — Deliver a feature spanning an API and its consuming UI. Agree on the contract, test client and server together
+- `sickn33-graceful-shutdown` — Implement graceful shutdown for servers and workers: drain connections, finish in-flight work, release resourc
+- `sickn33-inngest` — Inngest expert for serverless-first background jobs, event-driven workflows, and durable execution without man
+- `sickn33-jq` — Expert jq usage for JSON querying, filtering, transformation, and pipeline integration. Practical patterns for
+- `sickn33-julia-pro` — Master Julia 1.10+ with modern features, performance optimization, multiple dispatch, and production-ready pra
+- `sickn33-mathguard` — Math-heavy escalation for n >= 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection, sweep li
+- `sickn33-memory-safety-patterns` — Cross-language patterns for memory-safe programming including RAII, ownership, smart pointers, and resource ma
+- `sickn33-odoo-edi-connector` — Guide for implementing EDI (Electronic Data Interchange) with Odoo: X12, EDIFACT document mapping, partner onb
+- `sickn33-odoo-xml-views-builder` — Expert at building Odoo XML views: Form, List, Kanban, Search, Calendar, and Graph. Generates correct XML for 
+- `sickn33-paypal-integration` — Master PayPal payment integration including Express Checkout, IPN handling, recurring billing, and refund work
+- `sickn33-performance-optimization` — Optimizes application performance. Use when performance requirements exist, when you suspect performance regre
+- `sickn33-performance-profiling` — Performance profiling principles. Measurement, analysis, and optimization techniques.
+- `sickn33-personal-tool-builder` — Expert in building custom tools that solve your own problems first. The best products often start as personal 
+- `sickn33-privacy-by-design` — Use when building apps that collect user data. Ensures privacy protections are built in from the start—data mi
+- `sickn33-projection-patterns` — Build read models and projections from event streams. Use when implementing CQRS read sides, building material
+- `sickn33-saas-authorization` — Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or 'is this secure': who may 
+- `sickn33-smart-contract-upgrade-governance` — Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig
+- `sickn33-soroban-token-minter` — Soroban SEP-41 token contract architecture register: admin control, supply caps, metadata standard, and transf
+- `sickn33-stellar-anchor-integration` — Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit and withdra
+- `sickn33-stellar-asset-clawback-compliance` — Regulated Stellar asset clawback architecture register: issuer authorization flags, claimable balance revocati
+- `sickn33-telegram-bot-messaging` — Send Telegram messages, files, and alerts via bot API; ask questions with inline buttons and wait for the answ
+- `sickn33-transactional-email` — Adding transactional or alert email, choosing a provider, 'sent twice', 'never arrived': app email sent once, 
+- `sickn33-wasp-add-feature` — Add Wasp's built-in full-stack features (auth, PostgreSQL/SQLite database, email provider, Tailwind/shadcn sty
+- `wshobson-billing-automation` — Build automated billing systems for recurring payments, invoicing, subscription lifecycle, and dunning managem
+- `wshobson-saga-orchestration` — Implement saga patterns for distributed transactions and cross-aggregate workflows. Use this skill when implem
+
+## Other technical (40)
+
+- `alirez-demo-video` — Use when asked for a demo video, product walkthrough, feature showcase or GIF from screenshots or scene descri
+- `alirez-embedded-iot-mentor` — Use for any embedded or IoT hardware project (ESP32, STM32, Arduino, Pico, firmware, PCB, MQTT, Home Assistant
+- `mohit-model-prompt-pack` — Use when asked to write prompts for image-to-3D or text-to-3D tools, generate 3D models of a topic's parts, pl
+- `sickn33-bagit-declaration-encoding-audit` — Check the two-line BagIt 1.0 declaration against a defined ASCII-compatible UTF-8 tag-file profile.
+- `sickn33-bagit-fetch-completeness-review` — Review which saved fetch.txt destinations remain unmaterialized and check the observed size against any declar
+- `sickn33-bagit-payload-manifest-coverage-audit` — Compare each parsed BagIt payload manifest with a bounded inventory of the payload files actually staged.
+- `sickn33-bagit-payload-oxum-audit` — Recompute the payload's octet and stream counts and compare them with the supplied BagIt Payload-Oxum value.
+- `sickn33-bagit-tagmanifest-coverage-audit` — Check that a BagIt tag manifest covers each payload manifest and avoids forbidden payload or tag-manifest targ
+- `sickn33-ffmpeg-lufs-voiceover-mastering` — Master voiceovers and optional BGM locally to -14 LUFS (-1.0 dBTP) with two-pass FFmpeg EBU R128 loudnorm, sid
+- `sickn33-gltf-accessor-buffer-span-audit` — Check a non-sparse glTF accessor's byte range and alignment before decoding packed or interleaved SCALAR and V
+- `sickn33-gltf-extension-consumer-compatibility-review` — Compare glTF extension declarations and a target consumer's captured supported extensions before delivering an
+- `sickn33-gltf-glb-chunk-layout-audit` — Verify a captured GLB 2 header and chunk boundaries before an asset is passed to a loader.
+- `sickn33-gltf-material-uv-binding-audit` — Check whether the primitive supplies the effective TEXCOORD attribute for each staged texture binding.
+- `sickn33-gltf-node-hierarchy-scene-audit` — Detect node cycles, multiple parents and scene roots that have parents in a captured glTF hierarchy.
+- `sickn33-gltf-primitive-topology-index-audit` — Check an indexed TRIANGLES primitive for invalid index values, incomplete groups and reserved primitive restar
+- `sickn33-gltf-skin-inverse-bind-alignment-audit` — Check an inverse-bind accessor's type, coverage of the joint list and affine fourth rows in a captured skin.
+- `sickn33-gltf-sparse-accessor-override-audit` — Replay decoded SCALAR sparse overrides and compare the observed elements after the loader applies them.
+- `sickn33-hls-subtitle-rendition-group-audit` — Inspect a bounded HLS master playlist for missing subtitle rendition attributes, default conflicts and danglin
+- `sickn33-icalendar-recurrence-audit` — Audit RFC 5545 .ics recurrence expansion read-only across RRULE, RDATE, EXDATE, RECURRENCE-ID overrides, cance
+- `sickn33-markdown-rendering` — Open Markdown reliably in cmux panes and recover from blank rendered surfaces.
+- `sickn33-ocfl-inventory-content-manifest-audit` — Resolve a selected OCFL version state by digest and detect contradictory logical or manifest path assignments.
+- `sickn33-ocfl-inventory-version-lineage-audit` — Compare OCFL 1.1 inventory version keys, actual directory names and head while preserving padding semantics.
+- `sickn33-ocfl-object-root-declaration-audit` — Verify the OCFL 1.1 object root marker name and NAMASTE bytes before selecting inventory rules.
+- `sickn33-opentimelineio-edit-range-audit` — Compare an OpenTimelineIO clip's requested source range with the available media using bounded exact rational-
+- `sickn33-opentype-avar-segment-map-validation` — Verify OpenType avar 1.0 axis count, normalization anchors and non-retrograde mapping order.
+- `sickn33-opentype-composite-glyph-reference-audit` — Verify exported composite glyph references are acyclic and compare measured nesting depth with maxp.
+- `sickn33-opentype-gvar-axis-coverage-audit` — Check that gvar agrees with fvar and maxp and its scaled glyph data offsets fit within the captured table.
+- `sickn33-opentype-hmtx-metric-coverage-audit` — Verify actual horizontal metric encoding and reused advance widths against selected glyph expectations.
+- `sickn33-opentype-loca-glyph-offset-audit` — Check short or long loca offsets against the exported TrueType glyph count and glyf byte span.
+- `sickn33-opentype-name-platform-record-audit` — Verify exported UTF-16BE name records for a declared Windows language and naming contract.
+- `sickn33-opentype-sfnt-table-checksum-audit` — Recompute one stored OpenType table checksum from its exact captured bytes and the selected directory record.
+- `sickn33-opentype-sfnt-table-directory-audit` — Verify table span ordering, alignment and plausible bounds from one exported single-font SFNT directory.
+- `sickn33-soroban-storage-ttl-lifecycle` — Soroban ledger state rent and TTL extension register: live state tracking, bump thresholds, rent fee reserves,
+- `sickn33-stellar-escrow-timelock` — Decentralized conditional escrow and timelock contract register: multi-signature release conditions, clawback 
+- `sickn33-stellar-multisig-threshold-coordinator` — Multi-signature signer and threshold coordination register: weight configurations, master key locks, and cosig
+- `sickn33-wp-acf-to-blocks` — Inventory WordPress ACF fields, repeaters and Flexible Content before migrating to Gutenberg blocks and Block 
+- `sickn33-x402-bazaar-check` — Check x402 Bazaar discovery metadata before expecting a resource listing.
+- `sickn33-x402-cors-and-tags-check` — Check that x402 CORS headers and resource tags fit client requirements.
+- `sickn33-zip-filename-encoding-audit` — Inspect bounded ZIP central-directory filename bytes for UTF-8 flag errors, Unicode path extra-field conflicts
+- `sickn33-zk-proof-verification-pipeline` — Zero-knowledge cryptographic verification pipeline register: proving system, circuit verification keys, public
+
+## Mobile (28)
+
+- `alirez-apple-hig-expert` — Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interface Guidelines,
+- `alirez-mobile-release` — Use when shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected or w
+- `mohit-app-review-rejection-response` — Respond to an app store review rejection: restate what the reviewer cited, work out what in the app triggered 
+- `mohit-app-store-submission-guard` — Check a mobile app build against the common reasons app store reviewers reject submissions, before it is submi
+- `mohit-deep-link-map` — Map an app's deep links and universal links: every route, its parameters, the screen it opens, behaviour when 
+- `mohit-mobile-crash-triage` — Triage crash reports for a mobile release: group by signature, rank by users affected and severity, read the s
+- `mohit-offline-sync-behaviour-spec` — Specify how an app behaves offline and syncs when back online: what works without a connection, how local chan
+- `mohit-os-version-support-decision` — Prepare the decision to drop or keep support for an older OS version or device class: usage and revenue from a
+- `mohit-performance-regression-writeup` — Write up a mobile performance regression in startup time, frame rate, memory or app size: the measurement and 
+- `mohit-permission-request-rationale` — Design how an app asks for a device permission: whether it is needed at all, the moment to ask, the in-app exp
+- `sickn33-add-app-clip` — Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-associati
+- `sickn33-building-native-ui` — Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigat
+- `sickn33-earllm-build` — Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earb
+- `sickn33-eas-update-insights` — Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and
+- `sickn33-eas-workflows` — Use when writing or reviewing Expo EAS workflow YAML: inspect current schema and job syntax, validate configur
+- `sickn33-hig-components-controls` — Choose and review Apple selection and input controls: toggles, segmented controls, sliders, pickers, steppers,
+- `sickn33-hig-components-dialogs` — Apple HIG guidance for presentation components including alerts, action sheets, popovers, sheets, and digit en
+- `sickn33-hig-components-layout` — Apple Human Interface Guidelines for layout and navigation components.
+- `sickn33-hig-components-menus` — Design Apple-platform menus, buttons, toolbars and disclosure controls using the appropriate platform conventi
+- `sickn33-hig-components-search` — Apple HIG guidance for navigation-related components including search fields, page controls, and path controls
+- `sickn33-hig-components-status` — Apple HIG guidance for status and progress UI components including progress indicators, status bars, and activ
+- `sickn33-hig-components-system` — Apple HIG guidance for system experience components: widgets, live activities, notifications, complications, h
+- `sickn33-hig-foundations` — Apple Human Interface Guidelines design foundations.
+- `sickn33-hig-inputs` — Design Apple-platform input interactions for touch, keyboard, pointer, Pencil, controllers, spatial gestures a
+- `sickn33-hig-patterns` — Apple Human Interface Guidelines interaction and UX patterns.
+- `sickn33-hig-project-context` — Create or update a shared Apple design context document that other HIG skills use to tailor guidance.
+- `sickn33-hig-technologies` — Review Apple-platform technology UX against HIG patterns for payments, health data, identity, Siri, AR, cloud 
+- `sickn33-trtc-chat-ohos` — HarmonyOS NEXT / OpenHarmony ArkTS Chat UI for TUIKit AtomicX: existing app or demo integration, customization

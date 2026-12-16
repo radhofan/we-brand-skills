@@ -1,6 +1,6 @@
 ---
 name: help-me
-description: Finds and runs the right skill from the we-brand library (6,300+ skills for marketing, brand, strategy, market research, business analysis, product, sales, finance, ops, design, writing, engineering). Use when the user asks for help with a task, says "help me", or asks which skill to use for something.
+description: Finds and runs the right skill from the we-brand library (4,700+ skills for marketing, brand, strategy, market research, business analysis, product, sales, finance, ops, design, writing, engineering). Use when the user asks for help with a task, says "help me", or asks which skill to use for something.
 argument-hint: "[what you want to get done]"
 ---
 
