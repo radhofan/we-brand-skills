@@ -1,6 +1,6 @@
 ---
 name: lyndon-cross-reference-claim
-description: Finds and cites a primary source for each substacker draft claim — original arXiv paper, official documentation, RFC, canonical textbook. Source hierarchy enforced — primary secondary tertiary…
+description: Finds and cites a primary source for each substacker draft claim — original arXiv paper, official documentation, RFC, canonical textbook. Source hierarchy enforced — primary over secondary over…
 disable-model-invocation: true
 ---
 # Cross-Reference Claim

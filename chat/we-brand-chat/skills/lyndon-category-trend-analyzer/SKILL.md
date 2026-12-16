@@ -1,6 +1,6 @@
 ---
 name: lyndon-category-trend-analyzer
-description: For each spending category, computes current-period spend, 6-month rolling average, year-over-year delta, and budget variance, then flags categories that are outliers (1.5x rolling average or 130%…
+description: For each spending category, computes current-period spend, 6-month rolling average, year-over-year delta, and budget variance, then flags categories that are outliers (over 1.5x rolling average or…
 disable-model-invocation: true
 ---
 # Category Trend Analyzer

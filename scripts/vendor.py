@@ -108,13 +108,39 @@ def first_paragraph(body):
     return ""
 
 
+def clean_description(desc):
+    """claude.ai rejects < and > in a skill description, so reword them instead of losing meaning."""
+    desc = re.sub(r"<(/?[A-Za-z][\w.-]*)>", r"\1", desc)  # <Widget> -> Widget
+    desc = desc.replace(">=", "≥").replace("<=", "≤").replace("->", "→").replace("<-", "←")
+    desc = re.sub(r">\s*(?=[\d.])", "over ", desc)
+    desc = re.sub(r"<\s*(?=[\d.])", "under ", desc)
+    desc = re.sub(r"\s+>\s+", " over ", desc)
+    desc = re.sub(r"\s+<\s+", " under ", desc)
+    return desc.replace("<", "").replace(">", "")
+
+
+def clean_nested(skill_dir):
+    """Nested SKILL.md files keep their own frontmatter; only fix a description with < or >."""
+    for f in skill_dir.rglob("SKILL.md"):
+        if f.parent == skill_dir:
+            continue
+        text = f.read_text(encoding="utf-8", errors="replace")
+        fm_raw, body = split_frontmatter(text)
+        meta = parse_meta(fm_raw)
+        desc = meta.get("description")
+        if isinstance(desc, str) and re.search("[<>]", desc):
+            meta["description"] = clean_description(desc)
+            fm = yaml.safe_dump(meta, sort_keys=False, allow_unicode=True, width=100000).strip()
+            f.write_text(f"---\n{fm}\n---\n\n{body.lstrip()}", encoding="utf-8")
+
+
 def rewrite_skill_md(text, new_name):
     fm_raw, body = split_frontmatter(text)
     meta = parse_meta(fm_raw)
     desc = meta.get("description")
     if not isinstance(desc, str) or not desc.strip():
         desc = first_paragraph(body) or new_name
-    desc = " ".join(desc.split())[:1024]
+    desc = clean_description(" ".join(desc.split()))[:1024]
     meta["name"] = new_name
     meta["description"] = desc
     # Thousands of skills overflow the model's skill listing, so vendored skills are
@@ -214,6 +240,7 @@ def vendor(cache, fetch_sources):
                 out.mkdir(parents=True)
             new_text, desc = rewrite_skill_md(text, name)
             (out / "SKILL.md").write_text(new_text, encoding="utf-8")
+            clean_nested(out)
             rel_src = str((skill_dir or skill_md).relative_to(repo_dir))
             catalog.append({
                 "name": name,

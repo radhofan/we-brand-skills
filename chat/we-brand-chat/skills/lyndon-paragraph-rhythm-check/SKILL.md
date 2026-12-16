@@ -1,6 +1,6 @@
 ---
 name: lyndon-paragraph-rhythm-check
-description: Checks paragraph rhythm in a substacker draft — long/short mix, one-sentence paragraph at pivots, no walls, avoid monotony. Flags drafts where 3 consecutive paragraphs share the same length bucket…
+description: Checks paragraph rhythm in a substacker draft — long/short mix, one-sentence paragraph at pivots, no walls, avoid monotony. Flags drafts where over 3 consecutive paragraphs share the same length…
 disable-model-invocation: true
 ---
 # Paragraph Rhythm Check

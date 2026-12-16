@@ -1,6 +1,6 @@
 ---
 name: sickn33-mathguard
-description: Math-heavy escalation for n >= 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection, sweep line. Use when classical O(n log n) is the floor and approximate or math wins.
+description: Math-heavy escalation for n ≥ 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection, sweep line. Use when classical O(n log n) is the floor and approximate or math wins.
 risk: safe
 source: community
 source_repo: morsechimwai/lemmaly

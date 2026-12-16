@@ -1,6 +1,6 @@
 ---
 name: mohit-evidence-grading
-description: Grade the evidence behind a claim before betting on it — the hierarchy for business evidence (experiments usage data surveys interviews anecdotes opinion), the fit-for-decision test, and the…
+description: Grade the evidence behind a claim before betting on it — the hierarchy for business evidence (experiments over usage data over surveys over interviews over anecdotes over opinion), the…
 disable-model-invocation: true
 ---
 # Evidence Grading Skill

@@ -1,6 +1,6 @@
 ---
 name: sickn33-faster-whisper-karaoke-silence-cutter
-description: Trim dead air (>0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke captions locally using faster-whisper (MIT) and FFmpeg.
+description: Trim dead air (over 0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke captions locally using faster-whisper (MIT) and FFmpeg.
 category: media
 risk: critical
 source: community

@@ -4044,7 +4044,7 @@
   "source": "lyndonkl/claude",
   "source_path": "skills/analogy-weight-check",
   "category": "writing-docs",
-  "description": "For every analogy in a substacker draft, verifies it carries mechanical weight — the analogy does real work explaining the mechanism, not merely decorates it. Cross-references analogy-catalog.md for novelty (is this analogy reused from a prior post?) and domain fit (biology > organizational > sports",
+  "description": "For every analogy in a substacker draft, verifies it carries mechanical weight — the analogy does real work explaining the mechanism, not merely decorates it. Cross-references analogy-catalog.md for novelty (is this analogy reused from a prior post?) and domain fit (biology over organizational over sports",
   "path": "skills/lyndon-analogy-weight-check/SKILL.md"
  },
  {
@@ -4244,7 +4244,7 @@
   "source": "lyndonkl/claude",
   "source_path": "skills/paragraph-rhythm-check",
   "category": "writing-docs",
-  "description": "Checks paragraph rhythm in a substacker draft — long/short mix, one-sentence paragraph at pivots, no walls, avoid monotony. Flags drafts where >3 consecutive paragraphs share the same length bucket, where the pivot lacks a one-sentence paragraph, or where any paragraph exceeds 120 words. Use in the ",
+  "description": "Checks paragraph rhythm in a substacker draft — long/short mix, one-sentence paragraph at pivots, no walls, avoid monotony. Flags drafts where over 3 consecutive paragraphs share the same length bucket, where the pivot lacks a one-sentence paragraph, or where any paragraph exceeds 120 words. Use in the ",
   "path": "skills/lyndon-paragraph-rhythm-check/SKILL.md"
  },
  {
@@ -6964,7 +6964,7 @@
   "source": "lyndonkl/claude",
   "source_path": "skills/category-trend-analyzer",
   "category": "research",
-  "description": "For each spending category, computes current-period spend, 6-month rolling average, year-over-year delta, and budget variance, then flags categories that are outliers (>1.5x rolling average or >130% of budget). Produces a ranked list of categories that grew, shrank, or stayed flat, plus the top tran",
+  "description": "For each spending category, computes current-period spend, 6-month rolling average, year-over-year delta, and budget variance, then flags categories that are outliers (over 1.5x rolling average or over 130% of budget). Produces a ranked list of categories that grew, shrank, or stayed flat, plus the top tran",
   "path": "skills/lyndon-category-trend-analyzer/SKILL.md"
  },
  {
@@ -6988,7 +6988,7 @@
   "source": "lyndonkl/claude",
   "source_path": "skills/cross-reference-claim",
   "category": "research",
-  "description": "Finds and cites a primary source for each substacker draft claim — original arXiv paper, official documentation, RFC, canonical textbook. Source hierarchy enforced — primary > secondary > tertiary > not-a-source. Records URL, title, passage/result that settles the claim. Use after provisional classi",
+  "description": "Finds and cites a primary source for each substacker draft claim — original arXiv paper, official documentation, RFC, canonical textbook. Source hierarchy enforced — primary over secondary over tertiary over not-a-source. Records URL, title, passage/result that settles the claim. Use after provisional classi",
   "path": "skills/lyndon-cross-reference-claim/SKILL.md"
  },
  {
@@ -7148,7 +7148,7 @@
   "source": "mohitagw15856/pm-claude-skills",
   "source_path": "skills/evidence-grading",
   "category": "research",
-  "description": "Grade the evidence behind a claim before betting on it — the hierarchy for business evidence (experiments > usage data > surveys > interviews > anecdotes > opinion), the fit-for-decision test, and the mixed-evidence verdicts that real questions produce. Use when asked how strong is our evidence for ",
+  "description": "Grade the evidence behind a claim before betting on it — the hierarchy for business evidence (experiments over usage data over surveys over interviews over anecdotes over opinion), the fit-for-decision test, and the mixed-evidence verdicts that real questions produce. Use when asked how strong is our evidence for ",
   "path": "skills/mohit-evidence-grading/SKILL.md"
  },
  {
@@ -11292,7 +11292,7 @@
   "source": "lyndonkl/claude",
   "source_path": "skills/forecast-premortem",
   "category": "finance",
-  "description": "Stress-tests predictions by assuming failure and working backward to identify blind spots, tail risks, and overconfidence. Applies Gary Klein's premortem technique to probabilistic forecasting. Use when confidence is high (>80% or <20%), need to identify tail risks and unknown unknowns, want to exam",
+  "description": "Stress-tests predictions by assuming failure and working backward to identify blind spots, tail risks, and overconfidence. Applies Gary Klein's premortem technique to probabilistic forecasting. Use when confidence is high (over 80% or under 20%), need to identify tail risks and unknown unknowns, want to exam",
   "path": "skills/lyndon-forecast-premortem/SKILL.md"
  },
  {
@@ -28124,7 +28124,7 @@
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/faster-whisper-karaoke-silence-cutter",
   "category": "engineering",
-  "description": "Trim dead air (>0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke captions locally using faster-whisper (MIT) and FFmpeg.",
+  "description": "Trim dead air (over 0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke captions locally using faster-whisper (MIT) and FFmpeg.",
   "path": "skills/sickn33-faster-whisper-karaoke-silence-cutter/SKILL.md"
  },
  {
@@ -31124,7 +31124,7 @@
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/makepad-dsl",
   "category": "engineering",
-  "description": "CRITICAL: Use for Makepad DSL syntax and inheritance. Triggers on: makepad dsl, live_design, makepad inheritance, makepad prototype, \"<Widget>\", \"Foo = { }\", makepad object, makepad property, makepad DSL 语法, makepad 继承, makepad 原型, 如何定义 makepad 组件",
+  "description": "CRITICAL: Use for Makepad DSL syntax and inheritance. Triggers on: makepad dsl, live_design, makepad inheritance, makepad prototype, \"Widget\", \"Foo = { }\", makepad object, makepad property, makepad DSL 语法, makepad 继承, makepad 原型, 如何定义 makepad 组件",
   "path": "skills/sickn33-makepad-dsl/SKILL.md"
  },
  {
@@ -31348,7 +31348,7 @@
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/mathguard",
   "category": "engineering",
-  "description": "Math-heavy escalation for n >= 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection, sweep line. Use when classical O(n log n) is the floor and approximate or math wins.",
+  "description": "Math-heavy escalation for n ≥ 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection, sweep line. Use when classical O(n log n) is the floor and approximate or math wins.",
   "path": "skills/sickn33-mathguard/SKILL.md"
  },
  {

@@ -1,6 +1,6 @@
 ---
 name: lyndon-forecast-premortem
-description: Stress-tests predictions by assuming failure and working backward to identify blind spots, tail risks, and overconfidence. Applies Gary Klein's premortem technique to probabilistic forecasting. Use when confidence is high (>80% or <20%), need to identify tail risks and unknown unknowns, want to examine unsupported certainty, or when user mentions premortem, backcasting, what could go wrong, stress test, or black swans.
+description: Stress-tests predictions by assuming failure and working backward to identify blind spots, tail risks, and overconfidence. Applies Gary Klein's premortem technique to probabilistic forecasting. Use when confidence is high (over 80% or under 20%), need to identify tail risks and unknown unknowns, want to examine unsupported certainty, or when user mentions premortem, backcasting, what could go wrong, stress test, or black swans.
 disable-model-invocation: true
 ---
 
